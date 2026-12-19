@@ -1,0 +1,20 @@
+Tasks: 323 total,   2 running, 321 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2337392K used,   197160K free,     4388K buffers
+ Swap:  1900908K total,   430592K used,  1470316K free,   970904K cached
+200%cpu  36%user  46%nice  71%sys   0%idle  18%iow   0%irq   7%sirq  21%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 1409 u0_a132      20   0  13G 211M 142M S 25.0   8.5   0:08.45 com.google.android.gms.persistent
+ 2967 u0_a192      10 -10  29G 129M  93M S 17.8   5.2   0:03.05 app.ma3refa
+  519 system       18  -2  15G 326M 231M S 17.8  13.1   0:23.70 system_server
+ 3158 u0_i9000     10 -10 231G 102M  72M S 14.2   4.1   0:00.35 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+  388 system       -3 -10  11G 6.1M 5.5M S 14.2   0.2   0:02.19 android.hardware.graphics.composer3-service.ranchu
+ 1746 u0_a131      20   0  30G 253M 190M R 10.7  10.2   0:02.07 com.google.android.googlequicksearchbox:search
+ 1561 u0_a119      20   0  13G 103M  65M S 10.7   4.1   0:00.59 com.google.android.apps.wellbeing
+ 1459 u0_a132      20   0  13G 196M 139M S 10.7   7.9   0:03.48 com.google.android.gms
+ 4921 shell        20   0  10G 5.0M 4.1M R  7.1   0.2   0:00.01 top -n 1 -b
+ 3188 root          0 -20    0    0    0 I  7.1   0.0   0:00.54 [kworker/1:5H-kverityd]
+ 4487 u0_a129      20   0  13G 140M 104M S  3.5   5.6   0:00.50 com.google.android.apps.messaging
+  818 wifi         20   0  10G 3.7M 3.5M S  3.5   0.1   0:00.01 wpa_supplicant -Dnl80211 -iwlan0 -c/vendor/etc/wifi/wpa_supplicant.conf -g@android:wpa_wlan0
+  477 wifi         20   0  10G 4.2M 3.8M S  3.5   0.1   0:00.01 wificond
+  400 system       -3  -8  11G  15M  10M S  3.5   0.5   0:07.73 surfaceflinger
+  341 audioserver  20   0  10G 3.7M 3.7M S  3.5   0.1   0:00.08 android.hardware.audio.service

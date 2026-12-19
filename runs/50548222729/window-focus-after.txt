@@ -1,0 +1,1 @@
+  mCurrentFocus=Window{3ecc08e u0 app.ma3refa/app.ma3refa.MainActivity}
