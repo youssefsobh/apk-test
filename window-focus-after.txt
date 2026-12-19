@@ -1,1 +1,2 @@
-  mCurrentFocus=Window{f3c4e2 u0 app.ma3refa/app.ma3refa.MainActivity}
+  mCurrentFocus=Window{f332bf3 u0 ImmersiveModeConfirmation}
+  mCurrentFocus=Window{69824e5 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
