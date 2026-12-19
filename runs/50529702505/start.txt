@@ -1,0 +1,8 @@
+Starting: Intent { cmp=com.khareeta.game/.SplashActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.khareeta.game/.MainActivity
+TotalTime: 3860
+WaitTime: 3884
+Complete
+start_exit=0

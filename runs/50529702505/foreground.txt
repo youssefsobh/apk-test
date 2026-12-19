@@ -1,0 +1,1 @@
+    topResumedActivity=ActivityRecord{7993556 u0 com.khareeta.game/.MainActivity t8}
