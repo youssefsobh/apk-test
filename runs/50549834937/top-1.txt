@@ -1,0 +1,20 @@
+Tasks: 312 total,   4 running, 308 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2394212K used,   140340K free,    17556K buffers
+ Swap:  1900908K total,   308992K used,  1591916K free,  1109376K cached
+200%cpu  69%user  27%nice  65%sys   0%idle   0%iow   0%irq   8%sirq  31%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 1570 u0_a143      10 -10  14G 145M 100M S 26.9   5.8   0:01.89 com.google.android.inputmethod.latin
+  521 system       18  -2  16G 328M 217M S 26.9  13.2   0:19.48 system_server
+ 3503 u0_a161      20   0  13G 110M  67M S 11.5   4.4   0:00.21 com.google.android.apps.wallpaper
+ 1416 u0_a131      20   0  14G 187M 140M R 11.5   7.5   0:02.38 com.google.android.gms.persistent
+  386 system       -3  -8  10G 7.6M 6.8M S 11.5   0.3   0:02.93 android.hardware.graphics.composer3-service.ranchu
+ 3011 root          0 -20    0    0    0 I  7.6   0.0   0:00.00 [kworker/1:3H-kverityd]
+ 2833 u0_a192      10 -10  29G 181M 129M S  7.6   7.2   0:03.16 app.ma3refa
+   53 root         20   0    0    0    0 I  7.6   0.0   0:00.33 [kworker/1:2-virtio_vsock]
+ 3925 u0_a174      20   0  13G  73M  47M S  3.8   2.9   0:00.04 com.google.android.rkpdapp
+ 3006 u0_i9000     10 -10 231G 149M 100M S  3.8   6.0   0:00.35 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+ 1995 u0_a88       20   0  13G  74M  49M S  3.8   2.9   0:00.03 com.android.providers.calendar
+ 1781 u0_a156      20   0  14G 166M 126M S  3.8   6.7   0:00.91 com.google.android.apps.youtube.music
+ 1776 u0_a131      20   0  13G  76M  50M S  3.8   3.0   0:00.18 com.google.process.gservices
+ 1573 u0_a119      20   0  13G 129M  95M R  3.8   5.2   0:00.52 com.google.android.apps.wellbeing
+ 1477 u0_a131      20   0  13G 186M 135M R  3.8   7.5   0:01.75 com.google.android.gms
