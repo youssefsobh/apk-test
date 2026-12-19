@@ -1,0 +1,20 @@
+Tasks: 338 total,   1 running, 337 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2353336K used,   181216K free,     8260K buffers
+ Swap:  1900908K total,   378368K used,  1522540K free,   954348K cached
+200%cpu  62%user  31%nice  77%sys   4%idle   4%iow   4%irq   4%sirq  15%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 4285 u0_a118      20   0  13G 169M 136M S 53.8   6.8   0:00.10 com.google.android.settings.intelligence
+ 3491 u0_a192      10 -10  29G 165M 112M S 19.2   6.6   0:02.88 app.ma3refa
+ 3608 u0_i9000     10 -10 231G 127M  75M S 11.5   5.1   0:00.31 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+  523 system       18  -2  15G 303M 214M S 11.5  12.2   0:22.09 system_server
+ 4769 shell        20   0  10G 5.0M 3.9M R  7.6   0.2   0:00.01 top -n 1 -b
+ 4252 u0_a169      20   0  13G 218M 158M S  7.6   8.7   0:00.34 com.google.android.apps.nexuslauncher
+ 3040 u0_a131      20   0  13G 167M 115M S  7.6   6.7   0:01.24 com.google.android.gms.unstable
+ 1766 u0_a132      20   0  30G 267M 197M S  7.6  10.7   0:02.20 com.google.android.googlequicksearchbox:search
+ 1427 u0_a131      20   0  13G 196M 137M S  7.6   7.9   0:03.14 com.google.android.gms.persistent
+ 4484 u0_a130      20   0  13G 139M 101M S  3.8   5.6   0:00.28 com.google.android.apps.messaging
+ 1664 u0_a170      20   0  13G  91M  61M S  3.8   3.6   0:00.22 com.google.android.providers.media.module
+ 1575 u0_a143      10 -10  13G 139M  98M S  3.8   5.6   0:01.92 com.google.android.inputmethod.latin
+ 1482 u0_a131      20   0  14G 246M 180M S  3.8   9.9   0:02.48 com.google.android.gms
+  850 u0_a164      20   0  14G 218M 135M S  3.8   8.8   0:03.28 com.android.systemui
+  458 logd         30  10  10G 3.1M 3.0M S  3.8   0.1   0:02.19 logcat -f /dev/hvc1 *:V

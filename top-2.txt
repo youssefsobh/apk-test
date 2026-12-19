@@ -1,20 +1,20 @@
-Tasks: 323 total,   1 running, 322 sleeping,   0 stopped,   0 zombie
-  Mem:  2534552K total,  2406648K used,   127904K free,    14080K buffers
- Swap:  1900908K total,   373248K used,  1527660K free,   991368K cached
-200%cpu  66%user  45%nice  52%sys  21%idle   0%iow   0%irq  10%sirq   7%host
+Tasks: 339 total,   3 running, 336 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2437212K used,    97340K free,    10740K buffers
+ Swap:  1900908K total,   468480K used,  1432428K free,  1016776K cached
+200%cpu  59%user  56%nice  70%sys  11%idle   0%iow   0%irq   4%sirq   0%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 3135 u0_a131      20   0  13G 162M 115M S 48.2   6.5   0:04.53 com.google.android.gms.unstable
- 1404 u0_a131      20   0  14G 227M 170M S 27.5   9.1   0:06.15 com.google.android.gms.persistent
-  520 system       18  -2  15G 275M 188M S 17.2  11.0   0:30.03 system_server
- 1096 u0_a169      20   0  13G 215M 147M S 13.7   8.6   0:03.68 com.google.android.apps.nexuslauncher
-   24 root         20   0    0    0    0 I 13.7   0.0   0:00.87 [kworker/1:0-virtio_vsock]
- 4898 shell        20   0  10G 5.1M 4.1M R  6.8   0.2   0:00.03 top -n 1 -b
- 1459 u0_a131      20   0  14G 206M 142M S  6.8   8.3   0:04.21 com.google.android.gms
-  319 root         20   0  10G 2.0M 2.0M S  6.8   0.0   0:00.82 dhcpclient -i wlan0 --no-gateway
-  132 logd         30  10  10G 5.9M 4.2M S  6.8   0.2   0:01.24 logd
-   23 root         20   0    0    0    0 S  6.8   0.0   0:00.91 [ksoftirqd/1]
- 4849 root          0 -20    0    0    0 I  3.4   0.0   0:00.05 [kworker/1:7H-kblockd]
- 3812 system       20   0  13G  65M  40M S  3.4   2.6   0:00.01 com.android.dynsystem
- 2045 u0_a122      20   0  13G  78M  53M S  3.4   3.1   0:00.93 com.google.android.as.oss
- 1646 u0_a176      20   0  13G  95M  65M S  3.4   3.8   0:00.51 com.google.android.providers.media.module
- 1636 u0_a126      20   0  14G 127M  89M S  3.4   5.1   0:02.01 com.google.android.as
+  523 system       18  -2  15G 324M 235M R 51.8  13.0   0:26.38 system_server
+ 1482 u0_a131      20   0  14G 240M 176M S 40.7   9.6   0:03.92 com.google.android.gms
+ 1427 u0_a131      20   0  13G 217M 142M R 33.3   8.7   0:14.39 com.google.android.gms.persistent
+ 1705 u0_a131      20   0  13G  79M  52M S 14.8   3.2   0:00.49 com.google.process.gservices
+ 4222 u0_a142      20   0  14G 136M  99M S  7.4   5.4   0:00.27 com.google.android.gm
+ 5240 shell        20   0  10G 5.1M 4.1M R  3.7   0.2   0:00.02 top -n 1 -b
+ 2539 u0_a128      20   0  13G 101M  71M S  3.7   4.0   0:00.39 com.google.android.dialer
+ 1766 u0_a132      20   0  31G 281M 216M S  3.7  11.3   0:02.74 com.google.android.googlequicksearchbox:search
+ 1727 u0_a154      20   0  14G 134M 109M S  3.7   5.4   0:00.98 com.google.android.apps.youtube.music
+ 1595 u0_a119      20   0  13G 108M  74M S  3.7   4.3   0:00.86 com.google.android.apps.wellbeing
+  852 u0_a172      20   0  13G 118M  83M S  3.7   4.7   0:00.96 com.google.android.permissioncontroller
+  458 logd         30  10  10G 3.1M 3.0M S  3.7   0.1   0:02.79 logcat -f /dev/hvc1 *:V
+  335 statsd       20   0  10G 3.7M 3.7M S  3.7   0.1   0:00.40 statsd
+ 5183 system       20   0  10G 7.1M 6.0M S  0.0   0.2   0:00.00 idmap2d
+ 5141 u0_a130      20   0  13G 124M  89M S  0.0   4.9   0:00.11 com.google.android.apps.messaging:rcs

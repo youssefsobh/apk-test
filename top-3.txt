@@ -1,20 +1,20 @@
-Tasks: 323 total,   2 running, 321 sleeping,   0 stopped,   0 zombie
-  Mem:  2534552K total,  2388956K used,   145596K free,     8208K buffers
- Swap:  1900908K total,   370432K used,  1530476K free,  1027976K cached
-200%cpu  35%user  52%nice  81%sys  29%idle   0%iow   0%irq   0%sirq   3%host
+Tasks: 338 total,   4 running, 334 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2380280K used,   154272K free,    17872K buffers
+ Swap:  1900908K total,   450304K used,  1450604K free,  1009608K cached
+200%cpu  64%user  14%nice 104%sys  11%idle   0%iow   0%irq   0%sirq   7%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 3024 u0_a192      10 -10  29G 153M 114M S 61.2   6.1   0:04.70 app.ma3refa
- 1404 u0_a131      20   0  13G 194M 141M S 32.2   7.8   0:08.60 com.google.android.gms.persistent
- 4581 u0_a130      20   0  13G 141M 106M S 22.5   5.7   0:00.69 com.google.android.apps.messaging
-  520 system       18  -2  15G 316M 224M S 16.1  12.7   0:31.50 system_server
- 4972 u0_a130      20   0  13G 101M  72M R 12.9   4.0   0:00.05 com.google.android.apps.messaging:rcs
- 4207 u0_a143      20   0  14G 133M 101M S  6.4   5.3   0:00.25 com.google.android.gm
-  333 statsd       20   0  10G 3.4M 3.4M S  6.4   0.1   0:00.53 statsd
- 1742 u0_a156      20   0  14G 145M 107M S  3.2   5.8   0:01.28 com.google.android.apps.youtube.music
-  371 system       20   0  10G 4.3M 4.2M S  3.2   0.1   0:00.63 android.hardware.sensors-service.multihal
-  334 root         20   0  10G 5.4M 4.9M S  3.2   0.2   0:00.18 netd
-   24 root         20   0    0    0    0 I  3.2   0.0   0:01.09 [kworker/1:0-events]
- 4994 shell        20   0  10G 5.1M 4.3M R  0.0   0.2   0:00.03 top -n 1 -b
- 4849 root          0 -20    0    0    0 I  0.0   0.0   0:00.20 [kworker/1:7H-kverityd]
- 4603 u0_a138      20   0  13G  80M  55M S  0.0   3.2   0:00.03 com.google.android.marvin.talkback
- 4602 u0_a183      20   0  13G  70M  45M S  0.0   2.8   0:00.02 com.google.android.healthconnect.controller
+ 3491 u0_a192      10 -10  29G 143M 106M S 57.1   5.7   0:03.36 app.ma3refa
+  523 system       18  -2  15G 250M 162M R 57.1  10.0   0:28.56 system_server
+ 5314 u0_a131      20   0  13G 195M 133M R 28.5   7.8   0:01.64 com.google.android.gms.persistent
+ 5344 u0_a131      20   0  14G 290M 236M R 17.8  11.7   0:01.07 com.google.android.gms
+ 3040 u0_a131      20   0  13G 168M 114M S  7.1   6.7   0:03.55 com.google.android.gms.unstable
+ 5636 shell        20   0  10G 4.8M 4.0M R  3.5   0.1   0:00.02 top -n 1 -b
+ 4222 u0_a142      20   0  14G 124M  92M S  3.5   5.0   0:00.31 com.google.android.gm
+ 4043 u0_a123      20   0  13G  77M  51M S  3.5   3.0   0:00.04 com.google.android.projection.gearhead:shared
+ 1727 u0_a154      20   0  14G 151M 117M S  3.5   6.0   0:01.07 com.google.android.apps.youtube.music
+  458 logd         30  10  10G 3.1M 3.0M S  3.5   0.1   0:03.06 logcat -f /dev/hvc1 *:V
+  335 statsd       20   0  10G 3.9M 3.7M S  3.5   0.1   0:00.49 statsd
+  131 logd         30  10  10G 6.1M 4.1M S  3.5   0.2   0:01.16 logd
+ 5505 u0_a131      20   0  13G 114M  84M S  0.0   4.6   0:00.06 com.google.android.gms.ui
+ 5183 system       20   0  10G 7.1M 6.0M S  0.0   0.2   0:00.00 idmap2d
+ 5141 u0_a130      20   0  13G 127M  91M S  0.0   5.1   0:00.15 com.google.android.apps.messaging:rcs
