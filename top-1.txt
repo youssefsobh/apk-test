@@ -1,20 +1,20 @@
-Tasks: 314 total,   2 running, 312 sleeping,   0 stopped,   0 zombie
-  Mem:  2534552K total,  2435016K used,    99536K free,    13428K buffers
- Swap:  1900908K total,   219136K used,  1681772K free,  1121556K cached
-200%cpu  69%user  38%nice  76%sys  10%idle   0%iow   0%irq   3%sirq   3%host
+Tasks: 319 total,   1 running, 318 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2412268K used,   122284K free,     4292K buffers
+ Swap:  1900908K total,   317184K used,  1583724K free,  1114460K cached
+200%cpu  58%user  35%nice  77%sys  19%idle   0%iow   0%irq   3%sirq   6%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
-  518 system       18  -2  15G 296M 206M S 37.9  11.9   0:18.46 system_server
- 2630 u0_a192      10 -10  29G 187M 134M S 20.6   7.5   0:03.31 app.ma3refa
- 1409 u0_a131      20   0  14G 203M 155M S 20.6   8.2   0:02.51 com.google.android.gms.persistent
- 1082 u0_a169      20   0  14G 273M 198M S 17.2  11.0   0:02.01 com.google.android.apps.nexuslauncher
- 1567 u0_a119      20   0  13G 101M  68M S 13.7   4.0   0:00.39 com.google.android.apps.wellbeing
- 1448 u0_a131      20   0  14G 232M 181M S 10.3   9.3   0:01.66 com.google.android.gms
- 3931 u0_a182      20   0  13G  77M  49M S  6.8   3.0   0:00.04 com.google.android.rkpdapp
-  454 logd         30  10  10G 3.1M 3.0M S  6.8   0.1   0:01.98 logcat -f /dev/hvc1 *:V
-  162 nobody       20   0  10G 3.6M 3.6M S  6.8   0.1   0:00.07 android.hardware.security.keymint-service
-   71 root          0 -20    0    0    0 I  6.8   0.0   0:02.19 [kworker/1:2H-kverityd]
- 3029 u0_a131      20   0  13G 143M 109M S  3.4   5.7   0:00.23 com.google.android.gms.unstable
- 2858 u0_i9000     10 -10 231G 153M 101M S  3.4   6.1   0:00.34 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
- 1627 u0_a177      20   0  13G  92M  59M S  3.4   3.7   0:00.18 com.google.android.providers.media.module
-  467 mediaex      20   0  11G  11M  10M S  3.4   0.4   0:00.10 media.extractor aextractor
-  399 system       -3  -8  11G  16M  12M S  3.4   0.6   0:09.87 surfaceflinger
+  520 system       18  -2  15G 336M 231M S 35.4  13.5   0:27.62 system_server
+ 3453 u0_a192      10 -10  29G 185M 133M S 16.1   7.4   0:03.80 app.ma3refa
+ 4119 u0_a132      20   0  13G 143M 104M S 12.9   5.7   0:00.50 com.google.android.gms.persistent
+ 3616 u0_a169      20   0  13G 188M 140M S 12.9   7.6   0:01.28 com.google.android.apps.nexuslauncher
+ 1790 u0_a131      20   0  30G 274M 211M S  9.6  11.0   0:02.65 com.google.android.googlequicksearchbox:search
+   24 root         20   0    0    0    0 I  9.6   0.0   0:00.23 [kworker/1:0-events]
+ 4288 u0_a118      20   0  13G 121M  90M S  6.4   4.8   0:00.10 com.google.android.settings.intelligence
+ 2180 u0_a121      20   0  13G  84M  55M S  6.4   3.3   0:00.32 com.google.android.as.oss
+ 1689 u0_a173      20   0  13G  95M  64M S  6.4   3.8   0:00.30 com.google.android.providers.media.module
+ 1484 u0_a132      20   0  14G 302M 251M S  6.4  12.2   0:02.66 com.google.android.gms
+  321 root         20   0  10G 2.0M 2.0M S  6.4   0.0   0:00.28 dhcpclient -i wlan0 --no-gateway
+   23 root         20   0    0    0    0 S  6.4   0.0   0:00.37 [ksoftirqd/1]
+ 4499 shell        20   0  10G 5.2M 4.2M R  3.2   0.2   0:00.04 top -n 1 -b
+ 3608 u0_i9000     10 -10 231G 153M 100M S  3.2   6.1   0:00.45 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+ 2081 u0_a155      20   0  13G 107M  75M S  3.2   4.3   0:00.31 com.google.android.contacts
