@@ -1,0 +1,20 @@
+Tasks: 326 total,   3 running, 323 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2356824K used,   177728K free,     5704K buffers
+ Swap:  1900908K total,   442112K used,  1458796K free,   988000K cached
+200%cpu  46%user  43%nice 100%sys   4%idle   0%iow   0%irq   7%sirq   7%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 2983 u0_a192      10 -10  29G 157M 121M S 42.8   6.3   0:03.94 app.ma3refa
+ 1380 u0_a132      20   0  14G 268M 197M S 21.4  10.8   0:11.13 com.google.android.gms.persistent
+  519 system       18  -2  15G 293M 203M S 21.4  11.8   0:29.32 system_server
+ 1747 u0_a131      20   0  30G 256M 198M S 14.2  10.3   0:02.39 com.google.android.googlequicksearchbox:search
+ 4433 u0_a129      20   0  13G 178M 136M S 10.7   7.1   0:01.20 com.google.android.apps.messaging
+ 1722 u0_a156      20   0  14G 154M 116M S 10.7   6.2   0:01.08 com.google.android.apps.youtube.music
+  829 u0_a168      20   0  14G 189M 128M S 10.7   7.6   0:04.44 com.android.systemui
+ 5014 u0_a131      20   0  14G 140M 106M R  7.1   5.6   0:00.09 com.google.android.googlequicksearchbox
+ 3388 u0_a132      20   0  13G 170M 119M S  7.1   6.8   0:04.30 com.google.android.gms.unstable
+ 1964 root          0 -20    0    0    0 D  7.1   0.0   0:00.39 [kworker/1:3H+kverityd]
+ 1686 u0_a131      20   0  14G 166M 130M S  7.1   6.6   0:00.54 com.google.android.googlequicksearchbox:interactor
+ 5056 shell        20   0  10G 5.0M 4.2M R  3.5   0.2   0:00.02 top -n 1 -b
+ 2198 u0_a87       20   0  13G 103M  75M S  3.5   4.1   0:00.16 android.process.media
+ 2127 u0_a155      20   0  13G  99M  70M S  3.5   3.9   0:00.30 com.google.android.contacts
+ 1842 u0_a132      20   0  13G  77M  51M S  3.5   3.1   0:00.63 com.google.process.gservices
