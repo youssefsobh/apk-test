@@ -57,6 +57,8 @@ jobs:
             adb shell getprop ro.build.version.sdk > out/sdk.txt 2>&1
             adb install -r apk/app.apk > out/install.txt 2>&1; echo "install_exit=$?" >> out/install.txt
             adb shell pm list packages | grep -i '${{ inputs.package_name }}' >> out/install.txt 2>&1
+            adb shell wm size 1080x1920
+            adb shell wm density 420
             adb shell am start -W -n '${{ inputs.package_name }}/${{ inputs.activity }}' > out/start.txt 2>&1; echo "start_exit=$?" >> out/start.txt
             sleep ${{ inputs.boot_wait_seconds }}
             adb exec-out screencap -p > out/shot-01.png
