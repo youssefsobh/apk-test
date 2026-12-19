@@ -1,0 +1,3 @@
+Performing Streamed Install
+Success
+install_exit=0
