@@ -1,0 +1,20 @@
+Tasks: 327 total,   3 running, 324 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2387612K used,   146940K free,    16864K buffers
+ Swap:  1900908K total,   424960K used,  1475948K free,   953744K cached
+200%cpu  48%user  74%nice  52%sys  22%idle   0%iow   0%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+  827 u0_a168      20   0  14G 208M 143M S 40.7   8.3   0:04.35 com.android.systemui
+  519 system       18  -2  15G 316M 225M S 37.0  12.7   0:27.16 system_server
+ 1404 u0_a131      20   0  14G 210M 142M R 33.3   8.4   0:11.45 com.google.android.gms.persistent
+ 1690 u0_a132      20   0  31G 275M 218M S 11.1  11.1   0:03.21 com.google.android.googlequicksearchbox:search
+ 1453 u0_a131      20   0  14G 244M 181M S 11.1   9.8   0:04.06 com.google.android.gms
+ 4450 u0_a130      20   0  14G 178M 136M S  7.4   7.2   0:01.01 com.google.android.apps.messaging
+ 1680 u0_a156      20   0  14G 143M 108M S  7.4   5.7   0:00.87 com.google.android.apps.youtube.music
+ 1528 u0_a119      20   0  13G 106M  72M S  7.4   4.2   0:01.03 com.google.android.apps.wellbeing
+  452 logd         30  10  10G 3.2M 3.1M R  7.4   0.1   0:03.05 logcat -f /dev/hvc1 *:V
+ 4935 u0_a132      20   0  14G 155M 120M S  3.7   6.2   0:00.21 com.google.android.googlequicksearchbox
+  362 system       20   0  10G 4.9M 4.7M S  3.7   0.2   0:00.46 android.hardware.sensors-service.multihal
+ 5334 shell        20   0  10G 5.0M 4.1M R  0.0   0.2   0:00.02 top -n 1 -b
+ 5236 u0_a118      20   0  13G 164M 124M S  0.0   6.6   0:00.14 com.google.android.settings.intelligence
+ 5177 u0_a134      20   0  13G  73M  48M S  0.0   2.9   0:00.02 com.google.android.webview
+ 5060 u0_a130      20   0  13G 128M  93M S  0.0   5.1   0:00.15 com.google.android.apps.messaging:rcs
