@@ -1,20 +1,20 @@
-Tasks: 326 total,   2 running, 324 sleeping,   0 stopped,   0 zombie
-  Mem:  2534552K total,  2324392K used,   210160K free,    14308K buffers
- Swap:  1900908K total,   447232K used,  1453676K free,   939512K cached
-200%cpu  44%user  48%nice  93%sys   0%idle   4%iow   0%irq   7%sirq   4%host
+Tasks: 325 total,   2 running, 323 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2331092K used,   203460K free,     3648K buffers
+ Swap:  1900908K total,   579584K used,  1321324K free,   987140K cached
+200%cpu  88%user  27%nice  92%sys  12%idle   0%iow   4%irq   0%sirq   0%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 2760 u0_a192      10 -10  29G 117M  85M S 44.4   4.7   0:03.09 app.ma3refa
- 3333 u0_a130      20   0  14G 159M 106M S 25.9   6.4   0:03.38 com.google.android.gms.unstable
- 1409 u0_a130      20   0  14G 223M 152M S 25.9   8.9   0:09.79 com.google.android.gms.persistent
- 4498 u0_a128      20   0  13G 170M 131M S 22.2   6.8   0:01.21 com.google.android.apps.messaging
-  522 system       18  -2  15G 237M 162M S 11.1   9.5   0:22.44 system_server
- 2919 u0_i9000     10 -10 231G 121M  81M S  7.4   4.8   0:00.41 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
- 1888 u0_a132      20   0  31G 256M 196M S  7.4  10.3   0:02.85 com.google.android.googlequicksearchbox:search
- 5283 shell        20   0  10G 4.8M 4.0M R  3.7   0.1   0:00.01 top -n 1 -b
- 5147 root          0 -20    0    0    0 I  3.7   0.0   0:00.10 [kworker/1:7H-kblockd]
- 1459 u0_a130      20   0  14G 243M 180M S  3.7   9.8   0:03.85 com.google.android.gms
- 1081 u0_a169      20   0  13G 180M 124M S  3.7   7.2   0:03.29 com.google.android.apps.nexuslauncher
-  444 logd         30  10  10G 2.9M 2.8M S  3.7   0.1   0:03.06 logcat -f /dev/hvc1 *:V
-  187 root         20   0    0    0    0 S  3.7   0.0   0:00.73 [jbd2/dm-40-8]
-  130 logd         30  10  10G 6.0M 4.1M S  3.7   0.2   0:00.99 logd
-   41 root          0 -20    0    0    0 R  3.7   0.0   0:00.03 [kworker/u5:0+fscrypt_read_queue]
+ 1528 u0_a144      10 -10  13G 141M  97M S 42.3   5.7   0:03.89 com.google.android.inputmethod.latin
+  520 system       18  -2  15G 301M 211M S 38.4  12.1   0:29.04 system_server
+ 3250 u0_a192      10 -10  29G 137M 102M S 34.6   5.5   0:03.30 app.ma3refa
+   41 root         20   0    0    0    0 R 19.2   0.0   0:02.70 [kswapd0]
+ 1390 u0_a131      20   0  13G 202M 136M S 15.3   8.1   0:13.96 com.google.android.gms.persistent
+  839 u0_a187      20   0  13G 117M  87M S 11.5   4.7   0:01.20 com.google.android.permissioncontroller
+ 5243 shell        20   0  10G 5.2M 4.2M R  7.6   0.2   0:00.01 top -n 1 -b
+ 4114 u0_a140      20   0  14G 111M  83M S  3.8   4.4   0:00.41 com.google.android.gm
+ 3480 u0_i9000     10 -10 231G 127M  85M S  3.8   5.1   0:00.56 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+ 2067 u0_a155      20   0  13G  98M  71M S  3.8   3.9   0:00.33 com.google.android.contacts
+ 1719 u0_a138      20   0  14G 140M 109M S  3.8   5.6   0:01.24 com.google.android.youtube
+ 1702 u0_a132      20   0  30G 267M 212M S  3.8  10.7   0:03.21 com.google.android.googlequicksearchbox:search
+ 1688 u0_a156      20   0  14G 137M 107M S  3.8   5.5   0:01.03 com.google.android.apps.youtube.music
+ 1494 u0_a87       20   0  13G  86M  61M S  3.8   3.4   0:00.21 android.process.acore
+ 1424 u0_a131      20   0  14G 209M 151M S  3.8   8.4   0:04.33 com.google.android.gms
