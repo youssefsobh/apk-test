@@ -1,1 +1,1 @@
-  mCurrentFocus=Window{51fe238 u0 com.khareeta.game/com.khareeta.game.MainActivity}
+  mCurrentFocus=Window{8bc9258 u0 com.khareeta.game/com.khareeta.game.MainActivity}

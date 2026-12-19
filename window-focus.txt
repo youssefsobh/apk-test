@@ -1,2 +1,2 @@
-  mCurrentFocus=Window{51fe238 u0 com.khareeta.game/com.khareeta.game.MainActivity}
-  mFocusedApp=ActivityRecord{b868a37 u0 com.khareeta.game/.MainActivity t8}
+  mCurrentFocus=Window{8bc9258 u0 com.khareeta.game/com.khareeta.game.MainActivity}
+  mFocusedApp=ActivityRecord{d5af3b1 u0 com.khareeta.game/.MainActivity t8}
