@@ -1,20 +1,20 @@
-Tasks: 323 total,   2 running, 321 sleeping,   0 stopped,   0 zombie
-  Mem:  2534552K total,  2318068K used,   216484K free,    13924K buffers
- Swap:  1900908K total,   547584K used,  1353324K free,   947304K cached
-200%cpu  46%user  57%nice  79%sys   7%idle   0%iow   0%irq   7%sirq   4%host
+Tasks: 325 total,   4 running, 321 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2330016K used,   204536K free,     5764K buffers
+ Swap:  1900908K total,   457472K used,  1443436K free,   942780K cached
+200%cpu  96%user  44%nice  63%sys   4%idle   0%iow   0%irq   0%sirq   0%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
-  520 system       18  -2  15G 238M 146M S 39.2   9.6   0:29.32 system_server
- 1404 u0_a132      20   0  13G 235M 164M S 25.0   9.4   0:11.32 com.google.android.gms.persistent
- 4543 u0_a130      20   0  13G 183M 138M S 21.4   7.4   0:01.51 com.google.android.apps.messaging
- 3144 root          0 -20    0    0    0 I 10.7   0.0   0:01.52 [kworker/1:5H-kblockd]
-  841 u0_a171      20   0  13G 112M  80M S 10.7   4.5   0:01.23 com.google.android.permissioncontroller
-  456 logd         30  10  10G 3.0M 2.9M R 10.7   0.1   0:03.34 logcat -f /dev/hvc1 *:V
- 2182 u0_a155      20   0  13G  99M  71M S  7.1   4.0   0:00.29 com.google.android.contacts
- 1695 u0_a131      20   0  30G 262M 205M S  7.1  10.5   0:03.30 com.google.android.googlequicksearchbox:search
- 1083 u0_a169      20   0  13G 207M 144M S  7.1   8.3   0:03.71 com.google.android.apps.nexuslauncher
- 1046 system       20   0  13G 146M 110M S  7.1   5.8   0:00.77 com.android.settings
- 1044 radio        20   0  13G 101M  72M S  7.1   4.0   0:01.27 com.android.phone
- 5255 shell        20   0  10G 4.9M 3.9M R  3.5   0.1   0:00.02 top -n 1 -b
- 1614 u0_a126      20   0  13G 120M  82M S  3.5   4.8   0:02.51 com.google.android.as
- 1565 u0_a175      20   0  13G  69M  46M S  3.5   2.8   0:00.03 com.google.android.ext.services
- 1547 u0_a141      10 -10  13G 139M  94M S  3.5   5.6   0:05.49 com.google.android.inputmethod.latin
+ 1526 u0_a143      10 -10  14G 172M 103M S 48.1   6.9   0:04.73 com.google.android.inputmethod.latin
+ 1409 u0_a131      20   0  14G 219M 147M S 33.3   8.8   0:09.80 com.google.android.gms.persistent
+  518 system       18  -2  16G 331M 230M R 29.6  13.3   0:25.11 system_server
+ 2858 u0_i9000     10 -10 231G 106M  70M S 14.8   4.2   0:00.46 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+ 2630 u0_a192      10 -10  29G 119M  87M S 11.1   4.8   0:03.72 app.ma3refa
+ 1448 u0_a131      20   0  14G 250M 180M S 11.1  10.1   0:04.49 com.google.android.gms
+ 5115 shell        20   0  10G 5.0M 4.1M R  7.4   0.2   0:00.01 top -n 1 -b
+ 4481 u0_a130      20   0  14G 177M 136M S  7.4   7.1   0:00.85 com.google.android.apps.messaging
+ 3931 u0_a182      20   0  13G  78M  54M S  3.7   3.1   0:00.12 com.google.android.rkpdapp
+ 1674 u0_a132      20   0  14G 161M 125M S  3.7   6.4   0:00.50 com.google.android.googlequicksearchbox:interactor
+ 1082 u0_a169      20   0  13G 177M 123M S  3.7   7.1   0:03.58 com.google.android.apps.nexuslauncher
+ 1043 system       20   0  13G 141M 107M S  3.7   5.7   0:00.74 com.android.settings
+  833 u0_a190      20   0  13G 119M  87M S  3.7   4.8   0:01.07 com.google.android.permissioncontroller
+  454 logd         30  10  10G 3.1M 3.0M R  3.7   0.1   0:02.99 logcat -f /dev/hvc1 *:V
+  399 system       -3  -8  11G  15M  11M S  3.7   0.6   0:09.94 surfaceflinger
