@@ -1,0 +1,20 @@
+Tasks: 327 total,   2 running, 325 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2384080K used,   150472K free,    23936K buffers
+ Swap:  1900908K total,   497664K used,  1403244K free,   972908K cached
+200%cpu  46%user  19%nice 115%sys  12%idle   0%iow   0%irq   0%sirq   8%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3100 u0_a192      10 -10  30G 136M 103M S 57.6   5.4   0:03.52 app.ma3refa
+  523 system       18  -2  16G 300M 196M S 26.9  12.1   0:21.61 system_server
+ 4416 u0_a130      20   0  14G 184M 139M S 19.2   7.4   0:02.37 com.google.android.apps.messaging
+ 1699 u0_a132      20   0  31G 276M 222M S 19.2  11.1   0:02.90 com.google.android.googlequicksearchbox:search
+ 5242 u0_a118      20   0  14G  48M  26M S 15.3   1.9   0:00.00 <pre-initialized>
+ 1401 u0_a131      20   0  14G 220M 157M S 15.3   8.8   0:10.05 com.google.android.gms.persistent
+   53 root         20   0    0    0    0 I  7.6   0.0   0:01.14 [kworker/1:2-virtio_vsock]
+ 4874 u0_a130      20   0  14G 127M  92M S  3.8   5.1   0:00.14 com.google.android.apps.messaging:rcs
+ 3234 u0_i9000     10 -10 231G 127M  82M S  3.8   5.1   0:00.38 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+ 1450 u0_a131      20   0  14G 194M 135M S  3.8   7.8   0:03.37 com.google.android.gms
+  455 logd         30  10  10G 3.1M 3.0M R  3.8   0.1   0:02.84 logcat -f /dev/hvc1 *:V
+ 5257 shell        20   0  10G 5.0M 4.2M R  0.0   0.2   0:00.01 top -n 1 -b
+ 4954 u0_a134      20   0  13G  70M  47M S  0.0   2.8   0:00.01 com.google.android.webview
+ 4773 root          0 -20    0    0    0 I  0.0   0.0   0:00.05 [kworker/1:8H-kblockd]
+ 4715 u0_a132      20   0  14G 147M 118M S  0.0   5.9   0:00.22 com.google.android.googlequicksearchbox
