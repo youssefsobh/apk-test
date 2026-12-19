@@ -1,0 +1,20 @@
+Tasks: 317 total,   3 running, 314 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2388676K used,   145876K free,     8836K buffers
+ Swap:  1900908K total,   362496K used,  1538412K free,  1042084K cached
+200%cpu  89%user  37%nice  59%sys   7%idle   4%iow   0%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+  520 system       18  -2  15G 335M 228M S 48.1  13.5   0:22.16 system_server
+ 3196 u0_a132      20   0  13G 158M 113M S 37.0   6.3   0:01.45 com.google.android.gms.unstable
+ 1404 u0_a132      20   0  13G 198M 139M R 22.2   8.0   0:03.66 com.google.android.gms.persistent
+ 1459 u0_a132      20   0  14G 291M 232M S 18.5  11.7   0:02.44 com.google.android.gms
+ 1581 u0_a119      20   0  13G 245M 196M S 11.1   9.8   0:00.89 com.google.android.apps.wellbeing
+ 4193 u0_a142      20   0  14G 132M  97M S  7.4   5.3   0:00.21 com.google.android.gm
+  841 u0_a171      20   0  13G 115M  81M S  7.4   4.6   0:00.88 com.google.android.permissioncontroller
+ 4512 shell        20   0  10G 5.2M 4.2M R  3.7   0.2   0:00.01 top -n 1 -b
+ 2034 u0_a121      20   0  13G  84M  53M S  3.7   3.4   0:00.20 com.google.android.as.oss
+ 1760 u0_a132      20   0  13G  79M  50M S  3.7   3.1   0:00.25 com.google.process.gservices
+ 1695 u0_a131      20   0  30G 274M 209M S  3.7  11.0   0:02.22 com.google.android.googlequicksearchbox:search
+ 1631 u0_a188      20   0  13G  98M  64M S  3.7   3.9   0:00.32 com.google.android.providers.media.module
+ 1083 u0_a169      20   0  13G 145M  91M S  3.7   5.8   0:02.54 com.google.android.apps.nexuslauncher
+  467 media        20   0  11G  15M  14M S  3.7   0.6   0:00.17 mediaserver
+  456 logd         30  10  10G 3.1M 3.0M S  3.7   0.1   0:02.38 logcat -f /dev/hvc1 *:V

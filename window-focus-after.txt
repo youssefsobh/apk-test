@@ -1,1 +1,2 @@
-  mCurrentFocus=Window{421d2bd u0 app.ma3refa/app.ma3refa.MainActivity}
+  mCurrentFocus=null
+  mCurrentFocus=Window{49d2a6f u0 Application Not Responding: com.google.android.apps.nexuslauncher}
