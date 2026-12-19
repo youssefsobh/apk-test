@@ -51,16 +51,11 @@ jobs:
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           script: |
-            PKG="${{ inputs.package_name }}"
-            ACT="${{ inputs.activity }}"
             adb devices
             adb shell getprop ro.build.version.sdk > out/sdk.txt 2>&1
-            adb install -r apk/app.apk > out/install.txt 2>&1
-            echo "install_exit=$?" >> out/install.txt
-            adb shell pm list packages | grep -i "$PKG" >> out/install.txt 2>&1
-            adb shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.LAUNCHER "$PKG" | tail -1 > out/resolve.txt 2>&1
-            adb shell am start -W -n "$PKG/$ACT" > out/start.txt 2>&1
-            echo "start_exit=$?" >> out/start.txt
+            adb install -r apk/app.apk > out/install.txt 2>&1; echo "install_exit=$?" >> out/install.txt
+            adb shell pm list packages | grep -i '${{ inputs.package_name }}' >> out/install.txt 2>&1
+            adb shell am start -W -n '${{ inputs.package_name }}/${{ inputs.activity }}' > out/start.txt 2>&1; echo "start_exit=$?" >> out/start.txt
             sleep ${{ inputs.boot_wait_seconds }}
             adb exec-out screencap -p > out/shot-01.png
             adb shell dumpsys activity activities | grep -E 'mResumedActivity|topResumedActivity' > out/foreground.txt 2>&1
@@ -68,7 +63,7 @@ jobs:
             adb exec-out screencap -p > out/shot-02.png
             adb logcat -d > out/logcat.txt 2>&1
             ls -l out
-            grep -q "$PKG" out/foreground.txt
+            grep -q '${{ inputs.package_name }}' out/foreground.txt
 
       - name: Summarize results
         if: always()
@@ -78,8 +73,6 @@ jobs:
             cat out/sdk.txt 2>/dev/null
             echo '### Install'
             cat out/install.txt 2>/dev/null
-            echo '### Resolve launcher'
-            cat out/resolve.txt 2>/dev/null
             echo '### am start'
             cat out/start.txt 2>/dev/null
             echo '### Foreground activity'
