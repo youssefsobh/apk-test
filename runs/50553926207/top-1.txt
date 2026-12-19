@@ -1,0 +1,20 @@
+Tasks: 313 total,   3 running, 310 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2370864K used,   163688K free,     4884K buffers
+ Swap:  1900908K total,   271360K used,  1629548K free,  1060380K cached
+200%cpu  56%user  19%nice 115%sys   4%idle   0%iow   0%irq   0%sirq   7%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+  522 system       18  -2  15G 329M 241M S 51.8  13.2   0:15.38 system_server
+ 2760 u0_a192      10 -10  29G 186M 135M S 44.4   7.5   0:02.70 app.ma3refa
+ 1541 u0_a119      20   0  13G 146M 109M S 14.8   5.8   0:00.54 com.google.android.apps.wellbeing
+ 3977 u0_a176      20   0  13G  70M  44M S  7.4   2.8   0:00.01 com.google.android.rkpdapp
+ 1669 u0_a122      20   0  14G 158M 110M S  7.4   6.4   0:00.89 com.google.android.as
+ 1459 u0_a130      20   0  14G 282M 229M S  7.4  11.3   0:01.46 com.google.android.gms
+ 1409 u0_a130      20   0  14G 221M 164M R  7.4   8.9   0:02.30 com.google.android.gms.persistent
+  832 u0_a184      20   0  13G 109M  76M S  7.4   4.3   0:00.50 com.google.android.permissioncontroller
+  130 logd         30  10  10G 5.5M 4.0M S  7.4   0.2   0:00.59 logd
+ 3333 u0_a130      20   0  13G 144M 107M S  3.7   5.8   0:00.18 com.google.android.gms.unstable
+ 2919 u0_i9000     10 -10 231G 156M 103M S  3.7   6.2   0:00.30 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+ 2233 u0_a120      20   0  13G  82M  55M S  3.7   3.3   0:00.09 com.google.android.as.oss
+ 1895 u0_a139      20   0  14G 153M 116M S  3.7   6.1   0:00.59 com.google.android.youtube
+ 1520 u0_a144      10 -10  13G 142M 103M S  3.7   5.7   0:01.64 com.google.android.inputmethod.latin
+  478 wifi         20   0  10G 5.0M 4.6M S  3.7   0.2   0:00.01 wificond

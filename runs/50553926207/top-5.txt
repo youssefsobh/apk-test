@@ -1,0 +1,20 @@
+Tasks: 327 total,   1 running, 326 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2354984K used,   179568K free,    10600K buffers
+ Swap:  1900908K total,   607744K used,  1293164K free,  1089380K cached
+200%cpu  12%user  23%nice 104%sys  15%idle   4%iow   0%irq  15%sirq  27%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 2760 u0_a192      10 -10  29G 136M 100M S 65.3   5.4   0:04.10 app.ma3refa
+  522 system       18  -2  15G 309M 201M S 26.9  12.4   0:29.68 system_server
+ 1081 u0_a169      20   0  13G 162M 108M S 11.5   6.5   0:03.46 com.google.android.apps.nexuslauncher
+   44 root         20   0    0    0    0 I 11.5   0.0   0:02.41 [kworker/1:1-virtio_vsock]
+ 2040 u0_a87       20   0  13G 102M  77M S  7.6   4.1   0:00.60 android.process.media
+  832 u0_a184      20   0  13G  91M  63M S  7.6   3.6   0:01.05 com.google.android.permissioncontroller
+ 6098 shell        20   0  10G 4.9M 4.0M R  3.8   0.1   0:00.01 top -n 1 -b
+ 1888 u0_a132      20   0  31G 256M 198M S  3.8  10.3   0:03.65 com.google.android.googlequicksearchbox:search
+   23 root         20   0    0    0    0 S  3.8   0.0   0:00.96 [ksoftirqd/1]
+ 5870 system       20   0  13G  91M  69M S  0.0   3.6   0:00.03 com.android.settings
+ 5675 u0_a130      20   0  13G 110M  87M S  0.0   4.4   0:00.07 com.google.android.gms.ui
+ 5492 u0_a130      20   0  14G 215M 157M S  0.0   8.6   0:02.82 com.google.android.gms
+ 5429 u0_a118      20   0  13G  98M  77M S  0.0   3.9   0:00.04 com.google.android.settings.intelligence
+ 5416 u0_a130      20   0  14G 217M 153M S  0.0   8.7   0:11.80 com.google.android.gms.persistent
+ 5147 root          0 -20    0    0    0 I  0.0   0.0   0:00.71 [kworker/1:7H-kblockd]
