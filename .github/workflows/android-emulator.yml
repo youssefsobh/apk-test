@@ -1,0 +1,89 @@
+name: APK emulator test
+
+on:
+  workflow_dispatch:
+    inputs:
+      apk_url:
+        description: 'Direct public URL of the APK to test'
+        required: true
+        default: 'https://ma3refa-game.surge.sh/ma3refa-1.0.apk'
+      package_name:
+        description: 'Android package name (applicationId)'
+        required: true
+        default: 'app.ma3refa'
+      activity:
+        description: 'Launch activity, relative to package (e.g. .MainActivity)'
+        required: true
+        default: '.MainActivity'
+      api_level:
+        description: 'Emulator API level (34 recommended, 33 if slow)'
+        required: true
+        default: '34'
+      boot_wait_seconds:
+        description: 'Seconds to wait after launch before the first screenshot'
+        required: true
+        default: '10'
+
+jobs:
+  emulator-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Download APK
+        run: |
+          set -e
+          mkdir -p apk out
+          curl -fL --retry 3 --retry-delay 5 -o apk/app.apk "${{ inputs.apk_url }}"
+          ls -l apk/app.apk
+          file apk/app.apk || true
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Run app on emulator and capture
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ inputs.api_level }}
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: |
+            set -x
+            adb devices
+            adb install -r apk/app.apk
+            PKG="${{ inputs.package_name }}"
+            ACT="${{ inputs.activity }}"
+            adb shell am start -W -n "$PKG/$ACT" || adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1
+            sleep ${{ inputs.boot_wait_seconds }}
+            adb exec-out screencap -p > out/shot-01.png
+            adb shell dumpsys activity activities | grep -E 'mResumedActivity|topResumedActivity' > out/foreground.txt || true
+            sleep 8
+            adb exec-out screencap -p > out/shot-02.png
+            adb shell dumpsys window | grep -E 'mCurrentFocus|mFocusedApp' >> out/foreground.txt || true
+            adb logcat -d > out/logcat.txt || true
+            adb logcat -d -s AndroidRuntime:E chromium:E Capacitor:E CapacitorConsole:E cordova:E '*:S' > out/logcat-errors.txt || true
+            ls -l out
+
+      - name: Summarize log errors
+        if: always()
+        run: |
+          {
+            echo '### Foreground'
+            cat out/foreground.txt 2>/dev/null || echo '(none)'
+            echo
+            echo '### FATAL / AndroidRuntime / chromium errors'
+            grep -nE 'FATAL|AndroidRuntime|chromium|Capacitor|peerjs|net::ERR|Uncaught' out/logcat.txt 2>/dev/null | tail -100 || echo '(no matches)'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload screenshots and logcat
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: apk-test-output
+          path: out/
+          if-no-files-found: warn
+          retention-days: 14
