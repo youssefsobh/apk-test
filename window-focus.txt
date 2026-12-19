@@ -1,2 +1,2 @@
-  mCurrentFocus=Window{14e05d8 u0 app.ma3refa/app.ma3refa.MainActivity}
-  mFocusedApp=ActivityRecord{2c55115 u0 app.ma3refa/.MainActivity t8}
+  mCurrentFocus=Window{3c1753 u0 com.android.settings/com.android.settings.Settings}
+  mFocusedApp=ActivityRecord{429e618 u0 com.android.settings/.Settings t8}

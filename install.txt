@@ -1,4 +1,5 @@
 Performing Streamed Install
 Success
 install_exit=0
-package:app.ma3refa
+package:com.android.settings
+package:com.android.settings.auto_generated_rro_product__
