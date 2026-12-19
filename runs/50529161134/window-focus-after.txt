@@ -1,0 +1,1 @@
+  mCurrentFocus=Window{c870e0d u0 ImmersiveModeConfirmation}

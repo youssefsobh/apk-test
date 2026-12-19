@@ -1,1 +1,1 @@
-      topResumedActivity=ActivityRecord{556f6ad u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
+    topResumedActivity=ActivityRecord{fedca7b u0 com.khareeta.game/.MainActivity t8}

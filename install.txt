@@ -1,4 +1,4 @@
 Performing Streamed Install
 Success
 install_exit=0
-package-not-listed-yet
+package:com.khareeta.game

@@ -1,4 +1,8 @@
-Starting: Intent { cmp=app.ma3refa/.SplashActivity }
-Error type 3
-Error: Activity class {app.ma3refa/app.ma3refa.SplashActivity} does not exist.
+Starting: Intent { cmp=com.khareeta.game/.SplashActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.khareeta.game/.SplashActivity
+TotalTime: 2851
+WaitTime: 3156
+Complete
 start_exit=0
