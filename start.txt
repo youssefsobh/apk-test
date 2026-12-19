@@ -1,8 +1,4 @@
-Starting: Intent { cmp=com.khareeta.game/.MainActivity }
-Status: ok
-LaunchState: COLD
-Activity: com.khareeta.game/.MainActivity
-TotalTime: 2434
-WaitTime: 2459
-Complete
+Starting: Intent { cmp=app.ma3refa/.MainActivity }
+Error type 3
+Error: Activity class {app.ma3refa/app.ma3refa.MainActivity} does not exist.
 start_exit=0
