@@ -1,0 +1,20 @@
+Tasks: 322 total,   1 running, 321 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2326008K used,   208544K free,     1452K buffers
+ Swap:  1900908K total,   345600K used,  1555308K free,   909272K cached
+200%cpu  41%user  37%nice 122%sys   7%idle   0%iow   0%irq   4%sirq   4%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3198 u0_a131      20   0  14G 163M 114M S 48.1   6.5   0:02.66 com.google.android.gms.unstable
+   41 root         20   0    0    0    0 S 33.3   0.0   0:01.95 [kswapd0]
+ 1419 u0_a131      20   0  14G 226M 162M S 25.9   9.1   0:05.19 com.google.android.gms.persistent
+  518 system       18  -2  15G 259M 163M S 18.5  10.4   0:27.54 system_server
+ 3831 u0_a169      20   0  14G 211M 147M S 11.1   8.5   0:01.77 com.google.android.apps.nexuslauncher
+ 1467 u0_a131      20   0  14G 198M 137M S 11.1   8.0   0:03.24 com.google.android.gms
+ 4843 shell        20   0  10G 5.0M 4.1M R  7.4   0.2   0:00.02 top -n 1 -b
+  317 root         20   0  10G 3.1M 3.0M S  7.4   0.1   0:00.59 dhcpclient -i wlan0 --no-gateway
+   39 root         20   0    0    0    0 I  7.4   0.0   0:00.45 [kworker/1:1-virtio_vsock]
+ 4565 u0_a129      20   0  13G 144M 103M S  3.7   5.8   0:00.46 com.google.android.apps.messaging
+ 3636 u0_i9000     10 -10 231G 118M  67M S  3.7   4.7   0:00.37 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+ 2132 u0_a121      20   0  13G  82M  53M S  3.7   3.3   0:00.60 com.google.android.as.oss
+ 1648 u0_a177      20   0  13G  95M  65M S  3.7   3.8   0:00.44 com.google.android.providers.media.module
+  466 mediaex      20   0  11G  17M  15M S  3.7   0.6   0:00.29 media.extractor aextractor
+  373 system       20   0  10G 4.7M 4.6M S  3.7   0.1   0:00.31 android.hardware.sensors-service.multihal
