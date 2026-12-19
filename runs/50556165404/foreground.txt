@@ -1,0 +1,1 @@
+    topResumedActivity=ActivityRecord{664ac02 u0 app.ma3refa/.MainActivity t8}

@@ -1,2 +1,4 @@
-  mCurrentFocus=Window{7b2dd76 u0 app.ma3refa/app.ma3refa.MainActivity}
-  mFocusedApp=ActivityRecord{a9b86c2 u0 app.ma3refa/.MainActivity t8}
+  mCurrentFocus=Window{a84ed0f u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
+  mFocusedApp=ActivityRecord{2881eb1 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
+  mCurrentFocus=Window{533c97f u0 Application Not Responding: com.google.android.apps.nexuslauncher}
+  mFocusedApp=ActivityRecord{664ac02 u0 app.ma3refa/.MainActivity t8}
