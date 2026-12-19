@@ -31,7 +31,6 @@ jobs:
     steps:
       - name: Download APK
         run: |
-          set -e
           mkdir -p apk out
           curl -fL --retry 3 --retry-delay 5 -o apk/app.apk "${{ inputs.apk_url }}"
           ls -l apk/app.apk
@@ -52,31 +51,41 @@ jobs:
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           script: |
-            set -x
-            adb devices
-            adb install -r apk/app.apk
             PKG="${{ inputs.package_name }}"
             ACT="${{ inputs.activity }}"
-            adb shell am start -W -n "$PKG/$ACT" || adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1
+            adb devices
+            adb shell getprop ro.build.version.sdk > out/sdk.txt 2>&1
+            adb install -r apk/app.apk > out/install.txt 2>&1
+            echo "install_exit=$?" >> out/install.txt
+            adb shell pm list packages | grep -i "$PKG" >> out/install.txt 2>&1
+            adb shell cmd package resolve-activity --brief -a android.intent.action.MAIN -c android.intent.category.LAUNCHER "$PKG" | tail -1 > out/resolve.txt 2>&1
+            adb shell am start -W -n "$PKG/$ACT" > out/start.txt 2>&1
+            echo "start_exit=$?" >> out/start.txt
             sleep ${{ inputs.boot_wait_seconds }}
             adb exec-out screencap -p > out/shot-01.png
-            adb shell dumpsys activity activities | grep -E 'mResumedActivity|topResumedActivity' > out/foreground.txt || true
+            adb shell dumpsys activity activities | grep -E 'mResumedActivity|topResumedActivity' > out/foreground.txt 2>&1
             sleep 8
             adb exec-out screencap -p > out/shot-02.png
-            adb shell dumpsys window | grep -E 'mCurrentFocus|mFocusedApp' >> out/foreground.txt || true
-            adb logcat -d > out/logcat.txt || true
-            adb logcat -d -s AndroidRuntime:E chromium:E Capacitor:E CapacitorConsole:E cordova:E '*:S' > out/logcat-errors.txt || true
+            adb logcat -d > out/logcat.txt 2>&1
             ls -l out
+            grep -q "$PKG" out/foreground.txt
 
-      - name: Summarize log errors
+      - name: Summarize results
         if: always()
         run: |
           {
-            echo '### Foreground'
-            cat out/foreground.txt 2>/dev/null || echo '(none)'
-            echo
-            echo '### FATAL / AndroidRuntime / chromium errors'
-            grep -nE 'FATAL|AndroidRuntime|chromium|Capacitor|peerjs|net::ERR|Uncaught' out/logcat.txt 2>/dev/null | tail -100 || echo '(no matches)'
+            echo '### SDK'
+            cat out/sdk.txt 2>/dev/null
+            echo '### Install'
+            cat out/install.txt 2>/dev/null
+            echo '### Resolve launcher'
+            cat out/resolve.txt 2>/dev/null
+            echo '### am start'
+            cat out/start.txt 2>/dev/null
+            echo '### Foreground activity'
+            cat out/foreground.txt 2>/dev/null
+            echo '### Log errors (FATAL / AndroidRuntime / chromium / peerjs / net::ERR)'
+            grep -nE 'FATAL|AndroidRuntime|chromium|peerjs|net::ERR|Uncaught' out/logcat.txt 2>/dev/null | tail -60 || echo '(no matches)'
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload screenshots and logcat
