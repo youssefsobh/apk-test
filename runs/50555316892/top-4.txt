@@ -1,0 +1,20 @@
+Tasks: 325 total,   3 running, 322 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2395772K used,   138780K free,    13652K buffers
+ Swap:  1900908K total,   491520K used,  1409388K free,  1021236K cached
+200%cpu  38%user  65%nice  77%sys   8%idle   0%iow   0%irq  23%sirq   4%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 5508 u0_a131      20   0  13G 221M 151M R 42.3   8.9   0:14.61 com.google.android.gms.persistent
+  520 system       18  -2  15G 315M 204M S 34.6  12.7   0:47.38 system_server
+   24 root         20   0    0    0    0 I 19.2   0.0   0:03.10 [kworker/1:0-virtio_vsock]
+ 5578 u0_a131      20   0  14G 223M 168M R 15.3   9.0   0:02.85 com.google.android.gms
+ 2251 u0_a86       20   0  13G  87M  60M S 11.5   3.5   0:01.57 android.process.media
+  319 root         20   0  10G 1.6M 1.6M S 11.5   0.0   0:02.06 dhcpclient -i wlan0 --no-gateway
+ 4184 u0_a139      20   0  14G 115M  92M S  7.6   4.6   0:00.67 com.google.android.youtube
+ 3304 u0_a128      20   0  13G 110M  79M S  7.6   4.4   0:00.94 com.google.android.dialer
+   23 root         20   0    0    0    0 S  7.6   0.0   0:02.05 [ksoftirqd/1]
+ 6042 shell        20   0  10G 4.8M 4.0M R  3.8   0.1   0:00.01 top -n 1 -b
+ 4207 u0_a143      20   0  14G 107M  83M S  3.8   4.3   0:00.61 com.google.android.gm
+ 4145 u0_a123      20   0  13G  73M  51M S  3.8   2.9   0:00.07 com.google.android.projection.gearhead:shared
+ 2456 root          0 -20    0    0    0 I  3.8   0.0   0:01.35 [kworker/1:3H-kverityd]
+ 2139 u0_a154      20   0  13G 100M  71M S  3.8   4.0   0:00.49 com.google.android.contacts
+  451 logd         30  10  10G 3.0M 2.8M S  3.8   0.1   0:04.91 logcat -f /dev/hvc1 *:V
