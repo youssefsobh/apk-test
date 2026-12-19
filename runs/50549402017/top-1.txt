@@ -1,0 +1,20 @@
+Tasks: 318 total,   3 running, 315 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2348328K used,   186224K free,     4680K buffers
+ Swap:  1900908K total,   283136K used,  1617772K free,  1020984K cached
+200%cpu  89%user  18%nice  79%sys   7%idle   0%iow   0%irq   7%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3357 u0_a192      10 -10  29G 186M 131M S 42.8   7.5   0:02.86 app.ma3refa
+ 2726 u0_a131      20   0  13G 158M 111M R 32.1   6.3   0:00.43 com.google.android.gms.unstable
+ 1049 system       20   0  13G 122M  93M S 21.4   4.9   0:00.25 com.android.settings
+  520 system       18  -2  15G 268M 192M S 21.4  10.8   0:15.60 system_server
+ 1401 u0_a131      20   0  13G 212M 160M R  7.1   8.5   0:02.41 com.google.android.gms.persistent
+ 1086 u0_a169      20   0  13G 259M 186M S  7.1  10.4   0:02.59 com.google.android.apps.nexuslauncher
+ 4327 shell        20   0  10G 5.0M 4.1M R  3.5   0.2   0:00.01 top -n 1 -b
+ 4304 u0_a118      20   0  13G  82M  53M S  3.5   3.2   0:00.02 com.google.android.settings.intelligence
+ 3177 root          0 -20    0    0    0 I  3.5   0.0   0:00.31 [kworker/1:5H-kblockd]
+ 3024 u0_a128      20   0  13G 116M  79M S  3.5   4.6   0:00.38 com.google.android.dialer
+ 1686 u0_a132      20   0  30G 280M 206M S  3.5  11.2   0:01.59 com.google.android.googlequicksearchbox:search
+ 1643 u0_a131      20   0  13G  76M  49M S  3.5   3.0   0:00.17 com.google.process.gservices
+ 1606 u0_a126      20   0  14G 243M 197M S  3.5   9.8   0:00.88 com.google.android.as
+ 1445 u0_a131      20   0  13G 200M 148M S  3.5   8.0   0:01.58 com.google.android.gms
+ 1039 radio        20   0  13G 109M  77M S  3.5   4.4   0:00.73 com.android.phone

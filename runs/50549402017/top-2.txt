@@ -1,0 +1,20 @@
+Tasks: 326 total,   3 running, 323 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2348780K used,   185772K free,    10692K buffers
+ Swap:  1900908K total,   498432K used,  1402476K free,   935748K cached
+200%cpu  62%user  69%nice  65%sys   4%idle   0%iow   0%irq   8%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 1401 u0_a131      20   0  13G 214M 135M R 61.5   8.6   0:11.96 com.google.android.gms.persistent
+ 1445 u0_a131      20   0  14G 244M 182M S 34.6   9.8   0:03.63 com.google.android.gms
+ 4466 u0_a130      20   0  13G 183M 138M S 26.9   7.3   0:03.35 com.google.android.apps.messaging
+  520 system       18  -2  15G 271M 176M S 23.0  10.9   0:22.54 system_server
+ 2726 u0_a131      20   0  13G 164M 108M S  7.6   6.6   0:02.99 com.google.android.gms.unstable
+  829 u0_a168      20   0  13G 190M 131M S  7.6   7.6   0:03.64 com.android.systemui
+  450 logd         30  10  10G 3.0M 2.9M S  7.6   0.1   0:03.05 logcat -f /dev/hvc1 *:V
+ 4854 u0_a130      20   0  13G 125M  93M S  3.8   5.0   0:00.22 com.google.android.apps.messaging:rcs
+ 3024 u0_a128      20   0  13G 109M  76M S  3.8   4.3   0:00.56 com.google.android.dialer
+ 1850 u0_a85       20   0  13G  86M  60M S  3.8   3.4   0:00.18 android.process.acore
+ 1515 u0_a141      10 -10  13G 146M 101M S  3.8   5.8   0:04.24 com.google.android.inputmethod.latin
+  262 root          0 -20    0    0    0 I  3.8   0.0   0:00.93 [kworker/0:2H-kblockd]
+  186 root         20   0    0    0    0 S  3.8   0.0   0:00.95 [jbd2/dm-40-8]
+  156 keystore     20   0  10G 8.3M 7.2M S  3.8   0.3   0:00.07 keystore2 /data/misc/keystore
+   40 root          0 -20    0    0    0 I  3.8   0.0   0:00.52 [kworker/1:1H-kblockd]
