@@ -1,0 +1,20 @@
+Tasks: 315 total,   5 running, 310 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2286004K used,   248548K free,     7836K buffers
+ Swap:  1900908K total,   261888K used,  1639020K free,  1065112K cached
+200%cpu  47%user  15%nice  97%sys  26%idle   0%iow   0%irq   6%sirq   9%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3194 u0_a131      20   0  13G 148M 114M S 26.4   5.9   0:00.44 com.google.android.gms.unstable
+ 2606 u0_a192      10 -10  29G 189M 135M S 23.5   7.6   0:03.93 app.ma3refa
+ 1548 u0_a143      10 -10  13G 150M 102M S 11.7   6.0   0:02.30 com.google.android.inputmethod.latin
+  522 system       18  -2  15G 311M 224M R 11.7  12.5   0:22.59 system_server
+ 3744 root          0 -20    0    0    0 I  8.8   0.0   0:00.27 [kworker/1:5H-kblockd]
+ 2780 u0_i9000     10 -10 231G 151M  99M S  8.8   6.1   0:00.40 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+ 1394 u0_a131      20   0  13G 222M 174M S  8.8   8.9   0:02.75 com.google.android.gms.persistent
+   41 root         20   0    0    0    0 S  8.8   0.0   0:01.44 [kswapd0]
+ 1554 u0_a121      20   0  13G 141M 107M S  5.8   5.7   0:00.62 com.google.android.apps.wellbeing
+  836 u0_a173      20   0  13G  88M  58M R  5.8   3.5   0:00.87 com.google.android.permissioncontroller
+ 3925 shell        20   0  10G 5.0M 4.1M R  2.9   0.2   0:00.03 top -n 1 -b
+ 1101 u0_a168      20   0  13G 273M 205M S  2.9  11.0   0:01.38 com.google.android.apps.nexuslauncher
+  462 logd         30  10  10G 3.1M 3.0M R  2.9   0.1   0:02.40 logcat -f /dev/hvc1 *:V
+  370 system       20   0  10G 4.7M 4.5M S  2.9   0.1   0:00.15 android.hardware.sensors-service.multihal
+  322 root         20   0  10G 2.3M 2.3M S  2.9   0.0   0:00.07 dhcpclient -i wlan0 --no-gateway

@@ -1,0 +1,20 @@
+Tasks: 323 total,   2 running, 321 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2413624K used,   120928K free,    15960K buffers
+ Swap:  1900908K total,   387072K used,  1513836K free,  1009256K cached
+200%cpu  74%user  22%nice 100%sys   0%idle   0%iow   0%irq   0%sirq   4%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3194 u0_a131      20   0  13G 169M 118M S 66.6   6.8   0:03.76 com.google.android.gms.unstable
+  522 system       18  -2  15G 303M 218M R 33.3  12.2   0:28.16 system_server
+ 1448 u0_a131      20   0  14G 222M 161M S 29.6   8.9   0:03.84 com.google.android.gms
+ 1394 u0_a131      20   0  13G 238M 171M S 14.8   9.6   0:06.28 com.google.android.gms.persistent
+  322 root         20   0  10G 3.1M 3.1M S  7.4   0.1   0:00.84 dhcpclient -i wlan0 --no-gateway
+   36 root         20   0    0    0    0 I  7.4   0.0   0:01.84 [kworker/1:1-events]
+ 4769 shell        20   0  10G 5.0M 4.0M R  3.7   0.2   0:00.02 top -n 1 -b
+ 1708 u0_a131      20   0  13G  79M  52M S  3.7   3.1   0:00.66 com.google.process.gservices
+ 1101 u0_a168      20   0  13G 223M 162M S  3.7   9.0   0:02.77 com.google.android.apps.nexuslauncher
+  836 u0_a173      20   0  13G 121M  86M S  3.7   4.8   0:01.48 com.google.android.permissioncontroller
+  370 system       20   0  10G 4.6M 4.4M S  3.7   0.1   0:00.52 android.hardware.sensors-service.multihal
+  283 root          0 -20    0    0    0 I  3.7   0.0   0:01.46 [kworker/0:2H-kblockd]
+   23 root         20   0    0    0    0 S  3.7   0.0   0:00.81 [ksoftirqd/1]
+ 4368 u0_a138      20   0  13G  83M  57M S  0.0   3.3   0:00.03 com.google.android.marvin.talkback
+ 4365 u0_a184      20   0  13G  71M  45M S  0.0   2.8   0:00.02 com.google.android.healthconnect.controller
