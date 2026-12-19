@@ -1,1 +1,1 @@
-    topResumedActivity=ActivityRecord{955639 u0 app.ma3refa/.MainActivity t8}
+    topResumedActivity=ActivityRecord{7ea1446 u0 app.ma3refa/.MainActivity t8}
