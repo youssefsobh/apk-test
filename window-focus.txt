@@ -1,2 +1,2 @@
-  mCurrentFocus=Window{140eeed u0 com.ma3refa.game/com.ma3refa.game.MainActivity}
-  mFocusedApp=ActivityRecord{8c02ad2 u0 com.ma3refa.game/.MainActivity t8}
+  mCurrentFocus=Window{f9408fb u0 app.ma3refa/app.ma3refa.MainActivity}
+  mFocusedApp=ActivityRecord{a943542 u0 app.ma3refa/.MainActivity t8}
