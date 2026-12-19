@@ -1,8 +1,8 @@
-Starting: Intent { cmp=com.android.settings/.Settings }
+Starting: Intent { cmp=app.ma3refa/.MainActivity }
 Status: ok
-LaunchState: WARM
-Activity: com.android.settings/.homepage.SettingsHomepageActivity
-TotalTime: 4503
-WaitTime: 4563
+LaunchState: COLD
+Activity: app.ma3refa/.MainActivity
+TotalTime: 5951
+WaitTime: 5964
 Complete
 start_exit=0
