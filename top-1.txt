@@ -1,20 +1,20 @@
-Tasks: 323 total,   3 running, 320 sleeping,   0 stopped,   0 zombie
-  Mem:  2534552K total,  2364308K used,   170244K free,     9064K buffers
- Swap:  1900908K total,   330496K used,  1570412K free,   959560K cached
-200%cpu  39%user  23%nice 106%sys  32%idle   0%iow   0%irq   0%sirq   0%host
+Tasks: 324 total,   4 running, 320 sleeping,   0 stopped,   0 zombie
+  Mem:  2534556K total,  2364956K used,   169600K free,     7496K buffers
+ Swap:  1900912K total,   349440K used,  1551472K free,   920276K cached
+200%cpu  73%user  19%nice 112%sys  15%idle   4%iow   4%irq   0%sirq   4%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 3250 u0_a192      10 -10  29G 184M 129M S 67.7   7.4   0:02.77 app.ma3refa
- 4443 u0_a131      20   0  13G 112M  83M S 19.3   4.5   0:00.06 com.google.android.gms.ui
-  520 system       18  -2  15G 291M 198M S 16.1  11.7   0:22.00 system_server
- 4432 u0_a129      20   0  13G 125M  93M S  9.6   5.0   0:00.18 com.google.android.apps.messaging
- 3229 u0_a131      20   0  13G 170M 114M S  6.4   6.8   0:01.31 com.google.android.gms.unstable
- 1390 u0_a131      20   0  13G 176M 123M R  6.4   7.0   0:03.24 com.google.android.gms.persistent
- 4555 shell        20   0  10G 5.0M 4.0M R  3.2   0.2   0:00.01 top -n 1 -b
- 3480 u0_i9000     10 -10 231G 151M  93M S  3.2   6.0   0:00.45 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
- 1702 u0_a132      20   0  30G 247M 186M S  3.2   9.9   0:01.93 com.google.android.googlequicksearchbox:search
- 1686 u0_a131      20   0  13G  75M  50M S  3.2   3.0   0:00.26 com.google.process.gservices
- 1424 u0_a131      20   0  14G 241M 188M S  3.2   9.7   0:02.31 com.google.android.gms
- 1090 u0_a169      20   0  13G 219M 151M S  3.2   8.8   0:02.45 com.google.android.apps.nexuslauncher
- 1050 system       20   0  13G 146M 111M R  3.2   5.8   0:00.59 com.android.settings
-  476 media        20   0  11G  10M 8.8M S  3.2   0.3   0:00.17 mediaserver
-  459 logd         30  10  10G 3.1M 3.0M S  3.2   0.1   0:02.07 logcat -f /dev/hvc1 *:V
+ 3380 u0_a192      10 -10  29G 182M 128M S 61.5   7.3   0:03.14 app.ma3refa
+ 4239 u0_a118      20   0  13G 187M 142M S 30.7   7.5   0:00.19 com.google.android.settings.intelligence
+  523 system       18  -2  15G 338M 228M S 19.2  13.6   0:22.28 system_server
+ 3582 u0_i9000     10 -10 231G 143M  90M S 11.5   5.7   0:00.33 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+ 1426 u0_a131      20   0  13G 225M 165M R 11.5   9.0   0:03.31 com.google.android.gms.persistent
+ 3811 u0_a169      20   0  13G 286M 202M S  7.6  11.5   0:01.12 com.google.android.apps.nexuslauncher
+ 3461 u0_a131      20   0  13G 166M 118M S  7.6   6.7   0:01.22 com.google.android.gms.unstable
+ 1458 u0_a131      20   0  14G 236M 181M S  7.6   9.5   0:02.57 com.google.android.gms
+  462 logd         30  10  10G 2.9M 2.8M R  7.6   0.1   0:02.21 logcat -f /dev/hvc1 *:V
+ 4753 shell        20   0  10G 4.9M 4.0M R  3.8   0.2   0:00.02 top -n 1 -b
+ 4578 u0_a130      20   0  13G 142M 103M S  3.8   5.7   0:00.31 com.google.android.apps.messaging
+ 1958 u0_a89       20   0  13G  75M  50M S  3.8   3.0   0:00.03 com.android.providers.calendar
+  388 system       -3  -4  11G 8.0M 7.1M S  3.8   0.3   0:02.90 android.hardware.graphics.composer3-service.ranchu
+  131 logd         30  10  10G 5.4M 3.9M S  3.8   0.2   0:00.88 logd
+   39 root         20   0    0    0    0 I  3.8   0.0   0:00.13 [kworker/1:1-virtio_vsock]

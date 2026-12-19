@@ -1,0 +1,20 @@
+Tasks: 326 total,   1 running, 325 sleeping,   0 stopped,   0 zombie
+  Mem:  2534556K total,  2358984K used,   175572K free,     6572K buffers
+ Swap:  1900912K total,   459264K used,  1441648K free,   933664K cached
+200%cpu  67%user  70%nice  59%sys   0%idle   0%iow   0%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 1426 u0_a131      20   0  13G 225M 145M S 66.6   9.0   0:10.91 com.google.android.gms.persistent
+  523 system       18  -2  15G 322M 220M S 37.0  13.0   0:27.97 system_server
+ 1696 u0_a132      20   0  30G 279M 213M S 22.2  11.2   0:03.13 com.google.android.googlequicksearchbox:search
+ 5238 u0_a118      20   0  13G 181M 123M S 11.1   7.3   0:00.20 com.google.android.settings.intelligence
+ 1915 u0_a124      20   0  13G  78M  52M S  7.4   3.1   0:00.09 com.google.android.partnersetup
+  462 logd         30  10  10G 2.9M 2.8M S  7.4   0.1   0:02.98 logcat -f /dev/hvc1 *:V
+ 5338 shell        20   0  10G 5.1M 4.1M R  3.7   0.2   0:00.02 top -n 1 -b
+ 4578 u0_a130      20   0  13G 182M 141M S  3.7   7.3   0:01.24 com.google.android.apps.messaging
+ 2650 u0_a149      20   0  29G  97M  72M S  3.7   3.9   0:00.10 com.android.chrome
+ 1951 u0_a131      20   0  13G  74M  49M S  3.7   2.9   0:00.11 com.google.process.gapps
+ 1458 u0_a131      20   0  13G 238M 173M S  3.7   9.6   0:04.39 com.google.android.gms
+  189 root         20   0    0    0    0 S  3.7   0.0   0:00.58 [jbd2/dm-40-8]
+ 5153 u0_a134      20   0  13G  71M  45M S  0.0   2.8   0:00.01 com.google.android.webview
+ 5069 u0_a130      20   0  13G 127M  92M S  0.0   5.1   0:00.15 com.google.android.apps.messaging:rcs
+ 4977 u0_a132      20   0  14G 159M 118M S  0.0   6.4   0:00.20 com.google.android.googlequicksearchbox
