@@ -1,0 +1,20 @@
+Tasks: 322 total,   1 running, 321 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2302576K used,   231976K free,    13280K buffers
+ Swap:  1900908K total,   457472K used,  1443436K free,   972264K cached
+200%cpu  21%user  72%nice  86%sys  10%idle   0%iow   3%irq   7%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 1407 u0_a131      20   0  14G 233M 170M S 51.7   9.4   0:14.86 com.google.android.gms.persistent
+ 1544 u0_a142      10 -10  13G 152M 104M S 41.3   6.1   0:04.09 com.google.android.inputmethod.latin
+  522 system       18  -2  15G 341M 238M S 31.0  13.7   0:39.50 system_server
+ 4110 u0_a139      20   0  14G 108M  86M S 13.7   4.3   0:01.12 com.google.android.youtube
+  188 root         20   0    0    0    0 D 13.7   0.0   0:00.86 [jbd2/dm-40-8]
+   40 root          0 -20    0    0    0 I 10.3   0.0   0:00.60 [kworker/1:1H-kblockd]
+ 5189 shell        20   0  10G 5.1M 4.2M R  6.8   0.2   0:00.02 top -n 1 -b
+ 1455 u0_a131      20   0  14G 251M 187M S  6.8  10.1   0:05.39 com.google.android.gms
+  458 logd         30  10  10G 3.0M 2.9M S  3.4   0.1   0:04.80 logcat -f /dev/hvc1 *:V
+  377 system       20   0  10G 4.0M 4.0M S  3.4   0.1   0:00.87 android.hardware.sensors-service.multihal
+  318 root         20   0  10G 1.8M 1.8M S  3.4   0.0   0:00.92 dhcpclient -i wlan0 --no-gateway
+  117 root         20   0    0    0    0 I  3.4   0.0   0:00.29 [kworker/u4:2-ext4-rsv-conversion]
+   50 root          0 -20    0    0    0 I  3.4   0.0   0:00.89 [kworker/0:1H-kverityd]
+   39 root         20   0    0    0    0 I  3.4   0.0   0:00.70 [kworker/1:1-kdmflush/254:40]
+ 5067 u0_a132      20   0  14G 166M 126M S  0.0   6.6   0:00.29 com.google.android.googlequicksearchbox
