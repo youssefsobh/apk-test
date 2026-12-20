@@ -1,4 +1,4 @@
 Performing Streamed Install
 Success
 install_exit=0
-package:app.ma3refa
+package:com.ma3refa.game
