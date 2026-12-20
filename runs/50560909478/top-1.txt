@@ -1,0 +1,20 @@
+Tasks: 326 total,   2 running, 324 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2423456K used,   111092K free,    12068K buffers
+ Swap:  1900904K total,   472064K used,  1428840K free,  1046220K cached
+200%cpu  68%user  54%nice  50%sys  25%idle   4%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+  523 system       18  -2  15G 256M 173M S 57.1  10.3   0:34.01 system_server
+ 1424 u0_a130      20   0  13G 211M 147M S 46.4   8.5   0:14.03 com.google.android.gms.persistent
+ 3967 u0_a146      20   0  14G 131M 100M S 17.8   5.2   0:00.35 com.google.android.gm
+ 1586 u0_a119      20   0  13G 104M  67M S  7.1   4.2   0:00.89 com.google.android.apps.wellbeing
+  840 u0_a180      20   0  13G 124M  89M S  7.1   5.0   0:01.80 com.google.android.permissioncontroller
+ 5121 shell        20   0  10G 5.0M 4.0M R  3.5   0.2   0:00.02 top -n 1 -b
+ 4334 u0_a131      20   0  13G 182M 140M S  3.5   7.3   0:01.28 com.google.android.apps.messaging
+ 4089 root          0 -20    0    0    0 I  3.5   0.0   0:00.31 [kworker/1:5H-kblockd]
+ 1833 u0_a139      20   0  14G 134M 108M S  3.5   5.3   0:01.40 com.google.android.youtube
+ 1498 u0_a130      20   0  13G 206M 144M S  3.5   8.3   0:05.30 com.google.android.gms
+  455 logd         30  10  10G 3.0M 2.9M S  3.5   0.1   0:03.59 logcat -f /dev/hvc1 *:V
+  398 audioserver  20   0  11G  10M 8.7M S  3.5   0.3   0:00.23 audioserver
+  358 system       20   0  10G 4.4M 4.3M S  3.5   0.1   0:00.56 android.hardware.sensors-service.multihal
+ 4991 u0_a132      20   0  14G 150M 110M S  0.0   6.0   0:00.19 com.google.android.googlequicksearchbox
+ 4935 u0_a133      20   0  13G  73M  47M S  0.0   2.9   0:00.02 com.google.android.webview
