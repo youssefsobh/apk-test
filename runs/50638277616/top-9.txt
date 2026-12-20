@@ -1,0 +1,20 @@
+Tasks: 323 total,   1 running, 322 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2265336K used,   269216K free,    11408K buffers
+ Swap:  1900908K total,   557312K used,  1343596K free,   985560K cached
+200%cpu  12%user  19%nice  23%sys 142%idle   0%iow   0%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+  519 system       18  -2  15G 331M 222M S 23.0  13.3   0:41.25 system_server
+ 1783 u0_a132      20   0  30G 280M 213M S  7.6  11.3   0:05.46 com.google.android.googlequicksearchbox:search
+ 1074 u0_a169      20   0  13G 151M  98M S  7.6   6.1   0:03.90 com.google.android.apps.nexuslauncher
+ 6153 shell        20   0  10G 5.0M 4.2M R  3.8   0.2   0:00.00 top -n 1 -b
+ 1488 u0_a85       20   0  13G  91M  63M S  3.8   3.6   0:00.33 android.process.acore
+  829 u0_a168      20   0  13G 193M 128M S  3.8   7.8   0:04.28 com.android.systemui
+  450 logd         30  10  10G 3.1M 2.9M S  3.8   0.1   0:05.11 logcat -f /dev/hvc1 *:V
+  358 system       20   0  10G 4.4M 4.3M S  3.8   0.1   0:00.96 android.hardware.sensors-service.multihal
+  185 root         20   0    0    0    0 S  3.8   0.0   0:01.77 [jbd2/dm-40-8]
+   36 root         20   0    0    0    0 I  3.8   0.0   0:01.60 [kworker/1:1-virtio_vsock]
+    1 root         20   0  10G 3.9M 2.9M S  3.8   0.1   0:04.49 init second_stage
+ 5581 u0_a131      20   0  13G 110M  87M S  0.0   4.4   0:00.07 com.google.android.gms.ui
+ 5443 u0_a131      20   0  13G 212M 155M S  0.0   8.5   0:03.34 com.google.android.gms
+ 5328 u0_a131      20   0  13G 220M 153M S  0.0   8.9   0:17.06 com.google.android.gms.persistent
+ 5323 root          0 -20    0    0    0 I  0.0   0.0   0:00.02 [kworker/1:7H-kverityd]
