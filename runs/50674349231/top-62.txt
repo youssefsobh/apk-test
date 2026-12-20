@@ -1,0 +1,20 @@
+Tasks: 275 total,   1 running, 274 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2082280K used,   452272K free,    19816K buffers
+ Swap:  1900908K total,   417792K used,  1483116K free,  1026504K cached
+200%cpu   4%user   0%nice   8%sys 188%idle   0%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+  996 network_stack 20  0  13G  89M  62M S  7.6   3.5   0:00.45 com.android.networkstack.process
+ 7788 shell        20   0  10G 4.7M 3.9M R  3.8   0.1   0:00.01 top -n 1 -b
+   23 root         20   0    0    0    0 S  3.8   0.0   0:01.50 [ksoftirqd/1]
+ 7741 root         20   0    0    0    0 I  0.0   0.0   0:00.08 [kworker/1:1-virtio_vsock]
+ 6822 root         20   0    0    0    0 I  0.0   0.0   0:00.40 [kworker/1:0-virtio_vsock]
+ 6538 root         20   0    0    0    0 I  0.0   0.0   0:00.15 [kworker/u4:1-phy1]
+ 5492 u0_a131      20   0  13G 113M  90M S  0.0   4.5   0:00.13 com.google.android.gms.ui
+ 5292 u0_a131      20   0  13G 191M 155M S  0.0   7.7   0:05.09 com.google.android.gms
+ 5275 u0_a131      20   0  13G 217M 154M S  0.0   8.7   0:24.48 com.google.android.gms.persistent
+ 4779 u0_a130      20   0  13G 129M  96M S  0.0   5.2   0:00.25 com.google.android.apps.messaging:rcs
+ 4299 u0_a138      20   0  13G  84M  60M S  0.0   3.3   0:00.07 com.google.android.marvin.talkback
+ 4291 u0_a130      20   0  13G 165M 143M S  0.0   6.6   0:11.07 com.google.android.apps.messaging
+ 4103 u0_a141      20   0  14G  97M  78M S  0.0   3.9   0:00.54 com.google.android.gm
+ 4051 u0_a123      20   0  13G  77M  53M S  0.0   3.1   0:00.09 com.google.android.projection.gearhead:shared
+ 3627 u0_a189      20   0  13G  79M  56M S  0.0   3.1   0:00.16 com.google.android.rkpdapp
