@@ -1,0 +1,20 @@
+Tasks: 326 total,   1 running, 325 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2368848K used,   165700K free,    31764K buffers
+ Swap:  1900904K total,   449792K used,  1451112K free,   963336K cached
+200%cpu  29%user  68%nice  82%sys   7%idle   0%iow   0%irq   7%sirq   7%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 5214 u0_a131      20   0  13G 253M 185M S 53.5  10.2   0:03.75 com.google.android.gms.persistent
+ 4374 u0_a130      20   0  13G 193M 143M S 35.7   7.7   0:05.15 com.google.android.apps.messaging
+  522 system       18  -2  15G 261M 170M S 28.5  10.5   0:31.45 system_server
+ 3163 u0_a131      20   0  13G 171M 116M S 17.8   6.9   0:04.13 com.google.android.gms.unstable
+ 5219 u0_a131      20   0  14G 313M 240M S 10.7  12.6   0:01.13 com.google.android.gms
+   54 root         20   0    0    0    0 I 10.7   0.0   0:01.51 [kworker/1:2-events]
+   23 root         20   0    0    0    0 S  7.1   0.0   0:01.05 [ksoftirqd/1]
+ 5616 shell        20   0  10G 5.0M 4.0M R  3.5   0.2   0:00.02 top -n 1 -b
+ 1936 u0_a131      20   0  13G  73M  49M S  3.5   2.9   0:00.14 com.google.process.gapps
+ 1882 u0_a85       20   0  13G  90M  62M S  3.5   3.6   0:00.23 android.process.acore
+  457 logd         30  10  10G 3.1M 2.9M S  3.5   0.1   0:03.58 logcat -f /dev/hvc1 *:V
+  379 system       20   0  10G 4.1M 4.0M S  3.5   0.1   0:00.58 android.hardware.sensors-service.multihal
+  338 statsd       20   0  10G 3.3M 3.0M S  3.5   0.1   0:00.63 statsd
+  324 root         20   0  10G 2.0M 2.0M S  3.5   0.0   0:01.00 dhcpclient -i wlan0 --no-gateway
+  191 root         20   0    0    0    0 S  3.5   0.0   0:01.18 [jbd2/dm-40-8]
