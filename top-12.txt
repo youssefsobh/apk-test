@@ -1,20 +1,20 @@
-Tasks: 319 total,   1 running, 318 sleeping,   0 stopped,   0 zombie
-  Mem:  2532416K total,  2343152K used,   189264K free,    46544K buffers
- Swap:  1899308K total,   669696K used,  1229612K free,  1170100K cached
-200%cpu   0%user   0%nice   4%sys 196%idle   0%iow   0%irq   0%sirq   0%host
+Tasks: 323 total,   1 running, 322 sleeping,   0 stopped,   0 zombie
+  Mem:  2532420K total,  2372416K used,   160004K free,    31388K buffers
+ Swap:  1899308K total,   672512K used,  1226796K free,  1171804K cached
+200%cpu   4%user   0%nice   0%sys 196%idle   0%iow   0%irq   0%sirq   0%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 4518 shell        20   0  10G 4.7M 3.8M R  4.0   0.1   0:00.01 top -n 1 -b
-  407 system       -3   0  10G 5.2M 4.3M S  4.0   0.2   0:03.91 android.hardware.graphics.composer3-service.ranchu
-  399 system       20   0  10G 4.2M 3.9M S  4.0   0.1   0:02.07 android.hardware.sensors-service.multihal
- 4447 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/u4:4]
- 4197 u0_a139      20   0  15G  88M  65M S  0.0   3.5   0:00.05 com.google.android.settings.intelligence
- 3514 u0_a193      20   0  15G  84M  56M S  0.0   3.4   0:00.12 com.google.android.ext.services
- 3445 u0_a145      20   0  31G 102M  78M S  0.0   4.1   0:00.12 com.android.chrome
- 3393 u0_a135      20   0  15G 144M 106M S  0.0   5.8   0:00.47 com.google.android.apps.messaging:rcs
- 3341 root          0 -20    0    0    0 I  0.0   0.0   0:00.04 [kworker/u5:3-blk_crypto_wq]
- 3195 u0_a165      20   0  15G  95M  72M S  0.0   3.8   0:00.08 com.google.android.marvin.talkback
- 3186 u0_a188      20   0  15G  76M  52M S  0.0   3.0   0:00.02 com.google.android.healthconnect.controller
- 3183 u0_a130      20   0  31G 129M 106M S  0.0   5.2   0:00.46 com.google.android.apps.safetyhub
- 3168 u0_a143      20   0  15G 141M 118M S  0.0   5.6   0:00.30 com.google.android.gms.ui
- 3150 u0_a135      20   0  16G 231M 169M S  0.0   9.3   0:12.10 com.google.android.apps.messaging
- 3027 u0_a198      20   0  15G  74M  51M S  0.0   2.9   0:00.01 com.google.android.ondevicepersonalization.services
+  379 system       20   0  10G 4.6M 4.4M S  4.0   0.1   0:02.02 android.hardware.sensors-service.multihal
+ 4707 shell        20   0  10G 4.7M 3.8M R  0.0   0.1   0:00.01 top -n 1 -b
+ 4706 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:0]
+ 4189 root          0 -20    0    0    0 I  0.0   0.0   0:00.01 [kworker/u5:3-fscrypt_read_queue]
+ 4163 root          0 -20    0    0    0 I  0.0   0.0   0:00.33 [kworker/1:8H-kverityd]
+ 3884 u0_a204      20   0  15G  85M  58M S  0.0   3.4   0:00.10 com.google.android.ext.services
+ 3873 u0_a140      20   0  15G 108M  86M S  0.0   4.3   0:00.34 com.google.android.settings.intelligence
+ 3707 u0_a134      20   0  15G 136M 102M S  0.0   5.5   0:00.49 com.google.android.apps.messaging:rcs
+ 3546 u0_a167      20   0  15G  96M  73M S  0.0   3.8   0:00.08 com.google.android.marvin.talkback
+ 3517 u0_a193      20   0  15G  76M  54M S  0.0   3.0   0:00.02 com.google.android.healthconnect.controller
+ 3509 u0_a130      20   0  31G 103M  81M S  0.0   4.1   0:00.48 com.google.android.apps.safetyhub
+ 3500 u0_a143      20   0  16G 144M 122M S  0.0   5.8   0:00.33 com.google.android.gms.ui
+ 3489 u0_a134      20   0  16G 221M 164M S  0.0   8.9   0:11.01 com.google.android.apps.messaging
+ 3377 u0_a151      20   0  32G 104M  82M S  0.0   4.1   0:00.05 com.google.android.webview:webview_apk
+ 3311 u0_i9000     20   0  31G  75M  52M S  0.0   3.0   0:00.02 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
