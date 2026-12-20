@@ -1,20 +1,20 @@
-Tasks: 322 total,   2 running, 320 sleeping,   0 stopped,   0 zombie
-  Mem:  2534552K total,  2363876K used,   170676K free,    18416K buffers
- Swap:  1900908K total,   512768K used,  1388140K free,  1105452K cached
-200%cpu  19%user  31%nice 123%sys  12%idle   0%iow  15%irq   0%sirq   0%host
+Tasks: 323 total,   1 running, 322 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2272572K used,   261980K free,    12460K buffers
+ Swap:  1900908K total,   564480K used,  1336428K free,  1003688K cached
+200%cpu  46%user  18%nice  86%sys   0%idle   0%iow   0%irq  14%sirq  36%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
-  458 logd         30  10  10G 3.0M 2.9M R 84.6   0.1   0:15.24 logcat -f /dev/hvc1 *:V
- 1652 u0_a132      10 -10  31G 305M 236M S 57.6  12.3   0:07.98 com.google.android.googlequicksearchbox:search
-  522 system       18  -2  15G 268M 167M S 15.3  10.8   1:00.16 system_server
-   40 root          0 -20    0    0    0 I  7.6   0.0   0:01.00 [kworker/1:1H-kblockd]
- 6443 shell        20   0  10G 5.0M 4.2M R  3.8   0.2   0:00.02 top -n 1 -b
- 5510 u0_a131      20   0  13G 222M 155M S  3.8   8.9   0:28.52 com.google.android.gms.persistent
-  380 wifi         20   0  10G 3.5M 3.4M S  3.8   0.1   0:00.01 android.hardware.wifi-service
-   39 root         20   0    0    0    0 I  3.8   0.0   0:02.55 [kworker/1:1-virtio_vsock]
- 5781 u0_a131      20   0  13G 111M  87M S  0.0   4.4   0:00.10 com.google.android.gms.ui
- 5620 u0_a131      20   0  14G 219M 159M S  0.0   8.8   0:05.60 com.google.android.gms
- 5522 u0_a118      20   0  13G 100M  69M S  0.0   4.0   0:00.67 com.google.android.settings.intelligence
- 5270 u0_a134      20   0  13G  71M  48M S  0.0   2.8   0:00.02 com.google.android.webview
- 5067 u0_a132      20   0  14G 156M 128M S  0.0   6.2   0:00.42 com.google.android.googlequicksearchbox
- 4956 u0_a130      20   0  13G 127M  94M S  0.0   5.1   0:00.40 com.google.android.apps.messaging:rcs
- 4845 root          0 -20    0    0    0 I  0.0   0.0   0:00.46 [kworker/1:7H-kverityd]
+ 1783 u0_a132      20   0  30G 283M 216M S 60.7  11.4   0:06.14 com.google.android.googlequicksearchbox:search
+   36 root         20   0    0    0    0 I 32.1   0.0   0:01.86 [kworker/1:1-events]
+ 5328 u0_a131      20   0  13G 218M 153M S 17.8   8.8   0:17.13 com.google.android.gms.persistent
+  519 system       18  -2  15G 325M 222M S 14.2  13.1   0:41.69 system_server
+  320 root         20   0  10G 2.1M 2.1M S 14.2   0.0   0:01.87 dhcpclient -i wlan0 --no-gateway
+   23 root         20   0    0    0    0 S 10.7   0.0   0:01.83 [ksoftirqd/1]
+ 5443 u0_a131      20   0  13G 215M 159M S  7.1   8.6   0:03.42 com.google.android.gms
+ 6252 shell        20   0  10G 4.9M 4.1M R  3.5   0.2   0:00.03 top -n 1 -b
+ 2943 root          0 -20    0    0    0 I  3.5   0.0   0:00.63 [kworker/1:4H-kblockd]
+  132 lmkd         -2   0  10G 2.7M 2.2M S  3.5   0.1   0:00.51 lmkd
+ 5581 u0_a131      20   0  13G 110M  87M S  0.0   4.4   0:00.07 com.google.android.gms.ui
+ 5323 root          0 -20    0    0    0 I  0.0   0.0   0:00.02 [kworker/1:7H-kverityd]
+ 5047 u0_a134      20   0  13G  69M  47M S  0.0   2.8   0:00.02 com.google.android.webview
+ 4970 u0_a118      20   0  13G 109M  87M S  0.0   4.4   0:00.32 com.google.android.settings.intelligence
+ 4791 root          0 -20    0    0    0 I  0.0   0.0   0:00.78 [kworker/1:6H-kverityd]
