@@ -1,0 +1,20 @@
+Tasks: 320 total,   1 running, 319 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2278872K used,   255680K free,    18068K buffers
+ Swap:  1900908K total,   580352K used,  1320556K free,  1084928K cached
+200%cpu   4%user   0%nice  15%sys 169%idle   0%iow   0%irq   0%sirq  12%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 6949 shell        20   0  10G 4.8M 3.9M R  7.6   0.1   0:00.01 top -n 1 -b
+ 1672 u0_a132      20   0  14G 162M 123M S  3.8   6.5   0:01.21 com.google.android.googlequicksearchbox:interactor
+ 1084 u0_a169      10 -10  13G 148M  93M S  3.8   5.9   0:06.42 com.google.android.apps.nexuslauncher
+  398 system       -3  -8  11G  16M  11M S  3.8   0.6   0:09.39 surfaceflinger
+  395 audioserver  20   0  11G  11M  10M S  3.8   0.4   0:00.21 audioserver
+  386 system       -3 -10  10G 6.0M 5.1M S  3.8   0.2   0:05.40 android.hardware.graphics.composer3-service.ranchu
+  371 system       20   0  10G 4.3M 4.0M S  3.8   0.1   0:03.71 android.hardware.sensors-service.multihal
+ 6922 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/u5:0-blk_crypto_wq]
+ 6423 root         20   0    0    0    0 I  0.0   0.0   0:00.68 [kworker/1:0-virtio_vsock]
+ 6308 root          0 -20    0    0    0 I  0.0   0.0   0:00.05 [kworker/1:8H-kblockd]
+ 5742 u0_a134      20   0  13G  69M  46M S  0.0   2.7   0:00.02 com.google.android.webview
+ 5656 root          0 -20    0    0    0 I  0.0   0.0   0:00.05 [kworker/0:2H-kblockd]
+ 5588 u0_a131      20   0  13G 115M  92M S  0.0   4.6   0:00.12 com.google.android.gms.ui
+ 5469 u0_a131      20   0  14G 181M 147M S  0.0   7.3   0:03.19 com.google.android.gms
+ 5352 u0_a131      20   0  13G 214M 157M S  0.0   8.6   0:15.88 com.google.android.gms.persistent
