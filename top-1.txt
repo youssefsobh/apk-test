@@ -1,20 +1,20 @@
-Tasks: 324 total,   4 running, 320 sleeping,   0 stopped,   0 zombie
-  Mem:  2534552K total,  2341044K used,   193508K free,    16128K buffers
- Swap:  1900908K total,   401408K used,  1499500K free,  1009540K cached
-200%cpu  15%user  35%nice  68%sys  44%idle   0%iow   0%irq  12%sirq  26%host
+Tasks: 324 total,   3 running, 321 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2297316K used,   237232K free,    24632K buffers
+ Swap:  1900904K total,   475136K used,  1425768K free,   962196K cached
+200%cpu  31%user  81%nice  58%sys  27%idle   4%iow   0%irq   0%sirq   0%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
-   36 root         20   0    0    0    0 R 26.4   0.0   0:01.90 [kworker/1:1+events]
- 1423 u0_a131      20   0  14G 277M 185M S 23.5  11.1   0:17.67 com.google.android.gms.persistent
- 1562 u0_a140      10 -10  14G 150M 105M S 14.7   6.0   0:04.21 com.google.android.inputmethod.latin
-  522 system       18  -2  15G 333M 230M S 11.7  13.4   0:33.99 system_server
-  320 root         20   0  10G 2.1M 2.1M S  8.8   0.0   0:01.31 dhcpclient -i wlan0 --no-gateway
-   23 root         20   0    0    0    0 R  8.8   0.0   0:01.20 [ksoftirqd/1]
- 5049 shell        20   0  10G 5.1M 4.1M R  5.8   0.2   0:00.03 top -n 1 -b
- 1506 u0_a131      20   0  14G 221M 161M S  5.8   8.9   0:05.59 com.google.android.gms
- 1107 u0_a169      20   0  13G 194M 131M R  5.8   7.8   0:03.74 com.google.android.apps.nexuslauncher
-  387 system       -3 -10  10G 7.0M 6.2M S  5.8   0.2   0:02.63 android.hardware.graphics.composer3-service.ranchu
- 4903 u0_a132      20   0  14G 160M 118M S  2.9   6.4   0:00.22 com.google.android.googlequicksearchbox
- 2869 u0_a128      20   0  13G 108M  76M S  2.9   4.3   0:00.72 com.google.android.dialer
- 1674 u0_a125      20   0  14G 234M 193M S  2.9   9.4   0:02.82 com.google.android.as
-  455 logd         30  10  10G 3.0M 2.9M S  2.9   0.1   0:03.90 logcat -f /dev/hvc1 *:V
-  400 system       -3  -8  11G  16M  12M S  2.9   0.6   0:11.25 surfaceflinger
+ 4453 u0_a129      20   0  14G 197M 144M S 50.0   7.9   0:08.26 com.google.android.apps.messaging
+ 5313 u0_a132      20   0  13G 205M 147M S 42.3   8.2   0:05.01 com.google.android.gms.persistent
+  520 system       18  -2  15G 257M 170M R 34.6  10.3   0:31.72 system_server
+ 3826 u0_a169      20   0  13G 171M 114M S  7.6   6.8   0:02.38 com.google.android.apps.nexuslauncher
+ 5698 shell        20   0  10G 4.9M 4.0M R  3.8   0.1   0:00.01 top -n 1 -b
+ 4588 root          0 -20    0    0    0 I  3.8   0.0   0:00.37 [kworker/1:7H-kverityd]
+ 2665 u0_a149      20   0  29G  94M  71M S  3.8   3.7   0:00.11 com.android.chrome
+ 1741 u0_a139      20   0  14G 138M 112M S  3.8   5.5   0:01.19 com.google.android.youtube
+  830 u0_a168      20   0  14G 205M 135M S  3.8   8.2   0:03.86 com.android.systemui
+  454 logd         30  10  10G 2.9M 2.8M S  3.8   0.1   0:03.67 logcat -f /dev/hvc1 *:V
+  185 root         20   0    0    0    0 S  3.8   0.0   0:01.40 [jbd2/dm-40-8]
+   36 root         20   0    0    0    0 I  3.8   0.0   0:02.24 [kworker/1:1-virtio_vsock]
+   23 root         20   0    0    0    0 S  3.8   0.0   0:01.33 [ksoftirqd/1]
+ 5581 u0_a132      20   0  13G 115M  85M S  0.0   4.6   0:00.06 com.google.android.gms.ui
+ 5424 u0_a132      20   0  14G 281M 235M S  0.0  11.3   0:01.41 com.google.android.gms
