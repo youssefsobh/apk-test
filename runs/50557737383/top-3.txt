@@ -1,0 +1,20 @@
+Tasks: 324 total,   2 running, 322 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2323940K used,   210608K free,    12412K buffers
+ Swap:  1900904K total,   539136K used,  1361768K free,  1022436K cached
+200%cpu  46%user  50%nice 100%sys   4%idle   0%iow   0%irq   4%sirq   4%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 5322 u0_a132      20   0  13G 167M 122M R 38.4   6.7   0:00.38 com.google.android.gms.persistent
+ 4398 u0_a130      20   0  14G 190M 138M S 30.7   7.6   0:02.59 com.google.android.apps.messaging
+ 2895 u0_a192      10 -10  29G 123M  91M S 30.7   4.9   0:03.55 app.ma3refa
+  519 system       18  -2  15G 290M 198M S 26.9  11.7   0:20.86 system_server
+ 5414 u0_a132      20   0  13G 112M  84M S 11.5   4.5   0:00.03 com.google.android.gms
+ 3091 u0_i9000     10 -10 231G 116M  80M S 11.5   4.6   0:00.36 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+ 1768 u0_a132      20   0  13G  76M  52M S  7.6   3.0   0:00.41 com.google.process.gservices
+  455 logd         30  10  10G 3.1M 3.0M S  7.6   0.1   0:02.89 logcat -f /dev/hvc1 *:V
+ 5447 shell        20   0  10G 5.1M 4.2M R  3.8   0.2   0:00.01 top -n 1 -b
+ 2549 root          0 -20    0    0    0 I  3.8   0.0   0:00.32 [kworker/0:2H-kblockd]
+ 1624 u0_a131      20   0  14G 160M 129M S  3.8   6.4   0:00.42 com.google.android.googlequicksearchbox:interactor
+ 1014 bluetooth    20   0  13G  80M  58M S  3.8   3.2   0:00.21 com.google.android.bluetooth
+  186 root         20   0    0    0    0 S  3.8   0.0   0:00.84 [jbd2/dm-40-8]
+  181 root          0 -20    0    0    0 I  3.8   0.0   0:00.11 [kworker/u5:1-fscrypt_read_queue]
+   53 root         20   0    0    0    0 I  3.8   0.0   0:00.88 [kworker/1:2-events]
