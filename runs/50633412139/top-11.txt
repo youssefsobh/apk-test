@@ -1,0 +1,20 @@
+Tasks: 325 total,   2 running, 323 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2229596K used,   304956K free,    12328K buffers
+ Swap:  1900908K total,   568320K used,  1332588K free,   985400K cached
+200%cpu  31%user  12%nice  69%sys  38%idle   0%iow   0%irq  12%sirq  38%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 1765 u0_a132      20   0  31G 272M 209M S 57.6  11.0   0:05.63 com.google.android.googlequicksearchbox:search
+   36 root         20   0    0    0    0 R 26.9   0.0   0:03.19 [kworker/1:1+events]
+  322 root         20   0  10G 2.5M 2.4M S 15.3   0.1   0:02.16 dhcpclient -i wlan0 --no-gateway
+   23 root         20   0    0    0    0 S 11.5   0.0   0:02.41 [ksoftirqd/1]
+  522 system       18  -2  15G 317M 215M S  7.6  12.8   0:38.48 system_server
+   54 root         20   0    0    0    0 I  3.8   0.0   0:01.96 [kworker/1:2-events]
+ 6400 shell        20   0  10G 4.9M 4.1M R  0.0   0.1   0:00.02 top -n 1 -b
+ 5680 u0_a131      20   0  13G 109M  87M S  0.0   4.4   0:00.07 com.google.android.gms.ui
+ 5487 u0_a131      20   0  14G 215M 159M S  0.0   8.6   0:03.32 com.google.android.gms
+ 5433 u0_a131      20   0  14G 214M 154M S  0.0   8.6   0:16.79 com.google.android.gms.persistent
+ 5219 u0_a118      20   0  13G  79M  59M S  0.0   3.1   0:00.08 com.google.android.settings.intelligence
+ 5130 u0_a134      20   0  13G  68M  47M S  0.0   2.7   0:00.02 com.google.android.webview
+ 4948 u0_a129      20   0  13G 129M  96M S  0.0   5.1   0:00.25 com.google.android.apps.messaging:rcs
+ 4813 u0_a132      20   0  14G 139M 118M S  0.0   5.6   0:00.26 com.google.android.googlequicksearchbox
+ 4514 root          0 -20    0    0    0 I  0.0   0.0   0:00.13 [kworker/1:7H-kverityd]
