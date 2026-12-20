@@ -1,0 +1,20 @@
+Tasks: 322 total,   2 running, 320 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2344396K used,   190152K free,     7304K buffers
+ Swap:  1900904K total,   489472K used,  1411432K free,   998336K cached
+200%cpu  36%user  18%nice  93%sys  32%idle   4%iow   0%irq   0%sirq  18%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+  521 system       18  -2  15G 319M 213M S 32.1  12.8   0:46.22 system_server
+  387 system       -3 -10  11G 5.5M 4.7M S 28.5   0.2   0:04.66 android.hardware.graphics.composer3-service.ranchu
+ 5572 u0_a131      20   0  14G 218M 153M S 17.8   8.8   0:02.76 com.google.android.gms
+ 5505 u0_a131      20   0  14G 230M 152M S 17.8   9.2   0:13.40 com.google.android.gms.persistent
+ 3246 u0_a192      10 -10  13G 102M  68M S 17.8   4.1   0:01.92 com.ma3refa.game
+ 1071 u0_a169      20   0  13G 179M 120M S  7.1   7.2   0:05.43 com.google.android.apps.nexuslauncher
+ 1562 u0_a119      20   0  14G 246M 204M S  3.5   9.9   0:02.17 com.google.android.apps.wellbeing
+ 1045 radio        20   0  13G 100M  74M S  3.5   4.0   0:01.35 com.android.phone
+  829 u0_a168      20   0  14G 197M 131M S  3.5   7.9   0:04.51 com.android.systemui
+  441 logd         30  10  10G 3.0M 2.8M R  3.5   0.1   0:05.11 logcat -f /dev/hvc1 *:V
+  334 statsd       20   0  10G 3.4M 3.2M S  3.5   0.1   0:01.03 statsd
+  188 root         20   0    0    0    0 S  3.5   0.0   0:01.28 [jbd2/dm-40-8]
+   54 root         20   0    0    0    0 I  3.5   0.0   0:02.71 [kworker/1:2-kdmflush/254:40]
+   50 root          0 -20    0    0    0 I  3.5   0.0   0:02.56 [kworker/1:1H-kverityd]
+ 6093 shell        20   0  10G 4.8M 4.0M R  0.0   0.1   0:00.02 top -n 1 -b
