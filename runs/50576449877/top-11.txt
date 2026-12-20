@@ -1,0 +1,20 @@
+Tasks: 316 total,   4 running, 312 sleeping,   0 stopped,   0 zombie
+  Mem:  2532424K total,  2330756K used,   201668K free,    48824K buffers
+ Swap:  1899312K total,   582144K used,  1317168K free,  1207996K cached
+200%cpu  37%user  48%nice  78%sys   7%idle   0%iow   0%irq   7%sirq  37%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 1340 u0_a152      10 -10  16G 221M 130M R 85.1   8.9   0:09.30 com.google.android.inputmethod.latin
+ 2575 u0_a209      10 -10  15G 125M  80M S 33.3   5.0   0:01.77 com.ma3refa.game
+ 1172 u0_a143      20   0  16G 260M 185M S 11.1  10.5   0:16.96 com.google.android.gms.persistent
+  401 system       -3  -8  10G 6.9M 6.0M S 11.1   0.2   0:03.94 android.hardware.graphics.composer3-service.ranchu
+  557 system       18  -2  17G 230M 145M S  7.4   9.2   0:35.69 system_server
+ 4428 shell        20   0  10G 4.7M 3.8M R  3.7   0.1   0:00.02 top -n 1 -b
+ 1386 u0_a143      20   0  16G 192M 168M S  3.7   7.7   0:06.22 com.google.android.gms
+  474 logd         30  10  10G 3.3M 3.0M S  3.7   0.1   0:05.46 logcat -f /dev/hvc1 *:V
+  431 system       -3  -8  10G  16M  12M S  3.7   0.6   0:12.13 surfaceflinger
+  207 root          0 -20    0    0    0 I  3.7   0.0   0:00.12 [kworker/u5:2-fscrypt_read_queue]
+  198 root          0 -20    0    0    0 I  3.7   0.0   0:00.06 [kworker/u5:1-fscrypt_read_queue]
+   75 root          0 -20    0    0    0 R  3.7   0.0   0:01.92 [kworker/1:2H+kverityd]
+   16 root         -2   0    0    0    0 I  3.7   0.0   0:00.30 [rcu_preempt]
+ 3795 u0_a136      20   0  15G  85M  58M S  0.0   3.4   0:00.07 com.google.android.configupdater
+ 3749 root         20   0    0    0    0 I  0.0   0.0   0:02.35 [kworker/1:4-virtio_vsock]
