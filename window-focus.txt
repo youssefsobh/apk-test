@@ -1,2 +1,2 @@
-  mCurrentFocus=Window{c3ade04 u0 Application Not Responding: com.google.android.apps.nexuslauncher}
-  mFocusedApp=ActivityRecord{684643c u0 com.ma3refa.game/.MainActivity t8}
+  mCurrentFocus=Window{333efcc u0 Application Not Responding: com.google.android.apps.nexuslauncher}
+  mFocusedApp=ActivityRecord{c44dd77 u0 com.ma3refa.game/.MainActivity t8}
