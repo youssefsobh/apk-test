@@ -1,20 +1,20 @@
-Tasks: 322 total,   3 running, 319 sleeping,   0 stopped,   0 zombie
-  Mem:  2534552K total,  2282660K used,   251892K free,    22164K buffers
- Swap:  1900908K total,   530432K used,  1370476K free,   930760K cached
-200%cpu  32%user  57%nice  71%sys  29%idle   0%iow   0%irq   7%sirq   4%host
+Tasks: 324 total,   4 running, 320 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2341044K used,   193508K free,    16128K buffers
+ Swap:  1900908K total,   401408K used,  1499500K free,  1009540K cached
+200%cpu  15%user  35%nice  68%sys  44%idle   0%iow   0%irq  12%sirq  26%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 1402 u0_a131      20   0  13G 277M 198M S 71.4  11.1   0:18.09 com.google.android.gms.persistent
-  519 system       18  -2  15G 324M 223M R 25.0  13.0   0:31.24 system_server
-   54 root         20   0    0    0    0 I 17.8   0.0   0:02.41 [kworker/1:2-kdmflush/254:40]
- 4325 u0_a130      20   0  13G 194M 145M S 14.2   7.8   0:07.46 com.google.android.apps.messaging
-  450 logd         30  10  10G 3.1M 2.9M S 10.7   0.1   0:03.74 logcat -f /dev/hvc1 *:V
- 1455 u0_a131      20   0  13G 211M 154M S  7.1   8.5   0:05.21 com.google.android.gms
-  320 root         20   0  10G 2.1M 2.1M S  7.1   0.0   0:00.99 dhcpclient -i wlan0 --no-gateway
- 5303 shell        20   0  10G 4.8M 3.9M R  3.5   0.1   0:00.02 top -n 1 -b
- 2863 root          0 -20    0    0    0 I  3.5   0.0   0:00.90 [kworker/1:3H-kblockd]
-  829 u0_a168      20   0  13G 199M 131M R  3.5   8.0   0:04.03 com.android.systemui
-  358 system       20   0  10G 4.4M 4.3M S  3.5   0.1   0:00.50 android.hardware.sensors-service.multihal
-  333 statsd       20   0  10G 4.6M 4.0M S  3.5   0.1   0:00.70 statsd
-  185 root         20   0    0    0    0 S  3.5   0.0   0:01.38 [jbd2/dm-40-8]
-   23 root         20   0    0    0    0 S  3.5   0.0   0:01.01 [ksoftirqd/1]
-   14 root         -2   0    0    0    0 I  3.5   0.0   0:00.21 [rcu_preempt]
+   36 root         20   0    0    0    0 R 26.4   0.0   0:01.90 [kworker/1:1+events]
+ 1423 u0_a131      20   0  14G 277M 185M S 23.5  11.1   0:17.67 com.google.android.gms.persistent
+ 1562 u0_a140      10 -10  14G 150M 105M S 14.7   6.0   0:04.21 com.google.android.inputmethod.latin
+  522 system       18  -2  15G 333M 230M S 11.7  13.4   0:33.99 system_server
+  320 root         20   0  10G 2.1M 2.1M S  8.8   0.0   0:01.31 dhcpclient -i wlan0 --no-gateway
+   23 root         20   0    0    0    0 R  8.8   0.0   0:01.20 [ksoftirqd/1]
+ 5049 shell        20   0  10G 5.1M 4.1M R  5.8   0.2   0:00.03 top -n 1 -b
+ 1506 u0_a131      20   0  14G 221M 161M S  5.8   8.9   0:05.59 com.google.android.gms
+ 1107 u0_a169      20   0  13G 194M 131M R  5.8   7.8   0:03.74 com.google.android.apps.nexuslauncher
+  387 system       -3 -10  10G 7.0M 6.2M S  5.8   0.2   0:02.63 android.hardware.graphics.composer3-service.ranchu
+ 4903 u0_a132      20   0  14G 160M 118M S  2.9   6.4   0:00.22 com.google.android.googlequicksearchbox
+ 2869 u0_a128      20   0  13G 108M  76M S  2.9   4.3   0:00.72 com.google.android.dialer
+ 1674 u0_a125      20   0  14G 234M 193M S  2.9   9.4   0:02.82 com.google.android.as
+  455 logd         30  10  10G 3.0M 2.9M S  2.9   0.1   0:03.90 logcat -f /dev/hvc1 *:V
+  400 system       -3  -8  11G  16M  12M S  2.9   0.6   0:11.25 surfaceflinger
