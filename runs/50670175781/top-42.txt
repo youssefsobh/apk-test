@@ -1,0 +1,20 @@
+Tasks: 314 total,   1 running, 313 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2252268K used,   282280K free,    18716K buffers
+ Swap:  1900904K total,   602112K used,  1298792K free,  1061172K cached
+200%cpu   0%user   0%nice  96%sys  81%idle   0%iow   0%irq   0%sirq  23%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3576 u0_a192      10 -10  13G 117M  73M S 57.6   4.7   0:08.30 com.ma3refa.game
+  388 system       -3  -3  11G 7.2M 6.3M S 34.6   0.2   0:09.57 android.hardware.graphics.composer3-service.ranchu
+ 7932 shell        20   0  10G 4.9M 4.1M R  7.6   0.2   0:00.02 top -n 1 -b
+  519 system       18  -2  15G 310M 211M S  3.8  12.5   0:55.43 system_server
+ 7445 u0_a180      20   0  13G  82M  60M S  0.0   3.3   0:00.08 com.google.android.permissioncontroller
+ 7426 u0_a131      20   0  13G 128M 104M S  0.0   5.1   0:00.18 com.google.android.gms.ui
+ 7382 u0_a187      20   0  13G  66M  44M S  0.0   2.6   0:00.01 com.google.android.healthconnect.controller
+ 7368 root         20   0    0    0    0 I  0.0   0.0   0:00.03 [kworker/0:0-events]
+ 7363 u0_a116      20   0  13G  66M  44M S  0.0   2.6   0:00.00 com.android.traceur
+ 7361 u0_a181      20   0  13G  79M  56M S  0.0   3.1   0:00.01 com.google.android.cellbroadcastreceiver
+ 7358 u0_a165      20   0  13G  66M  43M S  0.0   2.6   0:00.01 com.android.emergency
+ 7267 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/u5:1-fscrypt_read_queue]
+ 7135 root         20   0    0    0    0 I  0.0   0.0   0:01.02 [kworker/1:0-virtio_vsock]
+ 5929 system       20   0  13G 127M 104M S  0.0   5.1   0:00.55 com.android.settings
+ 5446 u0_a131      20   0  13G 192M 157M S  0.0   7.7   0:05.63 com.google.android.gms
