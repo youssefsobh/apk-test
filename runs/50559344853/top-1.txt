@@ -1,0 +1,20 @@
+Tasks: 318 total,   1 running, 317 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2409512K used,   125040K free,    13064K buffers
+ Swap:  1900908K total,   305920K used,  1594988K free,   991396K cached
+200%cpu   7%user  59%nice  86%sys  21%idle   0%iow   0%irq  14%sirq  14%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 1465 u0_a131      20   0  14G 233M 166M S 27.5   9.4   0:03.44 com.google.android.gms
+ 1417 u0_a131      20   0  13G 194M 142M S 27.5   7.8   0:05.26 com.google.android.gms.persistent
+   36 root         20   0    0    0    0 I 27.5   0.0   0:00.58 [kworker/1:1-events]
+ 2116 u0_a122      20   0  13G  81M  53M S 17.2   3.2   0:00.51 com.google.android.as.oss
+  320 root         20   0  10G 2.2M 2.2M S 13.7   0.0   0:00.41 dhcpclient -i wlan0 --no-gateway
+ 4745 shell        20   0  10G 5.1M 4.1M R  6.8   0.2   0:00.02 top -n 1 -b
+  516 system       18  -2  15G 239M 139M S  6.8   9.6   0:24.14 system_server
+  457 mediaex      20   0  11G  13M  11M S  6.8   0.5   0:00.23 media.extractor aextractor
+   23 root         20   0    0    0    0 S  6.8   0.0   0:00.46 [ksoftirqd/1]
+ 4424 u0_a129      20   0  13G 143M 103M S  3.4   5.7   0:00.46 com.google.android.apps.messaging
+ 1726 u0_a131      20   0  13G  78M  53M S  3.4   3.1   0:00.53 com.google.process.gservices
+ 1674 u0_a183      20   0  13G  93M  64M S  3.4   3.7   0:00.40 com.google.android.providers.media.module
+ 1670 u0_a126      20   0  14G 166M 122M S  3.4   6.7   0:01.60 com.google.android.as
+  460 media        20   0  11G  11M  11M S  3.4   0.4   0:00.20 mediaserver
+  450 logd         30  10  10G 3.0M 2.8M S  3.4   0.1   0:02.72 logcat -f /dev/hvc1 *:V

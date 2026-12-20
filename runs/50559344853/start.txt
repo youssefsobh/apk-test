@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.ma3refa.game/.MainActivity }
+Status: ok
+LaunchState: UNKNOWN (0)
+Activity: com.ma3refa.game/.MainActivity
+WaitTime: 1173
+Complete
+start_exit=0
