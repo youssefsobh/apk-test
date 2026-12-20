@@ -1,20 +1,20 @@
-Tasks: 327 total,   2 running, 325 sleeping,   0 stopped,   0 zombie
-  Mem:  2534548K total,  2277752K used,   256796K free,     8056K buffers
- Swap:  1900904K total,   515328K used,  1385576K free,  1001356K cached
-200%cpu  54%user  69%nice  50%sys  27%idle   0%iow   0%irq   0%sirq   0%host
+Tasks: 325 total,   1 running, 324 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2372752K used,   161800K free,    13120K buffers
+ Swap:  1900908K total,   562176K used,  1338732K free,  1092496K cached
+200%cpu   4%user   0%nice   4%sys 192%idle   0%iow   0%irq   0%sirq   0%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 5561 u0_a131      20   0  13G 220M 154M S 76.9   8.9   0:14.26 com.google.android.gms.persistent
- 1709 u0_a132      20   0  31G 258M 207M S 23.0  10.4   0:03.98 com.google.android.googlequicksearchbox:search
-  522 system       18  -2  15G 253M 170M S 23.0  10.2   0:36.27 system_server
- 5651 u0_a131      20   0  14G 203M 153M S 15.3   8.1   0:02.90 com.google.android.gms
-  455 logd         30  10  10G 2.8M 2.7M R 11.5   0.1   0:04.53 logcat -f /dev/hvc1 *:V
- 6163 shell        20   0  10G 4.9M 4.1M R  7.6   0.1   0:00.00 top -n 1 -b
- 4368 u0_a141      20   0  14G 104M  80M S  3.8   4.2   0:00.47 com.google.android.gm
- 4126 u0_a139      20   0  14G 112M  85M S  3.8   4.5   0:00.88 com.google.android.youtube
- 1571 u0_a142      10 -10  13G 141M  95M S  3.8   5.6   0:05.12 com.google.android.inputmethod.latin
-  191 root         20   0    0    0    0 S  3.8   0.0   0:01.48 [jbd2/dm-40-8]
- 5768 u0_a131      20   0  13G 109M  87M S  0.0   4.4   0:00.07 com.google.android.gms.ui
- 5328 u0_a118      20   0  13G  80M  59M S  0.0   3.2   0:00.07 com.google.android.settings.intelligence
- 5269 u0_a134      20   0  13G  69M  47M S  0.0   2.7   0:00.01 com.google.android.webview
- 5088 u0_a130      20   0  13G 125M  94M S  0.0   5.0   0:00.22 com.google.android.apps.messaging:rcs
- 5000 u0_a132      20   0  14G 146M 120M S  0.0   5.8   0:00.24 com.google.android.googlequicksearchbox
+ 5799 shell        20   0  10G 4.9M 4.0M R  7.6   0.1   0:00.01 top -n 1 -b
+ 5611 u0_a135      20   0  13G  68M  46M S  0.0   2.7   0:00.02 com.google.android.webview
+ 5406 u0_a131      20   0  13G 110M  88M S  0.0   4.4   0:00.07 com.google.android.gms.ui
+ 5301 u0_a131      20   0  14G 183M 140M S  0.0   7.3   0:01.91 com.google.android.gms
+ 5197 u0_a118      20   0  13G  80M  58M S  0.0   3.2   0:00.05 com.google.android.settings.intelligence
+ 5184 u0_a131      20   0  14G 218M 151M S  0.0   8.7   0:14.08 com.google.android.gms.persistent
+ 4806 u0_a130      20   0  13G 126M  94M S  0.0   5.0   0:00.20 com.google.android.apps.messaging:rcs
+ 4400 root          0 -20    0    0    0 I  0.0   0.0   0:00.02 [kworker/1:7H-kverityd]
+ 4397 u0_a138      20   0  13G  84M  61M S  0.0   3.3   0:00.07 com.google.android.marvin.talkback
+ 4395 u0_a178      20   0  13G  65M  44M S  0.0   2.6   0:00.01 com.google.android.healthconnect.controller
+ 4390 u0_a130      20   0  14G 191M 144M S  0.0   7.6   0:05.72 com.google.android.apps.messaging
+ 4382 u0_a162      20   0  13G  65M  44M S  0.0   2.6   0:00.01 com.android.emergency
+ 4356 u0_a132      20   0  14G 133M 112M S  0.0   5.3   0:00.26 com.google.android.googlequicksearchbox
+ 4020 u0_a142      20   0  14G  97M  78M S  0.0   3.9   0:00.40 com.google.android.gm
+ 3998 u0_a123      20   0  13G  73M  51M S  0.0   2.9   0:00.04 com.google.android.projection.gearhead:shared
