@@ -1,0 +1,20 @@
+Tasks: 324 total,   1 running, 323 sleeping,   0 stopped,   0 zombie
+  Mem:  2534556K total,  2303700K used,   230856K free,    19544K buffers
+ Swap:  1900912K total,   508160K used,  1392752K free,  1027404K cached
+200%cpu  54%user  18%nice  86%sys  18%idle   0%iow   7%irq   0%sirq  18%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3025 u0_a131      20   0  14G 149M 121M S 39.2   6.0   0:06.56 com.google.android.gms.unstable
+ 2690 u0_a192      10 -10  13G 118M  75M S 39.2   4.7   0:19.74 com.ma3refa.game
+ 5195 u0_a131      20   0  13G 224M 156M S 21.4   9.0   0:36.91 com.google.android.gms.persistent
+  518 system       18  -2  15G 318M 215M S 21.4  12.8   0:58.42 system_server
+ 6244 shell        20   0  10G 5.0M 4.2M R  7.1   0.2   0:00.03 top -n 1 -b
+  386 system       -3  -8  11G 7.0M 6.1M S  7.1   0.2   0:06.74 android.hardware.graphics.composer3-service.ranchu
+  374 system       20   0  10G 4.1M 4.0M S  7.1   0.1   0:02.49 android.hardware.sensors-service.multihal
+ 5284 u0_a131      20   0  14G 207M 157M S  3.5   8.3   0:05.16 com.google.android.gms
+ 3611 u0_a173      20   0  13G  80M  56M S  3.5   3.2   0:00.17 com.google.android.rkpdapp
+  459 logd         30  10  10G 2.8M 2.7M S  3.5   0.1   0:08.03 logcat -f /dev/hvc1 *:V
+  398 system       -3  -8  10G  18M  13M S  3.5   0.7   0:14.14 surfaceflinger
+  333 statsd       20   0  10G 3.5M 3.1M S  3.5   0.1   0:01.34 statsd
+  187 root         20   0    0    0    0 S  3.5   0.0   0:01.57 [jbd2/dm-40-8]
+  183 root          0 -20    0    0    0 I  3.5   0.0   0:00.10 [kworker/u5:1-fscrypt_read_queue]
+  158 keystore     20   0  11G 8.9M 7.7M S  3.5   0.3   0:00.16 keystore2 /data/misc/keystore
