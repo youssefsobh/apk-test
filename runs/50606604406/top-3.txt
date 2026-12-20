@@ -1,0 +1,20 @@
+Tasks: 325 total,   2 running, 323 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2358452K used,   176100K free,    11236K buffers
+ Swap:  1900908K total,   446464K used,  1454444K free,   994740K cached
+200%cpu  62%user  69%nice  65%sys   4%idle   0%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 5340 u0_a131      20   0  13G 219M 151M R 88.4   8.8   0:11.31 com.google.android.gms.persistent
+  523 system       18  -2  15G 340M 229M S 34.6  13.7   0:41.98 system_server
+ 5421 u0_a131      20   0  13G 208M 151M S 15.3   8.4   0:02.54 com.google.android.gms
+ 2990 u0_a128      20   0  13G 102M  76M S 15.3   4.1   0:00.68 com.google.android.dialer
+ 3964 u0_a123      20   0  13G  74M  51M S  7.6   3.0   0:00.06 com.google.android.projection.gearhead:shared
+ 1769 u0_a132      20   0  30G 293M 227M S  7.6  11.8   0:04.62 com.google.android.googlequicksearchbox:search
+ 1551 u0_a142      10 -10  13G 146M 101M S  7.6   5.9   0:06.41 com.google.android.inputmethod.latin
+  459 logd         30  10  10G 3.1M 2.9M S  7.6   0.1   0:04.85 logcat -f /dev/hvc1 *:V
+ 5900 shell        20   0  10G 5.1M 4.2M R  3.8   0.2   0:00.01 top -n 1 -b
+ 4057 u0_a140      20   0  14G 121M  89M S  3.8   4.8   0:00.53 com.google.android.gm
+ 3500 root          0 -20    0    0    0 I  3.8   0.0   0:00.84 [kworker/1:6H-kblockd]
+ 1816 u0_a139      20   0  14G 151M 127M S  3.8   6.0   0:01.41 com.google.android.youtube
+  372 system       20   0  10G 4.3M 4.2M S  3.8   0.1   0:00.87 android.hardware.sensors-service.multihal
+   52 root         20   0    0    0    0 I  3.8   0.0   0:00.31 [kworker/u4:2-ext4-rsv-conversion]
+ 5586 u0_a131      20   0  13G 119M  88M S  0.0   4.8   0:00.06 com.google.android.gms.ui
