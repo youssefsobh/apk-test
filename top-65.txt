@@ -1,20 +1,20 @@
-Tasks: 281 total,   1 running, 280 sleeping,   0 stopped,   0 zombie
-  Mem:  2534552K total,  2133700K used,   400852K free,    18036K buffers
- Swap:  1900908K total,   416768K used,  1484140K free,  1082412K cached
-200%cpu   0%user   0%nice   8%sys 192%idle   0%iow   0%irq   0%sirq   0%host
+Tasks: 275 total,   1 running, 274 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2061216K used,   473336K free,    19964K buffers
+ Swap:  1900908K total,   417536K used,  1483372K free,  1026844K cached
+200%cpu  12%user   0%nice  12%sys 177%idle   0%iow   0%irq   0%sirq   0%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 7822 shell        20   0  10G 4.8M 4.0M R  3.8   0.1   0:00.01 top -n 1 -b
-  151 root         20   0    0    0    0 I  3.8   0.0   0:04.80 [kworker/1:3-virtio_vsock]
- 7722 u0_a131      20   0  13G  75M  51M S  0.0   3.0   0:00.03 com.google.process.gapps
- 7720 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:4H-kverityd]
- 7704 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:3H-kverityd]
- 7703 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:1H-kverityd]
- 7702 root          0 -20    0    0    0 I  0.0   0.0   0:00.01 [kworker/1:0H-kblockd]
- 7643 root         20   0    0    0    0 I  0.0   0.0   0:00.02 [kworker/u4:1-events_unbound]
- 7395 u0_a149      20   0  29G  98M  75M S  0.0   3.9   0:00.10 com.android.chrome
- 7094 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/u5:1-fscrypt_read_queue]
- 5284 u0_a131      20   0  13G 115M  89M S  0.0   4.6   0:00.11 com.google.android.gms.ui
- 5102 u0_a120      20   0  13G  81M  60M S  0.0   3.2   0:00.14 com.google.android.settings.intelligence
- 5070 u0_a131      20   0  14G 185M 157M S  0.0   7.4   0:05.23 com.google.android.gms
- 5012 u0_a131      20   0  14G 217M 155M S  0.0   8.7   0:30.39 com.google.android.gms.persistent
- 4783 u0_a129      20   0  13G 125M  93M S  0.0   5.0   0:00.28 com.google.android.apps.messaging:rcs
+ 7865 shell        20   0  10G 4.6M 3.8M R  3.8   0.1   0:00.01 top -n 1 -b
+  520 system       18  -2  15G 308M 211M S  3.8  12.4   0:51.73 system_server
+ 7741 root         20   0    0    0    0 I  0.0   0.0   0:00.21 [kworker/1:1-virtio_vsock]
+ 6822 root         20   0    0    0    0 I  0.0   0.0   0:00.40 [kworker/1:0-virtio_vsock]
+ 6538 root         20   0    0    0    0 I  0.0   0.0   0:00.15 [kworker/u4:1-events_unbound]
+ 5492 u0_a131      20   0  13G 113M  90M S  0.0   4.5   0:00.13 com.google.android.gms.ui
+ 5292 u0_a131      20   0  13G 192M 155M S  0.0   7.7   0:05.12 com.google.android.gms
+ 5275 u0_a131      20   0  13G 217M 154M S  0.0   8.7   0:24.51 com.google.android.gms.persistent
+ 4779 u0_a130      20   0  13G 129M  96M S  0.0   5.2   0:00.25 com.google.android.apps.messaging:rcs
+ 4299 u0_a138      20   0  13G  84M  60M S  0.0   3.3   0:00.07 com.google.android.marvin.talkback
+ 4291 u0_a130      20   0  13G 165M 143M S  0.0   6.6   0:11.07 com.google.android.apps.messaging
+ 4103 u0_a141      20   0  14G  97M  78M S  0.0   3.9   0:00.54 com.google.android.gm
+ 4051 u0_a123      20   0  13G  77M  53M S  0.0   3.1   0:00.09 com.google.android.projection.gearhead:shared
+ 3627 u0_a189      20   0  13G  79M  56M S  0.0   3.1   0:00.16 com.google.android.rkpdapp
+ 3477 u0_a192      10 -10  13G 119M  74M S  0.0   4.8   0:04.21 com.ma3refa.game
