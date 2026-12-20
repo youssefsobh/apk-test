@@ -1,0 +1,20 @@
+Tasks: 323 total,   1 running, 322 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2404148K used,   130404K free,    19236K buffers
+ Swap:  1900908K total,   430848K used,  1470060K free,  1033468K cached
+200%cpu  35%user  85%nice  62%sys   4%idle   0%iow   0%irq   0%sirq  15%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 1403 u0_a132      20   0  14G 267M 189M S 50.0  10.7   0:18.57 com.google.android.gms.persistent
+ 1761 u0_a131      20   0  31G 263M 196M S 26.9  10.6   0:03.72 com.google.android.googlequicksearchbox:search
+ 2891 u0_a192      10 -10  13G 102M  70M S 15.3   4.1   0:01.63 com.ma3refa.game
+ 1557 u0_a142      10 -10  14G 154M 104M S 15.3   6.2   0:05.04 com.google.android.inputmethod.latin
+  521 system       18  -2  15G 325M 220M S 15.3  13.1   0:36.76 system_server
+  388 system       -3  -8  10G 8.0M 7.1M S 15.3   0.3   0:02.96 android.hardware.graphics.composer3-service.ranchu
+ 1583 u0_a120      20   0  14G 185M 148M S 11.5   7.4   0:01.69 com.google.android.apps.wellbeing
+ 5213 shell        20   0  10G 4.9M 4.1M R  3.8   0.2   0:00.02 top -n 1 -b
+ 4765 u0_a129      20   0  13G 126M  95M S  3.8   5.1   0:00.30 com.google.android.apps.messaging:rcs
+ 4411 u0_a129      20   0  14G 180M 141M S  3.8   7.2   0:01.53 com.google.android.apps.messaging
+ 2352 u0_a128      20   0  13G 114M  84M S  3.8   4.6   0:00.81 com.google.android.dialer
+ 2035 u0_a153      20   0  13G  98M  71M S  3.8   3.9   0:00.37 com.google.android.contacts
+ 1633 u0_a131      20   0  14G 163M 129M S  3.8   6.5   0:00.67 com.google.android.googlequicksearchbox:interactor
+ 1615 u0_a186      20   0  13G  93M  65M S  3.8   3.7   0:00.90 com.google.android.providers.media.module
+  452 logd         30  10  10G 3.1M 2.9M S  3.8   0.1   0:03.92 logcat -f /dev/hvc1 *:V
