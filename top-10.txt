@@ -1,20 +1,20 @@
-Tasks: 333 total,   1 running, 332 sleeping,   0 stopped,   0 zombie
-  Mem:  2532420K total,  2359668K used,   172752K free,    36992K buffers
- Swap:  1899308K total,   691712K used,  1207596K free,  1124360K cached
-200%cpu   0%user   0%nice  12%sys 188%idle   0%iow   0%irq   0%sirq   0%host
+Tasks: 318 total,   1 running, 317 sleeping,   0 stopped,   0 zombie
+  Mem:  2532420K total,  2295276K used,   237144K free,    39056K buffers
+ Swap:  1899308K total,   598784K used,  1300524K free,  1178460K cached
+200%cpu   0%user   0%nice 104%sys  96%idle   0%iow   0%irq   0%sirq   0%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 4566 shell        20   0  10G 4.7M 3.7M R  7.6   0.1   0:00.01 top -n 1 -b
-  382 system       20   0  10G 4.0M 3.7M S  3.8   0.1   0:01.73 android.hardware.sensors-service.multihal
-   27 root         20   0    0    0    0 I  3.8   0.0   0:03.06 [kworker/1:0-virtio_vsock]
- 3896 u0_a140      20   0  15G 107M  84M S  0.0   4.3   0:00.20 com.google.android.settings.intelligence
- 3815 u0_a204      20   0  15G  85M  58M S  0.0   3.4   0:00.14 com.google.android.ext.services
- 3651 u0_a151      20   0  32G 109M  87M S  0.0   4.4   0:00.08 com.google.android.webview:webview_apk
- 3625 u0_i9000     20   0  31G  76M  53M S  0.0   3.0   0:00.02 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
- 3594 u0_a134      20   0  15G 137M 102M S  0.0   5.5   0:00.46 com.google.android.apps.messaging:rcs
- 3586 u0_a151      20   0  16G  83M  60M S  0.0   3.3   0:00.05 com.google.android.webview:webview_service
- 3365 u0_a166      20   0  15G  98M  73M S  0.0   3.9   0:00.14 com.google.android.marvin.talkback
- 3356 u0_a143      20   0  15G 142M 120M S  0.0   5.7   0:00.43 com.google.android.gms.ui
- 3334 u0_a188      20   0  15G  76M  54M S  0.0   3.0   0:00.03 com.google.android.healthconnect.controller
- 3322 u0_a129      20   0  31G 102M  80M S  0.0   4.1   0:00.68 com.google.android.apps.safetyhub
- 3317 u0_a134      20   0  16G 225M 165M S  0.0   9.1   0:16.07 com.google.android.apps.messaging
- 3231 u0_a200      20   0  15G  74M  51M S  0.0   2.9   0:00.02 com.google.android.ondevicepersonalization.services
+ 2645 u0_a209      10 -10  15G 127M  77M S  100   5.1   0:12.90 com.ma3refa.game
+ 4657 shell        20   0  10G 4.8M 3.9M R  3.8   0.1   0:00.01 top -n 1 -b
+ 4004 root         20   0    0    0    0 I  0.0   0.0   0:00.26 [kworker/0:4-virtio_vsock]
+ 4003 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:3-sock_diag_events]
+ 3945 u0_a165      20   0  15G 116M  93M S  0.0   4.6   0:01.12 com.google.android.tts
+ 3879 u0_a136      20   0  15G  84M  58M S  0.0   3.4   0:00.06 com.google.android.configupdater
+ 3842 u0_a140      20   0  15G 109M  86M S  0.0   4.4   0:00.39 com.google.android.settings.intelligence
+ 3760 u0_a198      20   0  15G  83M  56M S  0.0   3.3   0:00.09 com.google.android.ext.services
+ 3705 u0_a152      20   0  32G 106M  84M S  0.0   4.2   0:00.05 com.google.android.webview:webview_apk
+ 3658 root          0 -20    0    0    0 I  0.0   0.0   0:00.39 [kworker/1:6H-kverityd]
+ 3604 u0_a135      20   0  15G 137M 100M S  0.0   5.5   0:00.35 com.google.android.apps.messaging:rcs
+ 3559 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:4-virtio_vsock]
+ 3532 u0_i9000     20   0  31G  76M  52M S  0.0   3.0   0:00.01 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+ 3518 u0_a152      20   0  16G  83M  60M S  0.0   3.3   0:00.04 com.google.android.webview:webview_service
+ 3284 u0_a167      20   0  15G  95M  72M S  0.0   3.8   0:00.09 com.google.android.marvin.talkback
