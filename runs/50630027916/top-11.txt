@@ -1,0 +1,20 @@
+Tasks: 322 total,   1 running, 321 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2305824K used,   228728K free,    25572K buffers
+ Swap:  1900908K total,   600832K used,  1300076K free,  1048048K cached
+200%cpu  42%user  31%nice  31%sys  88%idle   4%iow   0%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 5296 u0_a131      20   0  13G 228M 154M S 38.4   9.2   0:18.82 com.google.android.gms.persistent
+  523 system       18  -2  15G 305M 206M S 38.4  12.3   0:46.25 system_server
+  838 u0_a183      20   0  13G  84M  62M S 11.5   3.3   0:02.10 com.google.android.permissioncontroller
+ 5377 u0_a131      20   0  13G 213M 155M S  7.6   8.6   0:03.88 com.google.android.gms
+ 3131 u0_a131      20   0  13G 150M 120M S  3.8   6.0   0:06.16 com.google.android.gms.unstable
+  132 logd         30  10  10G 5.4M 3.5M S  3.8   0.2   0:02.06 logd
+   54 root         20   0    0    0    0 I  3.8   0.0   0:02.96 [kworker/1:2-kdmflush/254:40]
+ 6183 shell        20   0  10G 4.7M 3.9M R  0.0   0.1   0:00.02 top -n 1 -b
+ 5522 u0_a131      20   0  13G 109M  87M S  0.0   4.4   0:00.05 com.google.android.gms.ui
+ 4949 u0_a118      20   0  13G  82M  59M S  0.0   3.3   0:00.11 com.google.android.settings.intelligence
+ 4933 u0_a132      20   0  14G 141M 120M S  0.0   5.6   0:00.29 com.google.android.googlequicksearchbox
+ 4854 u0_a133      20   0  13G  66M  45M S  0.0   2.6   0:00.02 com.google.android.webview
+ 4690 u0_a130      20   0  13G 122M  93M S  0.0   4.9   0:00.37 com.google.android.apps.messaging:rcs
+ 4304 u0_a138      20   0  13G  84M  62M S  0.0   3.4   0:00.08 com.google.android.marvin.talkback
+ 4288 u0_a185      20   0  13G  65M  44M S  0.0   2.6   0:00.02 com.google.android.healthconnect.controller
