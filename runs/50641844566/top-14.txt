@@ -1,0 +1,20 @@
+Tasks: 324 total,   2 running, 322 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2253768K used,   280780K free,    14088K buffers
+ Swap:  1900904K total,   564224K used,  1336680K free,  1023004K cached
+200%cpu  48%user  30%nice  89%sys  11%idle   4%iow   0%irq   7%sirq  33%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 1548 u0_a143      10 -10  13G 151M 107M R 59.2   6.0   0:05.65 com.google.android.inputmethod.latin
+ 3558 u0_a192      10 -10  13G 115M  73M S 25.9   4.6   0:01.19 com.ma3refa.game
+  520 system       18  -2  15G 320M 217M S 18.5  12.9   0:38.33 system_server
+ 5313 u0_a132      20   0  13G 214M 155M S 11.1   8.6   0:14.74 com.google.android.gms.persistent
+ 2834 u0_a132      20   0  13G 148M 118M S 11.1   5.9   0:05.71 com.google.android.gms.unstable
+  385 system       -3  -4  11G 7.6M 6.8M S  7.4   0.3   0:04.34 android.hardware.graphics.composer3-service.ranchu
+ 6444 shell        20   0  10G 4.8M 4.0M R  3.7   0.1   0:00.01 top -n 1 -b
+ 5424 u0_a132      20   0  14G 220M 163M S  3.7   8.8   0:03.79 com.google.android.gms
+  454 logd         30  10  10G 2.9M 2.8M S  3.7   0.1   0:04.77 logcat -f /dev/hvc1 *:V
+  397 system       -3  -8  11G  16M  12M S  3.7   0.6   0:08.67 surfaceflinger
+  333 root         20   0  11G 6.3M 5.6M S  3.7   0.2   0:00.23 netd
+   36 root         20   0    0    0    0 I  3.7   0.0   0:04.54 [kworker/1:1-virtio_vsock]
+ 5581 u0_a132      20   0  13G 111M  87M S  0.0   4.4   0:00.09 com.google.android.gms.ui
+ 5329 u0_a118      20   0  13G  91M  68M S  0.0   3.6   0:00.07 com.google.android.settings.intelligence
+ 4900 u0_a131      20   0  14G 145M 118M S  0.0   5.8   0:00.24 com.google.android.googlequicksearchbox
