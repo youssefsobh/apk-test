@@ -1,0 +1,20 @@
+Tasks: 324 total,   1 running, 323 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2268676K used,   265872K free,     6108K buffers
+ Swap:  1900904K total,   526080K used,  1374824K free,   999784K cached
+200%cpu  65%user  19%nice  85%sys   8%idle   0%iow   0%irq   4%sirq  35%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 1532 u0_a140      10 -10  13G 146M 105M S 57.6   5.9   0:06.45 com.google.android.inputmethod.latin
+ 3170 u0_a192      10 -10  13G 104M  71M S 26.9   4.2   0:01.37 com.ma3refa.game
+  388 system       -3 -10  11G 6.5M 5.7M S 19.2   0.2   0:04.78 android.hardware.graphics.composer3-service.ranchu
+  522 system       18  -2  15G 320M 217M S 15.3  12.9   0:49.85 system_server
+ 5099 u0_a131      20   0  14G 220M 155M S 11.5   8.8   0:28.77 com.google.android.gms.persistent
+ 6248 shell        20   0  10G 4.8M 4.0M R  7.6   0.1   0:00.02 top -n 1 -b
+ 5192 u0_a131      20   0  14G 214M 159M S  3.8   8.6   0:04.21 com.google.android.gms
+ 4017 root          0 -20    0    0    0 I  3.8   0.0   0:00.22 [kworker/1:7H-kverityd]
+ 2575 u0_a128      20   0  13G 108M  76M S  3.8   4.3   0:00.93 com.google.android.dialer
+  455 logd         30  10  10G 3.1M 3.0M S  3.8   0.1   0:05.70 logcat -f /dev/hvc1 *:V
+  401 system       -3  -8  11G  15M  10M S  3.8   0.6   0:12.59 surfaceflinger
+  375 system       20   0  10G 4.1M 4.0M S  3.8   0.1   0:01.55 android.hardware.sensors-service.multihal
+  136 system       20   0  10G 3.1M 2.4M S  3.8   0.1   0:00.83 servicemanager
+  133 logd         30  10  10G 6.3M 4.0M S  3.8   0.2   0:02.07 logd
+   36 root         20   0    0    0    0 I  3.8   0.0   0:03.19 [kworker/1:1-virtio_vsock]
