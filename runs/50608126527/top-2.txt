@@ -1,0 +1,20 @@
+Tasks: 324 total,   4 running, 320 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2293740K used,   240808K free,    21412K buffers
+ Swap:  1900904K total,   487680K used,  1413224K free,   972564K cached
+200%cpu  92%user  42%nice  73%sys  12%idle   0%iow   0%irq   0%sirq   4%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+  521 system       18  -2  15G 245M 157M R 38.4   9.9   0:35.28 system_server
+ 2979 u0_a131      20   0  13G 167M 118M S 34.6   6.7   0:03.84 com.google.android.gms.unstable
+ 5313 u0_a131      20   0  13G 231M 165M S 23.0   9.3   0:06.73 com.google.android.gms.persistent
+ 4355 u0_a129      20   0  13G 193M 141M S 19.2   7.7   0:09.63 com.google.android.apps.messaging
+ 5394 u0_a131      20   0  13G 192M 141M S 11.5   7.7   0:01.59 com.google.android.gms
+ 1781 u0_a132      20   0  30G 279M 208M S  7.6  11.2   0:03.95 com.google.android.googlequicksearchbox:search
+ 1049 radio        20   0  13G 104M  75M S  7.6   4.2   0:01.19 com.android.phone
+  460 logd         30  10  10G 3.0M 2.9M R  7.6   0.1   0:03.82 logcat -f /dev/hvc1 *:V
+ 5080 u0_a118      20   0  13G  84M  58M S  3.8   3.4   0:00.10 com.google.android.settings.intelligence
+  835 u0_a177      20   0  13G 115M  85M S  3.8   4.6   0:01.20 com.google.android.permissioncontroller
+  833 u0_a168      20   0  13G 173M 111M R  3.8   7.0   0:03.76 com.android.systemui
+  371 system       20   0  10G 4.3M 4.1M S  3.8   0.1   0:00.54 android.hardware.sensors-service.multihal
+  318 root         20   0    0    0    0 I  3.8   0.0   0:01.81 [kworker/1:3-kdmflush/254:40]
+  131 logd         30  10  10G 6.2M 4.1M S  3.8   0.2   0:01.42 logd
+ 5751 shell        20   0  10G 4.8M 4.0M R  0.0   0.1   0:00.02 top -n 1 -b
