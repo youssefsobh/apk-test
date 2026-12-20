@@ -1,0 +1,20 @@
+Tasks: 325 total,   1 running, 324 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2341072K used,   193480K free,    25308K buffers
+ Swap:  1900908K total,   483072K used,  1417836K free,  1027304K cached
+200%cpu  62%user  12%nice 138%sys  27%idle   0%iow   0%irq   4%sirq  12%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3373 u0_a192      10 -10  13G 107M  72M S 88.4   4.3   0:01.57 com.ma3refa.game
+  523 system       18  -2  15G 318M 216M S 30.7  12.8   0:46.15 system_server
+ 5339 u0_a131      20   0  13G 210M 153M S 26.9   8.4   0:12.21 com.google.android.gms.persistent
+  455 logd         30  10  10G 2.9M 2.8M S 11.5   0.1   0:05.19 logcat -f /dev/hvc1 *:V
+ 5355 u0_a131      20   0  13G 212M 156M S  7.6   8.5   0:02.77 com.google.android.gms
+ 5882 shell        20   0  10G 4.7M 3.9M R  3.8   0.1   0:00.02 top -n 1 -b
+ 2259 u0_a128      20   0  13G 108M  77M S  3.8   4.3   0:00.88 com.google.android.dialer
+ 1097 u0_a169      20   0  13G 173M 112M S  3.8   7.0   0:05.04 com.google.android.apps.nexuslauncher
+  338 statsd       20   0  10G 3.2M 3.0M S  3.8   0.1   0:01.02 statsd
+  322 root         20   0  10G 2.5M 2.5M S  3.8   0.1   0:01.74 dhcpclient -i wlan0 --no-gateway
+  166 root         20   0    0    0    0 I  3.8   0.0   0:02.79 [kworker/1:3-virtio_vsock]
+   40 root          0 -20    0    0    0 I  3.8   0.0   0:01.41 [kworker/1:1H-kverityd]
+   23 root         20   0    0    0    0 S  3.8   0.0   0:01.68 [ksoftirqd/1]
+ 5575 u0_a131      20   0  13G 116M  88M S  0.0   4.6   0:00.06 com.google.android.gms.ui
+ 5094 u0_a118      20   0  13G 107M  78M S  0.0   4.3   0:00.10 com.google.android.settings.intelligence
