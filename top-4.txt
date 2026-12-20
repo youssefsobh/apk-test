@@ -1,20 +1,20 @@
-Tasks: 323 total,   1 running, 322 sleeping,   0 stopped,   0 zombie
-  Mem:  2534552K total,  2391424K used,   143128K free,    21840K buffers
- Swap:  1900908K total,   497920K used,  1402988K free,  1064092K cached
-200%cpu  25%user  46%nice 129%sys   0%idle   0%iow   0%irq   0%sirq   0%host
+Tasks: 326 total,   2 running, 324 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2365564K used,   168988K free,    16320K buffers
+ Swap:  1900908K total,   425472K used,  1475436K free,  1016156K cached
+200%cpu  14%user  24%nice 152%sys   7%idle   0%iow   0%irq   3%sirq   0%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 3302 u0_a192      10 -10  13G 103M  71M S 85.7   4.1   0:01.17 com.ma3refa.game
- 5505 u0_a131      20   0  13G 205M 144M S 67.8   8.2   0:05.52 com.google.android.gms.persistent
-  524 system       18  -2  15G 326M 227M S 25.0  13.1   0:42.50 system_server
- 5844 shell        20   0  10G 5.1M 4.1M R  3.5   0.2   0:00.02 top -n 1 -b
- 5773 u0_a131      20   0  13G 112M  84M S  3.5   4.5   0:00.05 com.google.android.gms.ui
- 3323 u0_a131      20   0  13G 155M 120M S  3.5   6.2   0:05.09 com.google.android.gms.unstable
- 1031 bluetooth    20   0  13G  84M  62M S  3.5   3.4   0:00.31 com.google.android.bluetooth
-  448 logd         30  10  10G 2.8M 2.7M S  3.5   0.1   0:04.78 logcat -f /dev/hvc1 *:V
-  403 system       -3  -8  11G  14M 9.4M S  3.5   0.5   0:12.64 surfaceflinger
-  136 lmkd         -2   0  10G 2.8M 2.3M S  3.5   0.1   0:00.42 lmkd
- 5570 u0_a131      20   0  14G 179M 139M S  0.0   7.2   0:01.28 com.google.android.gms
- 5223 u0_a118      20   0  13G  76M  55M S  0.0   3.0   0:00.03 com.google.android.settings.intelligence
- 5210 u0_a134      20   0  13G  68M  47M S  0.0   2.7   0:00.01 com.google.android.webview
- 5070 u0_a129      20   0  13G 124M  94M S  0.0   5.0   0:00.24 com.google.android.apps.messaging:rcs
- 4643 u0_a177      20   0  13G  68M  47M S  0.0   2.7   0:00.01 com.google.android.healthconnect.controller
+ 3063 u0_a192      10 -10  13G 106M  71M S 82.7   4.2   0:01.56 com.ma3refa.game
+ 5214 u0_a131      20   0  13G 217M 150M S 37.9   8.7   0:07.42 com.google.android.gms.persistent
+ 1108 u0_a169      20   0  13G 178M 115M S 20.6   7.1   0:05.16 com.google.android.apps.nexuslauncher
+  522 system       18  -2  15G 341M 234M S 13.7  13.7   0:44.80 system_server
+  453 logd         30  10  10G 3.0M 2.9M R  6.8   0.1   0:04.37 logcat -f /dev/hvc1 *:V
+ 5712 shell        20   0  10G 4.8M 4.0M R  3.4   0.1   0:00.02 top -n 1 -b
+ 5280 u0_a131      20   0  14G 214M 153M S  3.4   8.6   0:01.84 com.google.android.gms
+ 4552 root          0 -20    0    0    0 I  3.4   0.0   0:00.64 [kworker/1:7H-kblockd]
+ 1593 u0_a181      20   0  13G  72M  46M S  3.4   2.9   0:00.05 com.google.android.ext.services
+  358 system       20   0  10G 4.4M 4.3M S  3.4   0.1   0:01.07 android.hardware.sensors-service.multihal
+  293 root          0 -20    0    0    0 I  3.4   0.0   0:00.92 [kworker/0:2H-kblockd]
+   36 root         20   0    0    0    0 I  3.4   0.0   0:02.24 [kworker/1:1-virtio_vsock]
+ 5455 u0_a131      20   0  13G 116M  85M S  0.0   4.6   0:00.07 com.google.android.gms.ui
+ 5095 u0_a134      20   0  13G  71M  47M S  0.0   2.8   0:00.02 com.google.android.webview
+ 5042 u0_a118      20   0  13G 105M  77M S  0.0   4.2   0:00.07 com.google.android.settings.intelligence
