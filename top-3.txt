@@ -1,20 +1,20 @@
-Tasks: 324 total,   4 running, 320 sleeping,   0 stopped,   0 zombie
-  Mem:  2534552K total,  2400444K used,   134108K free,    15588K buffers
- Swap:  1900908K total,   477952K used,  1422956K free,   997092K cached
-200%cpu  63%user  41%nice  85%sys  11%idle   0%iow   0%irq   0%sirq   0%host
+Tasks: 326 total,   1 running, 325 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2301132K used,   233416K free,     9768K buffers
+ Swap:  1900904K total,   442112K used,  1458792K free,   924632K cached
+200%cpu  50%user  88%nice  50%sys   4%idle   0%iow   0%irq   8%sirq   0%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
-  520 system       18  -2  15G 287M 189M R 62.9  11.6   0:36.76 system_server
- 5554 u0_a131      20   0  13G 229M 149M S 48.1   9.2   0:09.94 com.google.android.gms.persistent
- 1768 u0_a156      20   0  14G 139M 113M S 25.9   5.6   0:01.17 com.google.android.apps.youtube.music
- 5646 u0_a131      20   0  13G 203M 151M S 11.1   8.1   0:02.25 com.google.android.gms
- 1575 u0_a119      20   0  13G 132M  90M S  7.4   5.3   0:01.52 com.google.android.apps.wellbeing
-  832 u0_a187      20   0  13G 118M  89M R  7.4   4.7   0:01.29 com.google.android.permissioncontroller
- 6059 shell        20   0  10G 5.0M 4.2M R  3.7   0.2   0:00.02 top -n 1 -b
- 1041 radio        20   0  13G 101M  74M R  3.7   4.0   0:01.18 com.android.phone
-  458 logd         30  10  10G 3.0M 2.9M S  3.7   0.1   0:04.00 logcat -f /dev/hvc1 *:V
- 5784 u0_a131      20   0  13G 115M  88M S  0.0   4.6   0:00.06 com.google.android.gms.ui
- 5347 u0_a170      20   0  13G  66M  45M S  0.0   2.6   0:00.01 com.google.android.healthconnect.controller
- 5341 u0_a178      20   0  13G  77M  56M S  0.0   3.1   0:00.01 com.google.android.cellbroadcastreceiver
- 5340 u0_a116      20   0  13G  67M  46M S  0.0   2.7   0:00.01 com.android.traceur
- 5311 u0_a162      20   0  13G  65M  44M S  0.0   2.6   0:00.01 com.android.emergency
- 5120 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/u4:3]
+ 5214 u0_a131      20   0  13G 230M 154M S 65.3   9.2   0:15.96 com.google.android.gms.persistent
+  522 system       18  -2  15G 282M 178M S 34.6  11.3   0:37.48 system_server
+ 5219 u0_a131      20   0  13G 214M 153M S 23.0   8.6   0:02.67 com.google.android.gms
+ 1743 u0_a132      20   0  30G 249M 187M S 11.5  10.0   0:04.51 com.google.android.googlequicksearchbox:search
+ 1511 u0_a142      10 -10  13G 143M  98M S 11.5   5.7   0:05.72 com.google.android.inputmethod.latin
+ 1083 u0_a169      20   0  13G 145M  90M S  7.6   5.8   0:04.99 com.google.android.apps.nexuslauncher
+ 1043 radio        20   0  13G 103M  74M S  7.6   4.1   0:01.12 com.android.phone
+  457 logd         30  10  10G 3.1M 2.9M S  7.6   0.1   0:04.38 logcat -f /dev/hvc1 *:V
+ 5869 shell        20   0  10G 4.7M 3.9M R  3.8   0.1   0:00.01 top -n 1 -b
+ 5441 u0_a131      20   0  13G 117M  87M S  3.8   4.7   0:00.06 com.google.android.gms.ui
+ 4788 u0_a130      20   0  13G 128M  94M S  3.8   5.1   0:00.25 com.google.android.apps.messaging:rcs
+ 3223 root          0 -20    0    0    0 I  3.8   0.0   0:00.34 [kworker/1:5H-kblockd]
+ 3110 u0_a128      20   0  13G 111M  77M S  3.8   4.4   0:00.74 com.google.android.dialer
+ 1628 u0_a126      20   0  14G 123M  86M S  3.8   4.9   0:02.56 com.google.android.as
+  840 u0_a175      20   0  13G 120M  88M S  3.8   4.8   0:01.50 com.google.android.permissioncontroller
