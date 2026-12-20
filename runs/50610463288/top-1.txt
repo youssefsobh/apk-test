@@ -1,0 +1,20 @@
+Tasks: 326 total,   4 running, 322 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2418520K used,   116032K free,    12076K buffers
+ Swap:  1900908K total,   402176K used,  1498732K free,  1019676K cached
+200%cpu  70%user  59%nice  63%sys   4%idle   4%iow   0%irq   7%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+  522 system       18  -2  15G 321M 232M S 37.0  12.9   0:36.15 system_server
+ 1573 u0_a144      10 -10  13G 157M 104M S 29.6   6.3   0:04.07 com.google.android.inputmethod.latin
+ 1439 u0_a131      20   0  14G 231M 150M S 25.9   9.3   0:13.88 com.google.android.gms.persistent
+ 4279 u0_a129      20   0  14G 186M 141M S 11.1   7.5   0:01.44 com.google.android.apps.messaging
+ 2811 u0_a128      20   0  13G 111M  77M S 11.1   4.5   0:00.68 com.google.android.dialer
+ 1487 u0_a131      20   0  14G 263M 201M S 11.1  10.6   0:04.61 com.google.android.gms
+ 4938 shell        20   0  10G 5.1M 4.1M R  7.4   0.2   0:00.01 top -n 1 -b
+ 4885 u0_a129      20   0  13G 120M  86M S  7.4   4.8   0:00.12 com.google.android.apps.messaging:rcs
+ 4552 root          0 -20    0    0    0 I  7.4   0.0   0:00.06 [kworker/1:7H-kverityd]
+ 1830 u0_a132      20   0  30G 270M 202M S  7.4  10.9   0:03.44 com.google.android.googlequicksearchbox:search
+ 1108 u0_a169      20   0  14G 250M 176M S  7.4  10.0   0:04.60 com.google.android.apps.nexuslauncher
+  187 root         20   0    0    0    0 S  7.4   0.0   0:00.88 [jbd2/dm-40-8]
+ 1877 u0_a131      20   0  13G  79M  51M S  3.7   3.1   0:00.76 com.google.process.gservices
+ 1061 system       20   0  13G 155M 119M S  3.7   6.2   0:00.94 com.android.settings
+ 1059 radio        20   0  13G 105M  76M R  3.7   4.2   0:01.54 com.android.phone
