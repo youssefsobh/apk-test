@@ -2,7 +2,7 @@ Starting: Intent { cmp=com.ma3refa.game/.MainActivity }
 Status: ok
 LaunchState: COLD
 Activity: com.ma3refa.game/.MainActivity
-TotalTime: 1982
-WaitTime: 2016
+TotalTime: 2325
+WaitTime: 2402
 Complete
 start_exit=0
