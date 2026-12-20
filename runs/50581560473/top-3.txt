@@ -1,0 +1,20 @@
+Tasks: 330 total,   1 running, 329 sleeping,   0 stopped,   0 zombie
+  Mem:  2532416K total,  2406124K used,   126292K free,    36452K buffers
+ Swap:  1899308K total,   621312K used,  1277996K free,  1137716K cached
+200%cpu  12%user   0%nice  31%sys 135%idle   4%iow   0%irq   0%sirq  19%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+  553 system       18  -2  17G 225M 140M S 15.3   9.1   0:31.78 system_server
+ 1378 u0_a143      20   0  15G 218M 155M S  7.6   8.8   0:05.89 com.google.android.gms
+ 1316 u0_a151      10 -10  15G 209M 117M S  7.6   8.4   0:08.43 com.google.android.inputmethod.latin
+ 1191 u0_a143      20   0  15G 224M 153M S  7.6   9.0   0:16.52 com.google.android.gms.persistent
+ 4437 shell        20   0  10G 4.8M 3.8M R  3.8   0.1   0:00.00 top -n 1 -b
+ 2798 u0_a209      10 -10  15G  97M  66M S  3.8   3.9   0:01.48 com.ma3refa.game
+ 2373 u0_a143      20   0  15G 146M 124M S  3.8   5.8   0:03.57 com.google.android.gms.unstable
+  428 system       -3  -8  11G  15M  10M S  3.8   0.5   0:10.99 surfaceflinger
+  404 system       -3   0  10G 5.0M 4.2M S  3.8   0.2   0:04.52 android.hardware.graphics.composer3-service.ranchu
+   26 root         20   0    0    0    0 S  3.8   0.0   0:02.74 [ksoftirqd/1]
+ 4315 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:7H-kverityd]
+ 4296 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/u5:3-blk_crypto_wq]
+ 3843 u0_a140      20   0  15G 105M  83M S  0.0   4.2   0:00.40 com.google.android.settings.intelligence
+ 3778 u0_a198      20   0  15G  82M  56M S  0.0   3.3   0:00.07 com.google.android.ext.services
+ 3733 u0_a152      20   0  31G 103M  81M S  0.0   4.1   0:00.06 com.google.android.webview:webview_apk
