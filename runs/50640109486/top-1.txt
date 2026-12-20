@@ -1,0 +1,20 @@
+Tasks: 324 total,   6 running, 318 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2352588K used,   181960K free,    24208K buffers
+ Swap:  1900904K total,   476672K used,  1424232K free,  1043820K cached
+200%cpu  67%user  18%nice  67%sys  27%idle   0%iow   0%irq  12%sirq   9%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 2985 u0_a131      20   0  14G 165M 115M R 42.4   6.6   0:04.79 com.google.android.gms.unstable
+ 4374 u0_a130      20   0  14G 196M 143M S 33.3   7.9   0:04.65 com.google.android.apps.messaging
+   54 root         20   0    0    0    0 I 18.1   0.0   0:01.89 [kworker/1:2-events]
+  522 system       18  -2  15G 299M 209M S 15.1  12.0   0:35.85 system_server
+ 5192 u0_a131      20   0  14G 278M 229M S 12.1  11.2   0:00.66 com.google.android.gms
+  322 root         20   0  10G 2.0M 2.0M S  9.0   0.0   0:01.32 dhcpclient -i wlan0 --no-gateway
+   23 root         20   0    0    0    0 R  9.0   0.0   0:01.40 [ksoftirqd/1]
+ 5389 shell        20   0  10G 5.1M 4.1M R  6.0   0.2   0:00.03 top -n 1 -b
+ 2055 u0_a86       20   0  13G  89M  61M S  6.0   3.5   0:00.65 android.process.media
+ 5099 u0_a131      20   0  13G 208M 130M R  3.0   8.3   0:01.57 com.google.android.gms.persistent
+ 2769 root         20   0    0    0    0 I  3.0   0.0   0:00.14 [kworker/u4:3-ext4-rsv-conversion]
+  455 logd         30  10  10G 3.1M 3.0M R  3.0   0.1   0:04.01 logcat -f /dev/hvc1 *:V
+  375 system       20   0  10G 4.4M 4.3M S  3.0   0.1   0:00.76 android.hardware.sensors-service.multihal
+  190 root         20   0    0    0    0 R  3.0   0.0   0:01.33 [jbd2/dm-40-8]
+   25 root          0 -20    0    0    0 I  3.0   0.0   0:00.44 [kworker/1:0H-kverityd]
