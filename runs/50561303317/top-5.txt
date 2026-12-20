@@ -1,0 +1,20 @@
+Tasks: 324 total,   2 running, 322 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2259596K used,   274956K free,    14184K buffers
+ Swap:  1900908K total,   546048K used,  1354860K free,  1019312K cached
+200%cpu  34%user  17%nice  76%sys  45%idle   3%iow   0%irq  10%sirq  14%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+  523 system       18  -2  16G 335M 232M S 37.9  13.5   0:27.71 system_server
+ 2116 u0_a86       20   0  13G 106M  79M S 17.2   4.2   0:00.82 android.process.media
+  148 root         20   0    0    0    0 I 17.2   0.0   0:01.52 [kworker/1:3-events]
+  831 u0_a186      20   0  13G 119M  87M S 13.7   4.7   0:00.89 com.google.android.permissioncontroller
+  322 root         20   0  10G 2.0M 2.0M S 13.7   0.0   0:00.79 dhcpclient -i wlan0 --no-gateway
+   23 root         20   0    0    0    0 S 13.7   0.0   0:00.87 [ksoftirqd/1]
+ 1081 u0_a169      20   0  13G 139M  91M S 10.3   5.6   0:03.03 com.google.android.apps.nexuslauncher
+   36 root         20   0    0    0    0 I 10.3   0.0   0:01.22 [kworker/1:1-events]
+ 5900 shell        20   0  10G 4.7M 3.8M R  3.4   0.1   0:00.02 top -n 1 -b
+ 1746 u0_a132      20   0  31G 286M 220M S  3.4  11.5   0:03.85 com.google.android.googlequicksearchbox:search
+  360 system       20   0  10G 4.2M 4.0M S  3.4   0.1   0:00.62 android.hardware.sensors-service.multihal
+   14 root         -2   0    0    0    0 I  3.4   0.0   0:00.20 [rcu_preempt]
+ 5489 u0_a118      20   0  13G  79M  57M S  0.0   3.1   0:00.03 com.google.android.settings.intelligence
+ 5194 u0_a131      20   0  13G 111M  88M S  0.0   4.4   0:00.06 com.google.android.gms.ui
+ 5023 u0_a131      20   0  14G 217M 161M S  0.0   8.7   0:02.93 com.google.android.gms
