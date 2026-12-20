@@ -1,0 +1,20 @@
+Tasks: 322 total,   2 running, 320 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2380832K used,   153716K free,     3788K buffers
+ Swap:  1900904K total,   480768K used,  1420136K free,  1022904K cached
+200%cpu  23%user  32%nice 103%sys  10%idle   0%iow   0%irq  16%sirq  16%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+   54 root         20   0    0    0    0 I 29.0   0.0   0:01.74 [kworker/1:2-kdmflush/254:40]
+   31 root         20   0    0    0    0 S 22.5   0.0   0:00.10 [kcompactd0]
+ 1544 u0_a141      10 -10  14G 148M 103M S 19.3   5.9   0:03.89 com.google.android.inputmethod.latin
+ 1398 u0_a131      20   0  14G 230M 161M R 19.3   9.2   0:13.77 com.google.android.gms.persistent
+  521 system       18  -2  15G 314M 215M S 19.3  12.6   0:33.72 system_server
+  318 root         20   0  10G 1.7M 1.7M S 19.3   0.0   0:01.18 dhcpclient -i wlan0 --no-gateway
+   23 root         20   0    0    0    0 S 12.9   0.0   0:01.12 [ksoftirqd/1]
+ 1709 u0_a132      20   0  31G 292M 220M S  9.6  11.8   0:03.11 com.google.android.googlequicksearchbox:search
+ 5211 shell        20   0  10G 4.9M 4.0M R  6.4   0.2   0:00.02 top -n 1 -b
+ 1461 u0_a131      20   0  14G 229M 178M S  6.4   9.2   0:04.53 com.google.android.gms
+ 5013 u0_a132      20   0  14G 159M 118M S  3.2   6.4   0:00.20 com.google.android.googlequicksearchbox
+ 1654 u0_a132      20   0  14G 169M 135M S  3.2   6.8   0:00.54 com.google.android.googlequicksearchbox:interactor
+  441 logd         30  10  10G 3.0M 2.8M S  3.2   0.1   0:03.41 logcat -f /dev/hvc1 *:V
+  130 logd         30  10  10G 5.5M 3.8M S  3.2   0.2   0:01.26 logd
+ 5193 u0_a134      20   0  13G  69M  45M S  0.0   2.7   0:00.01 com.google.android.webview
