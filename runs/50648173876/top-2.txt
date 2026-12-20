@@ -1,0 +1,20 @@
+Tasks: 327 total,   1 running, 326 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2396416K used,   138136K free,     7344K buffers
+ Swap:  1900908K total,   466688K used,  1434220K free,  1025408K cached
+200%cpu  41%user  48%nice  52%sys  41%idle  11%iow   0%irq   4%sirq   4%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 5262 u0_a131      20   0  13G 247M 163M S 55.5   9.9   0:12.26 com.google.android.gms.persistent
+ 5374 u0_a131      20   0  14G 221M 157M S 29.6   8.9   0:02.14 com.google.android.gms
+  521 system       18  -2  15G 311M 212M S 22.2  12.5   0:35.59 system_server
+ 1082 u0_a169      20   0  13G 162M 101M S  3.7   6.5   0:02.97 com.google.android.apps.nexuslauncher
+ 1042 radio        20   0  13G 104M  75M S  3.7   4.2   0:01.05 com.android.phone
+  834 u0_a168      20   0  14G 195M 126M S  3.7   7.8   0:03.98 com.android.systemui
+  452 logd         30  10  10G 2.9M 2.8M S  3.7   0.1   0:04.43 logcat -f /dev/hvc1 *:V
+  135 system       20   0  10G 2.7M 2.2M S  3.7   0.1   0:00.71 servicemanager
+  134 lmkd         -2   0  10G 2.8M 2.3M S  3.7   0.1   0:00.34 lmkd
+  132 logd         30  10  10G 5.7M 3.6M S  3.7   0.2   0:01.41 logd
+   39 root         20   0    0    0    0 I  3.7   0.0   0:02.44 [kworker/1:1-kdmflush/254:40]
+   22 root         RT   0    0    0    0 S  3.7   0.0   0:00.29 [migration/1]
+ 5835 shell        20   0  10G 4.9M 4.1M R  0.0   0.2   0:00.02 top -n 1 -b
+ 5520 u0_a131      20   0  13G 117M  87M S  0.0   4.7   0:00.07 com.google.android.gms.ui
+ 5274 u0_a118      20   0  13G 103M  79M S  0.0   4.1   0:00.06 com.google.android.settings.intelligence
