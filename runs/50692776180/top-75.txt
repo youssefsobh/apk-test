@@ -1,0 +1,20 @@
+Tasks: 276 total,   1 running, 275 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2218556K used,   315996K free,    24696K buffers
+ Swap:  1900908K total,   409088K used,  1491820K free,  1136644K cached
+200%cpu   8%user   0%nice   4%sys 188%idle   0%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 8268 shell        20   0  10G 4.8M 4.0M R  7.6   0.1   0:00.01 top -n 1 -b
+ 8133 root         20   0    0    0    0 I  0.0   0.0   0:00.17 [kworker/1:2-virtio_vsock]
+ 7264 u0_a150      20   0  30G  98M  75M S  0.0   3.9   0:00.11 com.android.chrome
+ 7262 root         20   0    0    0    0 I  0.0   0.0   0:00.25 [kworker/0:2-events]
+ 7221 root         20   0    0    0    0 I  0.0   0.0   0:01.31 [kworker/1:1-virtio_vsock]
+ 7202 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/u5:2-blk_crypto_wq]
+ 7130 root          0 -20    0    0    0 I  0.0   0.0   0:00.08 [kworker/1:4H-kblockd]
+ 6455 root         20   0    0    0    0 I  0.0   0.0   0:02.58 [kworker/1:0-virtio_vsock]
+ 5431 u0_a132      20   0  14G 112M  89M S  0.0   4.5   0:00.13 com.google.android.gms.ui
+ 5233 u0_a132      20   0  14G 221M 173M S  0.0   8.9   0:06.77 com.google.android.gms
+ 5206 u0_a118      20   0  13G  86M  59M S  0.0   3.4   0:00.16 com.google.android.settings.intelligence
+ 5193 u0_a132      20   0  14G 251M 182M S  0.0  10.1   0:40.29 com.google.android.gms.persistent
+ 4840 u0_a131      20   0  14G 146M 120M S  0.0   5.8   0:00.37 com.google.android.googlequicksearchbox
+ 4740 u0_a130      20   0  14G 129M  95M S  0.0   5.2   0:00.38 com.google.android.apps.messaging:rcs
+ 4393 u0_a130      20   0  14G 164M 141M S  0.0   6.6   0:02.35 com.google.android.apps.messaging
