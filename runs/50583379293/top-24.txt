@@ -1,0 +1,20 @@
+Tasks: 295 total,   1 running, 294 sleeping,   0 stopped,   0 zombie
+  Mem:  2532420K total,  2269796K used,   262624K free,    39036K buffers
+ Swap:  1899308K total,   531456K used,  1367852K free,  1163880K cached
+200%cpu   0%user   0%nice   4%sys 196%idle   0%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+  441 system       -3  -8  10G  15M  11M S  3.8   0.6   0:18.40 surfaceflinger
+ 8042 shell        20   0  10G 4.7M 3.8M R  0.0   0.1   0:00.01 top -n 1 -b
+ 7416 root         20   0    0    0    0 I  0.0   0.0   0:00.13 [kworker/0:0-virtio_vsock]
+ 7311 root         20   0    0    0    0 I  0.0   0.0   0:00.22 [kworker/1:1-virtio_vsock]
+ 6613 u0_a137      20   0  15G 221M 162M S  0.0   8.9   0:01.32 com.google.android.apps.messaging
+ 6238 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:3H-kverityd]
+ 6237 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:1H]
+ 6236 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:0H-kverityd]
+ 6092 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/u4:5-events_unbound]
+ 6062 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/u5:0-blk_crypto_wq]
+ 4832 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/u4:4-events_unbound]
+ 4771 root         20   0    0    0    0 I  0.0   0.0   0:01.56 [kworker/1:0-virtio_vsock]
+ 4157 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/u5:3-fscrypt_read_queue]
+ 3701 u0_a140      20   0  15G 109M  86M S  0.0   4.4   0:00.57 com.google.android.settings.intelligence
+ 3605 u0_a202      20   0  15G  86M  58M S  0.0   3.4   0:00.14 com.google.android.ext.services
