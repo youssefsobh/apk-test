@@ -1,0 +1,20 @@
+Tasks: 337 total,   2 running, 335 sleeping,   0 stopped,   0 zombie
+  Mem:  2532420K total,  2337264K used,   195156K free,    40916K buffers
+ Swap:  1899308K total,   590592K used,  1308716K free,  1195796K cached
+200%cpu   4%user   0%nice   7%sys 185%idle   0%iow   0%irq   0%sirq   4%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 4506 shell        20   0  10G 4.7M 3.7M R  7.4   0.1   0:00.02 top -n 1 -b
+  406 system       -3   0  10G 5.7M 4.9M S  3.7   0.2   0:04.57 android.hardware.graphics.composer3-service.ranchu
+ 3864 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:19-events]
+ 3862 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:18-events]
+ 3861 root         20   0    0    0    0 I  0.0   0.0   0:01.93 [kworker/1:17-events]
+ 3860 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:16-events]
+ 3859 root         20   0    0    0    0 I  0.0   0.0   0:01.35 [kworker/1:15-virtio_vsock]
+ 3858 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:14-events]
+ 3857 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:13-events]
+ 3856 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:12-sock_diag_events]
+ 3855 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:11-sock_diag_events]
+ 3854 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:10-sock_diag_events]
+ 3853 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:9-sock_diag_events]
+ 3852 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:8-sock_diag_events]
+ 3851 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:7-events]
