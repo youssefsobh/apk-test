@@ -1,20 +1,20 @@
-Tasks: 324 total,   1 running, 323 sleeping,   0 stopped,   0 zombie
-  Mem:  2534548K total,  2325536K used,   209012K free,     9040K buffers
- Swap:  1900904K total,   448256K used,  1452648K free,   995456K cached
-200%cpu  42%user  62%nice  50%sys  38%idle   4%iow   0%irq   4%sirq   0%host
+Tasks: 325 total,   2 running, 323 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2340068K used,   194484K free,    13432K buffers
+ Swap:  1900908K total,   429056K used,  1471852K free,   932552K cached
+200%cpu  50%user  71%nice  64%sys  11%idle   0%iow   0%irq   4%sirq   0%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 1417 u0_a132      20   0  13G 205M 141M S 42.3   8.2   0:08.71 com.google.android.gms.persistent
- 1456 u0_a132      20   0  14G 247M 178M S 34.6   9.9   0:04.20 com.google.android.gms
-  521 system       18  -2  15G 298M 217M S 30.7  12.0   0:24.95 system_server
- 1548 u0_a120      20   0  13G 113M  74M S  7.6   4.5   0:01.21 com.google.android.apps.wellbeing
- 5030 shell        20   0  10G 5.1M 4.1M R  3.8   0.2   0:00.01 top -n 1 -b
- 4585 u0_a129      20   0  13G 144M 106M S  3.8   5.8   0:00.60 com.google.android.apps.messaging
- 4563 u0_a132      20   0  13G 129M  97M S  3.8   5.2   0:00.19 com.google.android.gms.ui
- 4261 u0_a118      20   0  13G 161M 113M S  3.8   6.5   0:00.79 com.google.android.settings.intelligence
- 4035 u0_a130      20   0  13G  69M  45M S  3.8   2.7   0:00.02 com.google.android.configupdater
- 1927 u0_a124      20   0  13G  75M  51M S  3.8   3.0   0:00.07 com.google.android.partnersetup
- 1604 u0_a178      20   0  13G  93M  63M S  3.8   3.7   0:00.63 com.google.android.providers.media.module
- 1080 u0_a169      20   0  13G 169M 111M S  3.8   6.8   0:03.63 com.google.android.apps.nexuslauncher
-  452 logd         30  10  10G 3.1M 3.0M S  3.8   0.1   0:02.75 logcat -f /dev/hvc1 *:V
-  188 root         20   0    0    0    0 S  3.8   0.0   0:00.64 [jbd2/dm-40-8]
-  184 root          0 -20    0    0    0 I  3.8   0.0   0:00.08 [kworker/u5:1-fscrypt_read_queue]
+ 1416 u0_a131      20   0  13G 223M 155M S 50.0   9.0   0:08.81 com.google.android.gms.persistent
+  518 system       18  -2  16G 331M 231M S 32.1  13.3   0:22.72 system_server
+ 1572 u0_a142      10 -10  13G 147M  98M S 25.0   5.9   0:03.10 com.google.android.inputmethod.latin
+ 3002 u0_a131      20   0  13G 162M 113M S 17.8   6.5   0:02.83 com.google.android.gms.unstable
+ 4444 u0_a129      20   0  13G 144M 106M S 10.7   5.8   0:00.52 com.google.android.apps.messaging
+ 4542 root          0 -20    0    0    0 I  7.1   0.0   0:00.51 [kworker/1:7H-kverityd]
+ 1086 u0_a169      20   0  13G 137M  86M S  7.1   5.5   0:02.84 com.google.android.apps.nexuslauncher
+  130 lmkd         -2   0  10G 2.7M 2.3M S  7.1   0.1   0:00.17 lmkd
+ 4935 shell        20   0  10G 4.8M 4.0M R  3.5   0.1   0:00.01 top -n 1 -b
+ 4873 u0_a129      20   0  13G 113M  81M S  3.5   4.5   0:00.07 com.google.android.apps.messaging:rcs
+ 1775 u0_a132      20   0  30G 251M 186M S  3.5  10.1   0:02.31 com.google.android.googlequicksearchbox:search
+ 1717 u0_a131      20   0  13G  80M  52M S  3.5   3.2   0:00.42 com.google.process.gservices
+ 1480 u0_a131      20   0  14G 229M 174M S  3.5   9.2   0:03.47 com.google.android.gms
+ 1046 system       20   0  13G 155M 114M S  3.5   6.2   0:00.54 com.android.settings
+  998 network_stack 20  0  13G  88M  60M S  3.5   3.5   0:00.20 com.android.networkstack.process

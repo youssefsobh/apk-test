@@ -1,20 +1,20 @@
-Tasks: 318 total,   4 running, 314 sleeping,   0 stopped,   0 zombie
-  Mem:  2534548K total,  2441828K used,    92720K free,     6728K buffers
- Swap:  1900904K total,   323072K used,  1577832K free,  1102640K cached
-200%cpu  23%user  45%nice  87%sys  39%idle   3%iow   0%irq   0%sirq   3%host
+Tasks: 317 total,   3 running, 314 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2381312K used,   153240K free,     8600K buffers
+ Swap:  1900908K total,   269312K used,  1631596K free,  1048268K cached
+200%cpu  78%user  26%nice 104%sys   7%idle   0%iow   0%irq   0%sirq   0%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 3208 u0_a192      10 -10  29G 186M 134M S 38.7   7.5   0:03.14 app.ma3refa
-  521 system       18  -2  15G 324M 228M S 22.5  13.0   0:19.49 system_server
- 1417 u0_a132      20   0  13G 211M 146M R 19.3   8.5   0:02.65 com.google.android.gms.persistent
- 4180 u0_a142      20   0  14G 129M  96M R 12.9   5.2   0:00.13 com.google.android.gm
- 3577 u0_a131      20   0  30G 259M 186M S 12.9  10.4   0:00.90 com.google.android.googlequicksearchbox:search
- 1118 root          0 -20    0    0    0 I  9.6   0.0   0:00.04 [kworker/1:4H-kblockd]
- 1548 u0_a120      20   0  13G 143M 107M S  6.4   5.7   0:00.72 com.google.android.apps.wellbeing
- 1080 u0_a169      20   0  13G 250M 184M S  6.4  10.0   0:02.19 com.google.android.apps.nexuslauncher
- 3401 u0_i9000     10 -10 231G 156M 103M S  3.2   6.2   0:00.31 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
- 3232 u0_a132      20   0  13G 161M 117M S  3.2   6.5   0:01.01 com.google.android.gms.unstable
- 2396 system       20   0  13G  67M  43M S  3.2   2.6   0:00.01 com.android.localtransport
- 1604 u0_a178      20   0  13G  89M  58M S  3.2   3.6   0:00.21 com.google.android.providers.media.module
- 1456 u0_a132      20   0  13G 196M 143M D  3.2   7.9   0:02.29 com.google.android.gms
-  468 media        20   0  10G 3.4M 3.2M S  3.2   0.1   0:00.01 media.metrics diametrics
-  258 root          0 -20    0    0    0 I  3.2   0.0   0:00.87 [kworker/0:2H-kblockd]
+ 2880 u0_a192      10 -10  29G 174M 117M S 51.8   7.0   0:03.17 app.ma3refa
+  518 system       18  -2  16G 382M 275M S 37.0  15.4   0:18.19 system_server
+ 4207 u0_a118      20   0  14G  55M  28M S 14.8   2.2   0:00.00 <pre-initialized>
+ 4100 u0_a141      20   0  14G 114M  83M S 11.1   4.6   0:00.06 com.google.android.gm
+ 3123 u0_i9000     10 -10 231G 138M  84M S 11.1   5.5   0:00.30 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+ 1416 u0_a131      20   0  13G 227M 155M S 11.1   9.1   0:02.81 com.google.android.gms.persistent
+ 1480 u0_a131      20   0  14G 297M 233M S  7.4  11.9   0:01.97 com.google.android.gms
+ 1046 system       20   0  13G 124M  93M S  7.4   4.9   0:00.20 com.android.settings
+  835 u0_a179      20   0  13G 122M  86M S  7.4   4.9   0:00.62 com.google.android.permissioncontroller
+ 4245 shell        20   0  10G 4.9M 4.0M R  3.7   0.2   0:00.02 top -n 1 -b
+ 3002 u0_a131      20   0  13G 159M 118M S  3.7   6.4   0:00.66 com.google.android.gms.unstable
+ 1775 u0_a132      20   0  30G 265M 195M R  3.7  10.7   0:01.62 com.google.android.googlequicksearchbox:search
+ 1717 u0_a131      20   0  13G  78M  50M S  3.7   3.1   0:00.18 com.google.process.gservices
+ 1572 u0_a142      10 -10  13G 138M  94M S  3.7   5.5   0:01.80 com.google.android.inputmethod.latin
+  998 network_stack 20  0  13G  91M  61M S  3.7   3.6   0:00.18 com.android.networkstack.process
