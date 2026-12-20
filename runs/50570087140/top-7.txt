@@ -1,0 +1,20 @@
+Tasks: 337 total,   1 running, 336 sleeping,   0 stopped,   0 zombie
+  Mem:  2532420K total,  2317588K used,   214832K free,    40880K buffers
+ Swap:  1899308K total,   591360K used,  1307948K free,  1195716K cached
+200%cpu   8%user   8%nice 104%sys  77%idle   0%iow   0%irq   0%sirq   4%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 2404 u0_a209      10 -10  15G 107M  75M D  103   4.3   0:01.45 com.ma3refa.game
+ 4485 shell        20   0  10G 4.8M 3.8M R  7.6   0.1   0:00.01 top -n 1 -b
+ 3300 u0_a143      20   0  15G 146M 123M S  3.8   5.9   0:00.41 com.google.android.gms.ui
+  493 logd         30  10  10G 3.4M 3.1M S  3.8   0.1   0:05.26 logcat -f /dev/hvc1 *:V
+  438 system       -3  -8  10G  15M  11M S  3.8   0.6   0:13.57 surfaceflinger
+  400 system       20   0  10G 4.4M 4.0M S  3.8   0.1   0:01.75 android.hardware.sensors-service.multihal
+ 3864 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:19-events]
+ 3862 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:18-events]
+ 3861 root         20   0    0    0    0 I  0.0   0.0   0:01.86 [kworker/1:17-events]
+ 3860 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:16-events]
+ 3859 root         20   0    0    0    0 I  0.0   0.0   0:01.35 [kworker/1:15-virtio_vsock]
+ 3858 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:14-events]
+ 3857 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:13-events]
+ 3856 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:12-sock_diag_events]
+ 3855 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:11-sock_diag_events]
