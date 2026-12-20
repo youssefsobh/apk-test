@@ -1,0 +1,20 @@
+Tasks: 315 total,   1 running, 314 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2311244K used,   223304K free,    18340K buffers
+ Swap:  1900904K total,   603648K used,  1297256K free,  1061388K cached
+200%cpu   0%user   0%nice   8%sys 192%idle   0%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 7644 shell        20   0  10G 4.8M 4.0M R  3.8   0.1   0:00.01 top -n 1 -b
+  519 system       18  -2  15G 329M 224M S  3.8  13.2   0:54.79 system_server
+ 7445 u0_a180      20   0  13G  87M  60M S  0.0   3.5   0:00.07 com.google.android.permissioncontroller
+ 7426 u0_a131      20   0  13G 138M 104M S  0.0   5.5   0:00.16 com.google.android.gms.ui
+ 7382 u0_a187      20   0  13G  66M  44M S  0.0   2.6   0:00.01 com.google.android.healthconnect.controller
+ 7368 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:0-events]
+ 7363 u0_a116      20   0  13G  66M  44M S  0.0   2.6   0:00.00 com.android.traceur
+ 7361 u0_a181      20   0  13G  79M  56M S  0.0   3.1   0:00.01 com.google.android.cellbroadcastreceiver
+ 7358 u0_a165      20   0  13G  66M  43M S  0.0   2.6   0:00.01 com.android.emergency
+ 7267 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/u5:1-fscrypt_read_queue]
+ 7135 root         20   0    0    0    0 I  0.0   0.0   0:00.37 [kworker/1:0-virtio_vsock]
+ 5929 system       20   0  13G 127M 104M S  0.0   5.1   0:00.55 com.android.settings
+ 5446 u0_a131      20   0  13G 206M 161M S  0.0   8.3   0:05.54 com.google.android.gms
+ 5326 u0_a131      20   0  13G 228M 157M S  0.0   9.1   0:31.30 com.google.android.gms.persistent
+ 5092 u0_a118      20   0  13G 110M  91M S  0.0   4.4   0:01.38 com.google.android.settings.intelligence
