@@ -1,0 +1,20 @@
+Tasks: 324 total,   1 running, 323 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2285984K used,   248564K free,     7072K buffers
+ Swap:  1900904K total,   552960K used,  1347944K free,  1029848K cached
+200%cpu  15%user   4%nice 107%sys  22%idle   4%iow   0%irq   0%sirq  48%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3170 u0_a192      10 -10  13G 106M  72M S 40.7   4.2   0:02.22 com.ma3refa.game
+  388 system       -3 -10  11G 6.5M 5.7M S 25.9   0.2   0:05.47 android.hardware.graphics.composer3-service.ranchu
+ 1532 u0_a140      10 -10  14G 189M 119M S 18.5   7.6   0:07.51 com.google.android.inputmethod.latin
+  401 system       -3  -8  11G  15M  10M S 14.8   0.6   0:13.13 surfaceflinger
+ 5099 u0_a131      20   0  13G 222M 157M S 11.1   8.9   0:28.93 com.google.android.gms.persistent
+ 2985 u0_a131      20   0  14G 137M 114M S  7.4   5.5   0:06.56 com.google.android.gms.unstable
+  522 system       18  -2  15G 326M 218M S  7.4  13.1   0:50.58 system_server
+  136 system       20   0  10G 3.1M 2.4M S  3.7   0.1   0:00.85 servicemanager
+ 6405 shell        20   0  10G 4.9M 4.1M R  0.0   0.2   0:00.02 top -n 1 -b
+ 5295 u0_a131      20   0  13G 115M  92M S  0.0   4.6   0:00.11 com.google.android.gms.ui
+ 5192 u0_a131      20   0  14G 218M 160M S  0.0   8.7   0:04.33 com.google.android.gms
+ 4991 u0_a134      20   0  13G  68M  45M S  0.0   2.7   0:00.02 com.google.android.webview
+ 4938 u0_a118      20   0  13G  81M  59M S  0.0   3.2   0:00.08 com.google.android.settings.intelligence
+ 4729 u0_a130      20   0  13G 130M  96M S  0.0   5.2   0:00.27 com.google.android.apps.messaging:rcs
+ 4379 u0_a173      20   0  13G  70M  47M S  0.0   2.8   0:00.01 com.google.android.healthconnect.controller
