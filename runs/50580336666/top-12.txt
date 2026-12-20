@@ -1,0 +1,20 @@
+Tasks: 342 total,   1 running, 341 sleeping,   0 stopped,   0 zombie
+  Mem:  2532416K total,  2279824K used,   252592K free,    37888K buffers
+ Swap:  1899308K total,   684288K used,  1215020K free,  1120124K cached
+200%cpu   0%user   0%nice  15%sys 185%idle   0%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 4719 shell        20   0  10G 4.7M 3.7M R  3.8   0.1   0:00.01 top -n 1 -b
+  385 system       -3  -8  10G 6.2M 5.4M S  3.8   0.2   0:06.24 android.hardware.graphics.composer3-service.ranchu
+  215 root         20   0    0    0    0 I  3.8   0.0   0:00.30 [kworker/u4:3-events_unbound]
+ 3893 u0_a140      20   0  15G 110M  87M S  0.0   4.4   0:00.50 com.google.android.settings.intelligence
+ 3885 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:21H-kverityd]
+ 3884 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:20H]
+ 3883 root          0 -20    0    0    0 I  0.0   0.0   0:00.72 [kworker/1:19H-kverityd]
+ 3882 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:18H-kverityd]
+ 3881 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:17H-kverityd]
+ 3880 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:16H-kverityd]
+ 3879 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:15H-kverityd]
+ 3878 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:14H-kverityd]
+ 3877 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:13H-kverityd]
+ 3876 root          0 -20    0    0    0 I  0.0   0.0   0:00.52 [kworker/1:12H-kblockd]
+ 3875 root          0 -20    0    0    0 I  0.0   0.0   0:00.01 [kworker/1:11H-kverityd]
