@@ -1,0 +1,20 @@
+Tasks: 363 total,   2 running, 361 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2297188K used,   237360K free,    19404K buffers
+ Swap:  1900904K total,   591872K used,  1309032K free,  1107336K cached
+200%cpu  45%user   7%nice 100%sys   7%idle   0%iow   0%irq   3%sirq  38%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 1591 u0_a143      10 -10  13G 159M 108M S 48.2   6.4   0:06.73 com.google.android.inputmethod.latin
+  390 system       -3 -10  10G 6.7M 6.0M S 37.9   0.2   0:03.81 android.hardware.graphics.composer3-service.ranchu
+ 5277 u0_a131      20   0  13G 219M 155M S 20.6   8.8   0:28.92 com.google.android.gms.persistent
+ 2881 u0_a192      10 -10  13G 110M  75M S 10.3   4.4   0:02.31 com.ma3refa.game
+  523 system       18  -2  15G 335M 220M S  6.8  13.5   0:54.29 system_server
+ 6376 shell        20   0  10G 5.0M 4.2M R  3.4   0.2   0:00.03 top -n 1 -b
+ 5492 u0_a131      20   0  13G 112M  88M S  3.4   4.5   0:00.09 com.google.android.gms.ui
+ 5356 u0_a131      20   0  13G 179M 156M S  3.4   7.2   0:04.79 com.google.android.gms
+ 1727 u0_a131      20   0  13G  78M  53M S  3.4   3.1   0:00.99 com.google.process.gservices
+  880 u0_a168      20   0  13G 205M 136M S  3.4   8.2   0:04.94 com.android.systemui
+  453 logd         30  10  10G 3.0M 2.9M R  3.4   0.1   0:05.89 logcat -f /dev/hvc1 *:V
+  402 system       -3  -8  11G  16M  12M S  3.4   0.6   0:12.31 surfaceflinger
+  353 system       20   0  10G 4.6M 4.4M S  3.4   0.1   0:00.03 android.hardware.health-service.example
+  133 system       20   0  10G 3.2M 2.5M S  3.4   0.1   0:00.92 servicemanager
+   54 root         20   0    0    0    0 I  3.4   0.0   0:04.87 [kworker/1:2-virtio_vsock]
