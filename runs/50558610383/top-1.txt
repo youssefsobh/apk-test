@@ -1,0 +1,20 @@
+Tasks: 317 total,   5 running, 312 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2341348K used,   193200K free,     5660K buffers
+ Swap:  1900904K total,   333824K used,  1567080K free,  1050088K cached
+200%cpu  42%user  19%nice  78%sys  44%idle   0%iow   3%irq   6%sirq   8%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3430 u0_a192      10 -10  29G 184M 132M S 44.4   7.4   0:03.26 app.ma3refa
+  519 system       18  -2  15G 326M 243M S 30.5  13.1   0:23.53 system_server
+ 1457 u0_a131      20   0  13G 194M 142M S 13.8   7.8   0:02.52 com.google.android.gms
+ 1415 u0_a131      20   0  13G 188M 136M S  8.3   7.6   0:03.28 com.google.android.gms.persistent
+ 1873 u0_a121      20   0  13G  79M  53M S  5.5   3.2   0:00.14 com.google.android.as.oss
+ 1621 u0_a125      20   0  14G 195M 154M S  5.5   7.8   0:01.30 com.google.android.as
+  848 u0_a184      20   0  13G 113M  81M S  5.5   4.5   0:01.11 com.google.android.permissioncontroller
+  322 root         20   0  10G 1.8M 1.8M S  5.5   0.0   0:00.12 dhcpclient -i wlan0 --no-gateway
+ 4480 shell        20   0  10G 5.0M 4.0M R  2.7   0.2   0:00.02 top -n 1 -b
+ 4272 u0_a140      20   0  14G 115M  87M R  2.7   4.6   0:00.09 com.google.android.gm
+ 4228 u0_a139      20   0  14G 164M 125M S  2.7   6.6   0:00.27 com.google.android.youtube
+ 1051 system       20   0  13G 114M  88M S  2.7   4.5   0:00.27 com.android.settings
+  470 mediaex      30  10  11G  11M  10M S  2.7   0.4   0:00.15 media.extractor aextractor
+  459 logd         30  10  10G 3.1M 2.9M R  2.7   0.1   0:02.26 logcat -f /dev/hvc1 *:V
+  335 statsd       20   0  10G 4.2M 4.0M S  2.7   0.1   0:00.33 statsd
