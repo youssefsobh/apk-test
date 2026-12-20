@@ -1,0 +1,6 @@
+Performing Streamed Install
+Success
+Input method com.android.adbkeyboard/.AdbIME: now enabled for user #0
+com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService
+com.android.adbkeyboard/.AdbIME
