@@ -1,0 +1,20 @@
+Tasks: 323 total,   1 running, 322 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2412076K used,   122472K free,    12680K buffers
+ Swap:  1900904K total,   435968K used,  1464936K free,  1019008K cached
+200%cpu  59%user  59%nice  78%sys   0%idle   0%iow   4%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 5297 u0_a131      20   0  13G 221M 150M S 62.9   8.9   0:13.33 com.google.android.gms.persistent
+  523 system       18  -2  15G 346M 228M S 59.2  13.9   0:49.74 system_server
+ 5394 u0_a131      20   0  13G 204M 150M S 14.8   8.2   0:02.83 com.google.android.gms
+ 1786 u0_a132      20   0  31G 295M 221M S 11.1  11.9   0:05.37 com.google.android.googlequicksearchbox:search
+ 5866 shell        20   0  10G 4.8M 4.0M R  7.4   0.1   0:00.02 top -n 1 -b
+ 1835 u0_a139      20   0  14G 137M 115M S  7.4   5.5   0:01.60 com.google.android.youtube
+ 4004 u0_a123      20   0  13G  75M  51M S  3.7   3.0   0:00.08 com.google.android.projection.gearhead:shared
+ 3932 u0_a145      20   0  14G 106M  80M S  3.7   4.2   0:00.62 com.google.android.gm
+ 2778 u0_a149      20   0  29G  94M  72M S  3.7   3.8   0:00.15 com.android.chrome
+ 2606 u0_a128      20   0  13G 111M  78M S  3.7   4.4   0:00.92 com.google.android.dialer
+ 1575 u0_a141      10 -10  13G 145M 104M S  3.7   5.8   0:07.31 com.google.android.inputmethod.latin
+ 1053 radio        20   0  13G 105M  76M S  3.7   4.2   0:01.51 com.android.phone
+  839 u0_a178      20   0  13G 119M  84M S  3.7   4.7   0:02.05 com.google.android.permissioncontroller
+  837 u0_a168      20   0  14G 197M 129M S  3.7   7.9   0:04.72 com.android.systemui
+  459 logd         30  10  10G 2.9M 2.8M S  3.7   0.1   0:04.18 logcat -f /dev/hvc1 *:V
