@@ -1,0 +1,20 @@
+Tasks: 281 total,   1 running, 280 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2290204K used,   244348K free,    23976K buffers
+ Swap:  1900908K total,   412416K used,  1488492K free,  1134464K cached
+200%cpu   0%user   0%nice   8%sys 188%idle   0%iow   0%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 7731 shell        20   0  10G 4.7M 3.9M R  7.6   0.1   0:00.01 top -n 1 -b
+ 7264 u0_a150      20   0  30G  98M  75M S  0.0   3.9   0:00.11 com.android.chrome
+ 7262 root         20   0    0    0    0 I  0.0   0.0   0:00.12 [kworker/0:2-virtio_vsock]
+ 7221 root         20   0    0    0    0 I  0.0   0.0   0:00.73 [kworker/1:1-virtio_vsock]
+ 7202 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/u5:2-fscrypt_read_queue]
+ 7130 root          0 -20    0    0    0 I  0.0   0.0   0:00.07 [kworker/1:4H-kblockd]
+ 7127 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:1H-kverityd]
+ 7114 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:0H-kverityd]
+ 6476 root         20   0    0    0    0 I  0.0   0.0   0:00.15 [kworker/0:1-events]
+ 6455 root         20   0    0    0    0 I  0.0   0.0   0:02.58 [kworker/1:0-virtio_vsock]
+ 5431 u0_a132      20   0  14G 112M  89M S  0.0   4.5   0:00.13 com.google.android.gms.ui
+ 5233 u0_a132      20   0  14G 221M 173M S  0.0   8.9   0:06.75 com.google.android.gms
+ 5206 u0_a118      20   0  13G  86M  59M S  0.0   3.4   0:00.16 com.google.android.settings.intelligence
+ 5193 u0_a132      20   0  14G 250M 182M S  0.0  10.0   0:40.16 com.google.android.gms.persistent
+ 4840 u0_a131      20   0  14G 146M 120M S  0.0   5.8   0:00.37 com.google.android.googlequicksearchbox
