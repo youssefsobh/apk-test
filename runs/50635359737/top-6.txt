@@ -1,0 +1,20 @@
+Tasks: 323 total,   2 running, 321 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2381348K used,   153204K free,    11596K buffers
+ Swap:  1900908K total,   490240K used,  1410668K free,  1045408K cached
+200%cpu  29%user  50%nice  93%sys  14%idle   0%iow   0%irq   4%sirq  11%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 5411 u0_a132      20   0  14G 234M 159M S 53.5   9.4   0:12.03 com.google.android.gms.persistent
+  521 system       18  -2  15G 259M 155M R 32.1  10.4   0:47.31 system_server
+  388 system       -3  -8  10G 7.9M 7.1M S 32.1   0.3   0:03.26 android.hardware.graphics.composer3-service.ranchu
+ 2891 u0_a192      10 -10  13G 106M  72M S 21.4   4.2   0:02.24 com.ma3refa.game
+ 5523 u0_a132      20   0  14G 217M 158M S  7.1   8.7   0:02.81 com.google.android.gms
+ 2352 u0_a128      20   0  13G 108M  76M S  7.1   4.3   0:01.01 com.google.android.dialer
+ 5969 shell        20   0  10G 4.9M 4.0M R  3.5   0.1   0:00.02 top -n 1 -b
+ 4010 u0_a141      20   0  14G 104M  81M S  3.5   4.2   0:00.68 com.google.android.gm
+ 1583 u0_a120      20   0  14G 215M 175M S  3.5   8.6   0:02.16 com.google.android.apps.wellbeing
+  452 logd         30  10  10G 3.1M 2.9M S  3.5   0.1   0:05.11 logcat -f /dev/hvc1 *:V
+  400 system       -3  -8  11G  18M  13M S  3.5   0.7   0:11.08 surfaceflinger
+  188 root         20   0    0    0    0 S  3.5   0.0   0:01.40 [jbd2/dm-40-8]
+   14 root         -2   0    0    0    0 I  3.5   0.0   0:00.32 [rcu_preempt]
+ 5662 u0_a132      20   0  13G 110M  88M S  0.0   4.4   0:00.08 com.google.android.gms.ui
+ 5133 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:6H]
