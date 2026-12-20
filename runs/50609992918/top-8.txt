@@ -1,0 +1,20 @@
+Tasks: 324 total,   1 running, 323 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2265228K used,   269324K free,    10600K buffers
+ Swap:  1900908K total,   574208K used,  1326700K free,  1004848K cached
+200%cpu  10%user   3%nice 100%sys  28%idle   0%iow   0%irq   7%sirq  52%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3302 u0_a192      10 -10  13G 105M  71M S 65.5   4.2   0:01.78 com.ma3refa.game
+  391 system       -3  -4  10G 5.7M 4.8M S 13.7   0.2   0:04.66 android.hardware.graphics.composer3-service.ranchu
+   36 root         20   0    0    0    0 I 13.7   0.0   0:02.58 [kworker/1:1-events]
+ 6197 shell        20   0  10G 5.0M 4.1M R  6.8   0.2   0:00.02 top -n 1 -b
+ 2189 u0_a87       20   0  13G 102M  78M S  6.8   4.1   0:01.48 android.process.media
+   23 root         20   0    0    0    0 S  6.8   0.0   0:01.97 [ksoftirqd/1]
+ 2094 u0_a154      20   0  13G 104M  75M S  3.4   4.1   0:00.48 com.google.android.contacts
+  524 system       18  -2  15G 332M 228M S  3.4  13.4   0:47.67 system_server
+  323 root         20   0  10G 1.5M 1.5M S  3.4   0.0   0:01.88 dhcpclient -i wlan0 --no-gateway
+   54 root         20   0    0    0    0 I  3.4   0.0   0:01.99 [kworker/1:2-events]
+ 6088 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:2H]
+ 5773 u0_a131      20   0  13G 109M  88M S  0.0   4.4   0:00.06 com.google.android.gms.ui
+ 5570 u0_a131      20   0  14G 199M 152M S  0.0   8.0   0:02.93 com.google.android.gms
+ 5505 u0_a131      20   0  13G 220M 153M S  0.0   8.8   0:14.80 com.google.android.gms.persistent
+ 5223 u0_a118      20   0  13G  78M  58M S  0.0   3.1   0:00.07 com.google.android.settings.intelligence
