@@ -1,20 +1,20 @@
-Tasks: 325 total,   1 running, 324 sleeping,   0 stopped,   0 zombie
-  Mem:  2534552K total,  2306256K used,   228296K free,     4412K buffers
- Swap:  1900908K total,   437760K used,  1463148K free,   959764K cached
-200%cpu  19%user  38%nice  54%sys  88%idle   0%iow   0%irq   0%sirq   0%host
+Tasks: 362 total,   1 running, 361 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2237104K used,   297444K free,    10612K buffers
+ Swap:  1900904K total,   413696K used,  1487208K free,   976816K cached
+200%cpu  93%user  48%nice  56%sys   0%idle   0%iow   0%irq   4%sirq   0%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 5340 u0_a131      20   0  13G 199M 143M S 84.6   8.0   0:04.55 com.google.android.gms.persistent
-  523 system       18  -2  15G 253M 163M S 26.9  10.2   0:38.91 system_server
- 5688 shell        20   0  10G 4.9M 4.0M R  3.8   0.1   0:00.01 top -n 1 -b
- 5586 u0_a131      20   0  13G 117M  86M S  3.8   4.7   0:00.05 com.google.android.gms.ui
-  372 system       20   0  10G 4.3M 4.2M S  3.8   0.1   0:00.78 android.hardware.sensors-service.multihal
- 5421 u0_a131      20   0  13G 209M 134M S  0.0   8.4   0:01.08 com.google.android.gms
- 5148 u0_a118      20   0  13G  79M  55M S  0.0   3.1   0:00.03 com.google.android.settings.intelligence
- 5112 u0_a134      20   0  13G  70M  46M S  0.0   2.8   0:00.02 com.google.android.webview
- 4917 u0_a132      20   0  14G 157M 123M S  0.0   6.3   0:00.32 com.google.android.googlequicksearchbox
- 4818 u0_a130      20   0  13G 127M  94M S  0.0   5.1   0:00.32 com.google.android.apps.messaging:rcs
- 4414 u0_a177      20   0  13G  69M  45M S  0.0   2.7   0:00.02 com.google.android.healthconnect.controller
- 4410 u0_a138      20   0  13G  86M  62M S  0.0   3.4   0:00.08 com.google.android.marvin.talkback
- 4401 u0_a130      20   0  13G 188M 142M S  0.0   7.6   0:01.72 com.google.android.apps.messaging
- 4399 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:8H]
- 4398 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:7H-kverityd]
+ 5356 u0_a131      20   0  13G 144M 109M S 74.0   5.8   0:00.19 com.google.android.gms
+ 5277 u0_a131      20   0  13G 180M 125M S 62.9   7.2   0:00.77 com.google.android.gms.persistent
+  523 system       18  -2  15G 320M 218M S 25.9  12.9   0:39.56 system_server
+ 5455 shell        20   0  10G 4.9M 4.1M R  3.7   0.1   0:00.01 top -n 1 -b
+ 1727 u0_a131      20   0  13G  78M  53M S  3.7   3.1   0:00.85 com.google.process.gservices
+ 1066 bluetooth    20   0  13G  88M  63M S  3.7   3.5   0:00.34 com.google.android.bluetooth
+  453 logd         30  10  10G 3.0M 2.9M S  3.7   0.1   0:04.34 logcat -f /dev/hvc1 *:V
+  385 bluetooth    20   0  10G 4.3M 4.3M S  3.7   0.1   0:00.00 android.hardware.bluetooth-service.default
+  337 statsd       20   0  10G 3.9M 3.7M S  3.7   0.1   0:01.03 statsd
+  192 root          0 -20    0    0    0 I  3.7   0.0   0:00.11 [kworker/u5:2-blk_crypto_wq]
+  131 logd         30  10  10G 5.7M 4.1M S  3.7   0.2   0:01.60 logd
+ 5046 u0_a134      20   0  13G  71M  48M S  0.0   2.8   0:00.01 com.google.android.webview
+ 5008 u0_a118      20   0  13G  83M  56M S  0.0   3.3   0:00.04 com.google.android.settings.intelligence
+ 4866 u0_a130      20   0  13G 127M  93M S  0.0   5.1   0:00.25 com.google.android.apps.messaging:rcs
+ 4215 u0_a175      20   0  13G  68M  45M S  0.0   2.7   0:00.02 com.google.android.healthconnect.controller
