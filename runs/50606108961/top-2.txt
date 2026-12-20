@@ -1,0 +1,20 @@
+Tasks: 323 total,   1 running, 322 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2250188K used,   284364K free,    13312K buffers
+ Swap:  1900908K total,   484096K used,  1416812K free,   938852K cached
+200%cpu  92%user  50%nice  62%sys   4%idle   0%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 5250 u0_a131      20   0  14G 210M 146M S 46.1   8.4   0:04.98 com.google.android.gms.persistent
+ 3290 u0_a131      20   0  13G 171M 117M S 46.1   6.8   0:04.55 com.google.android.gms.unstable
+  520 system       18  -2  15G 291M 207M S 38.4  11.7   0:33.39 system_server
+ 5362 u0_a131      20   0  14G 206M 147M S 30.7   8.3   0:01.53 com.google.android.gms
+  456 logd         30  10  10G 3.1M 3.0M S  7.6   0.1   0:03.75 logcat -f /dev/hvc1 *:V
+ 5666 shell        20   0  10G 4.9M 4.1M R  3.8   0.1   0:00.01 top -n 1 -b
+ 4973 u0_a118      20   0  13G  81M  55M S  3.8   3.2   0:00.05 com.google.android.settings.intelligence
+ 1701 u0_a131      20   0  13G  75M  52M S  3.8   3.0   0:00.80 com.google.process.gservices
+ 1667 u0_a181      20   0  13G  93M  64M S  3.8   3.7   0:00.75 com.google.android.providers.media.module
+  457 bluetooth    20   0  10G 3.3M 3.2M S  3.8   0.1   0:00.02 bt_vhci_forwarder -virtio_console_dev=/dev/bluetooth0
+  188 root         20   0    0    0    0 S  3.8   0.0   0:00.98 [jbd2/dm-40-8]
+  131 logd         30  10  10G 5.8M 4.0M S  3.8   0.2   0:01.48 logd
+ 5491 u0_a131      20   0  13G 113M  85M S  0.0   4.5   0:00.05 com.google.android.gms.ui
+ 4932 u0_a132      20   0  14G 148M 118M S  0.0   5.9   0:00.22 com.google.android.googlequicksearchbox
+ 4878 u0_a130      20   0  13G 126M  94M S  0.0   5.0   0:00.32 com.google.android.apps.messaging:rcs
