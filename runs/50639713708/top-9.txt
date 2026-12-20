@@ -1,0 +1,20 @@
+Tasks: 325 total,   1 running, 324 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2357732K used,   176820K free,    10148K buffers
+ Swap:  1900908K total,   500480K used,  1400428K free,  1112296K cached
+200%cpu  67%user  44%nice  81%sys   0%idle   4%iow   0%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 5283 u0_a131      20   0  14G 206M 154M S 51.8   8.3   0:04.24 com.google.android.gms
+ 5260 u0_a131      20   0  14G 222M 153M S 44.4   8.9   0:21.22 com.google.android.gms.persistent
+ 2753 u0_a131      20   0  14G 148M 120M S 37.0   5.9   0:06.41 com.google.android.gms.unstable
+  522 system       18  -2  15G 297M 199M S 33.3  12.0   0:47.35 system_server
+ 3908 u0_a187      20   0  13G  80M  56M S  7.4   3.2   0:00.16 com.google.android.rkpdapp
+ 1481 u0_a87       20   0  13G  92M  63M S  3.7   3.7   0:00.38 android.process.acore
+ 1056 radio        20   0  13G 106M  75M S  3.7   4.2   0:01.43 com.android.phone
+  457 cameraserver 20   0  11G 6.7M 6.4M S  3.7   0.2   0:00.06 cameraserver
+  455 logd         30  10  10G 3.0M 2.9M S  3.7   0.1   0:05.89 logcat -f /dev/hvc1 *:V
+  187 root         20   0    0    0    0 S  3.7   0.0   0:01.44 [jbd2/dm-40-8]
+  158 keystore     20   0  11G 9.3M 8.1M S  3.7   0.3   0:00.14 keystore2 /data/misc/keystore
+  133 system       20   0  10G 2.9M 2.3M S  3.7   0.1   0:00.86 servicemanager
+  131 logd         30  10  10G 6.3M 4.1M S  3.7   0.2   0:02.14 logd
+   36 root         20   0    0    0    0 I  3.7   0.0   0:04.36 [kworker/1:1-virtio_vsock]
+ 6057 shell        20   0  10G 5.1M 4.2M R  0.0   0.2   0:00.02 top -n 1 -b
