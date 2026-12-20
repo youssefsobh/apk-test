@@ -1,0 +1,20 @@
+Tasks: 281 total,   4 running, 277 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2267576K used,   266976K free,    24036K buffers
+ Swap:  1900908K total,   412416K used,  1488492K free,  1134492K cached
+200%cpu  15%user  18%nice  51%sys  69%idle   0%iow   0%irq   3%sirq  44%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+  390 system       -3 -10  10G 6.5M 5.6M S 33.3   0.2   0:14.34 android.hardware.graphics.composer3-service.ranchu
+  849 u0_a168      20   0  14G 199M 120M S 12.8   8.0   0:06.02 com.android.systemui
+ 1116 u0_a169      10 -10  14G 144M  91M R 10.2   5.8   0:08.43 com.google.android.apps.nexuslauncher
+  527 system       18  -2  16G 277M 180M S 10.2  11.2   1:13.56 system_server
+  402 system       -3  -8  11G  18M  13M S 10.2   0.7   0:18.63 surfaceflinger
+ 1760 u0_a131      10 -10  31G 388M 256M R  5.1  15.6   0:18.41 com.google.android.googlequicksearchbox:search
+ 7762 shell        20   0  10G 4.8M 4.0M R  2.5   0.1   0:00.03 top -n 1 -b
+  351 system       20   0  10G 5.7M 5.0M S  2.5   0.2   0:01.45 android.hardware.graphics.allocator@3.0-service.ranchu
+  336 statsd       20   0  10G 3.5M 3.3M S  2.5   0.1   0:01.72 statsd
+ 7264 u0_a150      20   0  30G  98M  75M S  0.0   3.9   0:00.11 com.android.chrome
+ 7262 root         20   0    0    0    0 I  0.0   0.0   0:00.13 [kworker/0:2-events]
+ 7221 root         20   0    0    0    0 R  0.0   0.0   0:00.77 [kworker/1:1-events]
+ 7202 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/u5:2-fscrypt_read_queue]
+ 7130 root          0 -20    0    0    0 I  0.0   0.0   0:00.07 [kworker/1:4H-kblockd]
+ 7127 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:1H-kverityd]
