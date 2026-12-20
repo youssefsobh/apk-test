@@ -1,0 +1,20 @@
+Tasks: 319 total,   1 running, 318 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2359004K used,   175548K free,    17900K buffers
+ Swap:  1900908K total,   570880K used,  1330028K free,  1084824K cached
+200%cpu   4%user   0%nice  23%sys 150%idle   4%iow   0%irq   0%sirq  19%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 1084 u0_a169      10 -10  13G 172M 105M S 15.3   6.9   0:05.95 com.google.android.apps.nexuslauncher
+ 6832 shell        20   0  10G 4.7M 3.9M R  7.6   0.1   0:00.01 top -n 1 -b
+  421 shell        20   0  10G 7.0M 4.2M S  3.8   0.2   0:00.93 adbd --root_seclabel=u:r:su:s0
+  398 system       -3  -8  11G  16M  11M S  3.8   0.6   0:08.88 surfaceflinger
+  386 system       -3 -10  10G 6.0M 5.1M S  3.8   0.2   0:04.83 android.hardware.graphics.composer3-service.ranchu
+  188 root         20   0    0    0    0 S  3.8   0.0   0:01.48 [jbd2/dm-40-8]
+   14 root         -2   0    0    0    0 I  3.8   0.0   0:00.21 [rcu_preempt]
+ 6423 root         20   0    0    0    0 I  0.0   0.0   0:00.41 [kworker/1:0-events]
+ 6308 root          0 -20    0    0    0 I  0.0   0.0   0:00.05 [kworker/1:8H-kblockd]
+ 5742 u0_a134      20   0  13G  69M  46M S  0.0   2.7   0:00.02 com.google.android.webview
+ 5656 root          0 -20    0    0    0 I  0.0   0.0   0:00.04 [kworker/0:2H-kblockd]
+ 5588 u0_a131      20   0  13G 115M  92M S  0.0   4.6   0:00.12 com.google.android.gms.ui
+ 5469 u0_a131      20   0  14G 194M 151M S  0.0   7.8   0:03.09 com.google.android.gms
+ 5352 u0_a131      20   0  13G 216M 157M S  0.0   8.7   0:15.85 com.google.android.gms.persistent
+ 5044 u0_a118      20   0  13G  93M  69M S  0.0   3.7   0:00.28 com.google.android.settings.intelligence
