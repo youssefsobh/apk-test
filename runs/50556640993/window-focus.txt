@@ -1,0 +1,2 @@
+  mCurrentFocus=Window{1599818 u0 app.ma3refa/app.ma3refa.MainActivity}
+  mFocusedApp=ActivityRecord{85034a8 u0 app.ma3refa/.MainActivity t8}

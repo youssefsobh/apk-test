@@ -1,0 +1,20 @@
+Tasks: 322 total,   3 running, 319 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2300892K used,   233660K free,     9640K buffers
+ Swap:  1900908K total,   399104K used,  1501804K free,   962448K cached
+200%cpu  54%user  39%nice 100%sys   4%idle   0%iow   0%irq   7%sirq   4%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 1676 u0_a126      20   0  14G 152M 111M S 46.4   6.1   0:02.11 com.google.android.as
+ 1052 system       20   0  13G 128M  96M S 21.4   5.1   0:00.75 com.android.settings
+ 1764 u0_a156      20   0  14G 150M 114M S 17.8   6.0   0:01.12 com.google.android.apps.youtube.music
+   53 root         20   0    0    0    0 I 17.8   0.0   0:00.20 [kworker/u4:2-ext4-rsv-conversion]
+  523 system       18  -2  15G 260M 170M S 14.2  10.5   0:27.67 system_server
+   41 root         20   0    0    0    0 S 14.2   0.0   0:02.11 [kswapd0]
+ 1427 u0_a131      20   0  14G 251M 190M S 10.7  10.1   0:06.70 com.google.android.gms.persistent
+ 4834 shell        20   0  10G 5.2M 4.2M R  7.1   0.2   0:00.01 top -n 1 -b
+ 1774 u0_a132      20   0  31G 212M 165M S  7.1   8.5   0:01.82 com.google.android.googlequicksearchbox:search
+ 1094 u0_a169      20   0  14G 207M 144M R  7.1   8.3   0:03.34 com.google.android.apps.nexuslauncher
+ 4285 u0_a118      20   0  13G 175M 127M S  3.5   7.0   0:01.00 com.google.android.settings.intelligence
+ 2135 root         20   0    0    0    0 I  3.5   0.0   0:00.08 [kworker/u4:3-ext4-rsv-conversion]
+ 1779 u0_a139      20   0  14G 147M 112M S  3.5   5.9   0:01.28 com.google.android.youtube
+ 1603 u0_a119      20   0  14G 264M 223M S  3.5  10.6   0:00.71 com.google.android.apps.wellbeing
+ 1491 u0_a131      20   0  14G 204M 145M S  3.5   8.2   0:04.01 com.google.android.gms
