@@ -1,0 +1,20 @@
+Tasks: 322 total,   1 running, 321 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2237604K used,   296944K free,    14804K buffers
+ Swap:  1900904K total,   629760K used,  1271144K free,  1043668K cached
+200%cpu   0%user   0%nice   8%sys 192%idle   0%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 6886 shell        20   0  10G 5.0M 4.2M R  4.0   0.2   0:00.01 top -n 1 -b
+  388 system       -3  -3  11G 7.2M 6.3M S  4.0   0.2   0:06.51 android.hardware.graphics.composer3-service.ranchu
+ 6144 u0_a181      20   0  13G  77M  55M S  0.0   3.1   0:00.02 com.google.android.cellbroadcastreceiver
+ 6025 u0_a131      20   0  13G 126M 103M S  0.0   5.1   0:00.20 com.google.android.gms.ui
+ 6010 u0_a187      20   0  13G  68M  46M S  0.0   2.7   0:00.02 com.google.android.healthconnect.controller
+ 5996 u0_a116      20   0  13G  68M  45M S  0.0   2.7   0:00.01 com.android.traceur
+ 5982 u0_a165      20   0  13G  67M  44M S  0.0   2.7   0:00.01 com.android.emergency
+ 5929 system       20   0  13G 127M 103M S  0.0   5.1   0:00.39 com.android.settings
+ 5446 u0_a131      20   0  13G 181M 157M S  0.0   7.3   0:05.16 com.google.android.gms
+ 5326 u0_a131      20   0  13G 212M 156M S  0.0   8.5   0:29.48 com.google.android.gms.persistent
+ 5092 u0_a118      20   0  13G 170M 151M S  0.0   6.8   0:01.15 com.google.android.settings.intelligence
+ 5044 u0_a132      20   0  14G 145M 124M S  0.0   5.8   0:00.36 com.google.android.googlequicksearchbox
+ 5013 u0_a134      20   0  13G  70M  48M S  0.0   2.8   0:00.02 com.google.android.webview
+ 4980 u0_a129      20   0  13G 130M  96M S  0.0   5.2   0:00.23 com.google.android.apps.messaging:rcs
+ 4505 u0_a129      20   0  13G 165M 142M S  0.0   6.6   0:01.73 com.google.android.apps.messaging
