@@ -1,0 +1,20 @@
+Tasks: 317 total,   1 running, 316 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2322636K used,   211912K free,    19640K buffers
+ Swap:  1900904K total,   608768K used,  1292136K free,  1118756K cached
+200%cpu   7%user   0%nice 132%sys   0%idle   4%iow   0%irq   0%sirq  57%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3878 u0_a169      10 -10  13G 150M  94M S 50.0   6.0   0:04.44 com.google.android.apps.nexuslauncher
+  346 system       20   0  10G 6.1M 5.5M S 42.8   0.2   0:01.06 android.hardware.graphics.allocator@3.0-service.ranchu
+  519 system       18  -2  15G 321M 215M S 14.2  12.9   0:56.15 system_server
+  388 system       -3  -3  11G 7.2M 6.3M S 10.7   0.2   0:10.70 android.hardware.graphics.composer3-service.ranchu
+ 8070 shell        20   0  10G 4.9M 4.1M R  3.5   0.1   0:00.02 top -n 1 -b
+  834 u0_a168      20   0  13G 183M 121M S  3.5   7.3   0:05.57 com.android.systemui
+ 7995 root          0 -20    0    0    0 I  0.0   0.0   0:00.12 [kworker/1:2H-kverityd]
+ 7985 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:1H-kverityd]
+ 7983 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:0H-kverityd]
+ 7445 u0_a180      20   0  13G  82M  60M S  0.0   3.3   0:00.08 com.google.android.permissioncontroller
+ 7426 u0_a131      20   0  13G 128M 104M S  0.0   5.1   0:00.18 com.google.android.gms.ui
+ 7382 u0_a187      20   0  13G  66M  44M S  0.0   2.6   0:00.01 com.google.android.healthconnect.controller
+ 7368 root         20   0    0    0    0 I  0.0   0.0   0:00.05 [kworker/0:0-events]
+ 7363 u0_a116      20   0  13G  66M  44M S  0.0   2.6   0:00.00 com.android.traceur
+ 7361 u0_a181      20   0  13G  79M  56M S  0.0   3.1   0:00.01 com.google.android.cellbroadcastreceiver
