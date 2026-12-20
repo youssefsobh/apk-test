@@ -1,0 +1,20 @@
+Tasks: 276 total,   2 running, 274 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2248620K used,   285932K free,    24580K buffers
+ Swap:  1900908K total,   409088K used,  1491820K free,  1136148K cached
+200%cpu  19%user   7%nice  96%sys  33%idle   4%iow   4%irq   0%sirq  37%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 1116 u0_a169      10 -10  14G 148M  91M R 77.7   5.9   0:08.83 com.google.android.apps.nexuslauncher
+  390 system       -3 -10  10G 6.5M 5.6M S 14.8   0.2   0:16.17 android.hardware.graphics.composer3-service.ranchu
+ 1646 u0_a124      20   0  14G 157M 113M S  7.4   6.3   0:05.15 com.google.android.as
+  402 system       -3  -8  11G  18M  13M S  7.4   0.7   0:19.43 surfaceflinger
+ 8185 shell        20   0  10G 4.8M 4.0M R  3.7   0.1   0:00.02 top -n 1 -b
+ 1575 u0_a142      10 -10  14G 153M 105M S  3.7   6.1   0:07.96 com.google.android.inputmethod.latin
+  527 system       18  -2  16G 267M 176M S  3.7  10.8   1:15.52 system_server
+  458 logd         30  10  10G 2.9M 2.8M S  3.7   0.1   0:09.86 logcat -f /dev/hvc1 *:V
+  399 audioserver  20   0  11G  11M  10M S  3.7   0.4   0:00.39 audioserver
+  343 audioserver  20   0  10G 4.9M 4.6M S  3.7   0.1   0:00.43 android.hardware.audio.service
+ 8133 root         20   0    0    0    0 I  0.0   0.0   0:00.06 [kworker/1:2-events]
+ 7264 u0_a150      20   0  30G  98M  75M S  0.0   3.9   0:00.11 com.android.chrome
+ 7262 root         20   0    0    0    0 I  0.0   0.0   0:00.24 [kworker/0:2-events_power_efficient]
+ 7221 root         20   0    0    0    0 I  0.0   0.0   0:01.31 [kworker/1:1-virtio_vsock]
+ 7202 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/u5:2-fscrypt_read_queue]
