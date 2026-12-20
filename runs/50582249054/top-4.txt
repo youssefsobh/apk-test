@@ -1,0 +1,20 @@
+Tasks: 330 total,   2 running, 328 sleeping,   0 stopped,   0 zombie
+  Mem:  2532420K total,  2348780K used,   183640K free,    35156K buffers
+ Swap:  1899308K total,   609024K used,  1290284K free,  1128688K cached
+200%cpu   7%user   0%nice  22%sys 148%idle   0%iow   0%irq   0%sirq  22%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+  554 system       18  -2  17G 226M 143M S 11.1   9.1   0:39.77 system_server
+  383 system       -3   0  10G 5.6M 4.8M S  7.4   0.2   0:05.81 android.hardware.graphics.composer3-service.ranchu
+ 4554 shell        20   0  10G 4.6M 3.6M R  3.7   0.1   0:00.02 top -n 1 -b
+  427 system       -3  -8  11G  15M  10M S  3.7   0.6   0:15.48 surfaceflinger
+   41 root         20   0    0    0    0 R  3.7   0.0   0:02.54 [kworker/1:1-events]
+   25 root         RT   0    0    0    0 S  3.7   0.0   0:00.33 [migration/1]
+ 4129 root         20   0    0    0    0 I  0.0   0.0   0:00.00 [kworker/u4:4]
+ 4048 u0_a140      20   0  15G 107M  85M S  0.0   4.3   0:00.18 com.google.android.settings.intelligence
+ 3900 u0_a194      20   0  15G  86M  58M S  0.0   3.4   0:00.10 com.google.android.ext.services
+ 3716 u0_a134      20   0  15G 136M  99M S  0.0   5.5   0:00.35 com.google.android.apps.messaging:rcs
+ 3669 u0_a151      20   0  32G 101M  78M S  0.0   4.0   0:00.06 com.google.android.webview:webview_apk
+ 3635 u0_i9000     20   0  31G  75M  52M S  0.0   3.0   0:00.02 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+ 3617 u0_a151      20   0  16G  81M  59M S  0.0   3.2   0:00.05 com.google.android.webview:webview_service
+ 3374 u0_a167      20   0  15G  95M  72M S  0.0   3.8   0:00.13 com.google.android.marvin.talkback
+ 3365 u0_a200      20   0  15G  77M  54M S  0.0   3.0   0:00.04 com.google.android.healthconnect.controller
