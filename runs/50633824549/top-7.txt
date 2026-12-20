@@ -1,0 +1,20 @@
+Tasks: 324 total,   1 running, 323 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2286760K used,   247792K free,     4424K buffers
+ Swap:  1900908K total,   545536K used,  1355372K free,   968568K cached
+200%cpu  54%user  23%nice  23%sys  96%idle   0%iow   0%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3111 u0_a131      20   0  13G 133M 110M S 42.3   5.3   0:04.00 com.google.android.gms.unstable
+ 5554 u0_a131      20   0  13G 222M 153M S 23.0   8.9   0:23.02 com.google.android.gms.persistent
+  520 system       18  -2  15G 306M 209M S 11.5  12.3   0:43.32 system_server
+ 6494 shell        20   0  10G 4.8M 4.0M R  3.8   0.1   0:00.02 top -n 1 -b
+ 2065 u0_a155      20   0  13G 100M  72M S  3.8   4.0   0:00.53 com.google.android.contacts
+  458 logd         30  10  10G 3.0M 2.9M S  3.8   0.1   0:05.11 logcat -f /dev/hvc1 *:V
+  376 system       20   0  10G 4.3M 4.1M S  3.8   0.1   0:00.86 android.hardware.sensors-service.multihal
+  190 root         20   0    0    0    0 S  3.8   0.0   0:01.12 [jbd2/dm-40-8]
+  158 keystore     20   0  10G 8.0M 6.7M S  3.8   0.3   0:00.12 keystore2 /data/misc/keystore
+   23 root         20   0    0    0    0 S  3.8   0.0   0:00.82 [ksoftirqd/1]
+    8 root         20   0    0    0    0 I  3.8   0.0   0:00.35 [kworker/u4:0-phy1]
+ 5784 u0_a131      20   0  13G 126M 104M S  0.0   5.0   0:00.25 com.google.android.gms.ui
+ 5646 u0_a131      20   0  14G 253M 193M S  0.0  10.2   0:03.65 com.google.android.gms
+ 5347 u0_a170      20   0  13G  69M  46M S  0.0   2.7   0:00.02 com.google.android.healthconnect.controller
+ 5341 u0_a178      20   0  13G  79M  56M S  0.0   3.2   0:00.02 com.google.android.cellbroadcastreceiver
