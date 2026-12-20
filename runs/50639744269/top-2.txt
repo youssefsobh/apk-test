@@ -1,0 +1,20 @@
+Tasks: 325 total,   2 running, 323 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2275188K used,   259364K free,    18032K buffers
+ Swap:  1900908K total,   434688K used,  1466220K free,   948132K cached
+200%cpu  67%user  26%nice  85%sys   7%idle   0%iow   0%irq   0%sirq  15%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3305 u0_a131      20   0  13G 160M 119M S 51.8   6.4   0:05.49 com.google.android.gms.unstable
+  523 system       18  -2  15G 258M 164M R 25.9  10.4   0:40.58 system_server
+ 5339 u0_a131      20   0  13G 211M 132M S 22.2   8.5   0:01.38 com.google.android.gms.persistent
+  391 system       -3  -8  10G 5.8M 5.2M S 22.2   0.2   0:04.26 android.hardware.graphics.composer3-service.ranchu
+ 3373 u0_a192      10 -10  13G 103M  71M S 18.5   4.1   0:01.49 com.ma3refa.game
+ 1788 u0_a132      20   0  30G 280M 210M S 11.1  11.2   0:04.48 com.google.android.googlequicksearchbox:search
+ 5616 shell        20   0  10G 4.9M 4.1M R  3.7   0.2   0:00.02 top -n 1 -b
+ 1629 u0_a125      20   0  14G 122M  86M S  3.7   4.9   0:02.93 com.google.android.as
+ 1097 u0_a169      20   0  13G 143M  90M S  3.7   5.7   0:04.92 com.google.android.apps.nexuslauncher
+ 1029 bluetooth    20   0  13G  83M  58M S  3.7   3.3   0:00.33 com.google.android.bluetooth
+  455 logd         30  10  10G 2.9M 2.8M S  3.7   0.1   0:04.51 logcat -f /dev/hvc1 *:V
+  403 system       -3  -8  11G  15M  11M S  3.7   0.6   0:12.72 surfaceflinger
+  372 system       20   0  10G 3.6M 3.5M S  3.7   0.1   0:00.75 android.hardware.sensors-service.multihal
+ 5575 u0_a131      20   0  13G 113M  84M S  0.0   4.5   0:00.04 com.google.android.gms.ui
+ 5355 u0_a131      20   0  13G 197M 134M S  0.0   7.9   0:00.87 com.google.android.gms
