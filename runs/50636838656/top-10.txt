@@ -1,0 +1,20 @@
+Tasks: 322 total,   3 running, 319 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2256400K used,   278152K free,    12196K buffers
+ Swap:  1900908K total,   514816K used,  1386092K free,  1039212K cached
+200%cpu  30%user  30%nice  92%sys  41%idle   0%iow   5%irq   0%sirq   3%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3524 u0_a169      10 -10  13G 175M 113M R 51.3   7.0   0:03.75 com.google.android.apps.nexuslauncher
+ 5522 u0_a118      20   0  13G  85M  60M S 32.4   3.4   0:00.14 com.google.android.settings.intelligence
+  458 logd         30  10  10G 3.0M 2.9M R 27.0   0.1   0:09.01 logcat -f /dev/hvc1 *:V
+  522 system       18  -2  15G 302M 212M S 16.2  12.2   0:57.12 system_server
+ 5510 u0_a131      20   0  13G 225M 154M S  8.1   9.0   0:26.68 com.google.android.gms.persistent
+ 6288 shell        20   0  10G 4.9M 4.1M R  5.4   0.2   0:00.04 top -n 1 -b
+ 1652 u0_a132      10 -10  30G 289M 225M S  5.4  11.6   0:07.37 com.google.android.googlequicksearchbox:search
+ 5620 u0_a131      20   0  14G 214M 157M S  2.7   8.6   0:04.68 com.google.android.gms
+ 1612 u0_a125      20   0  14G 145M 103M S  2.7   5.8   0:04.02 com.google.android.as
+  377 system       20   0  10G 4.0M 3.9M S  2.7   0.1   0:01.96 android.hardware.sensors-service.multihal
+  334 statsd       20   0  10G 4.4M 3.8M S  2.7   0.1   0:01.40 statsd
+   40 root          0 -20    0    0    0 I  2.7   0.0   0:00.80 [kworker/1:1H-kverityd]
+ 5781 u0_a131      20   0  13G 111M  87M S  0.0   4.4   0:00.10 com.google.android.gms.ui
+ 5270 u0_a134      20   0  13G  71M  48M S  0.0   2.8   0:00.02 com.google.android.webview
+ 5067 u0_a132      20   0  14G 156M 128M S  0.0   6.2   0:00.42 com.google.android.googlequicksearchbox
