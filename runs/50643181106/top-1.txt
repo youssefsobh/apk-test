@@ -1,0 +1,20 @@
+Tasks: 323 total,   1 running, 322 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2350856K used,   183696K free,     9752K buffers
+ Swap:  1900908K total,   516864K used,  1384044K free,  1054380K cached
+200%cpu  56%user  70%nice  63%sys  11%idle   0%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 1432 u0_a132      20   0  14G 206M 142M S 62.9   8.3   0:18.06 com.google.android.gms.persistent
+  523 system       18  -2  15G 278M 181M S 33.3  11.2   0:35.75 system_server
+ 4337 u0_a130      20   0  14G 183M 141M S 25.9   7.4   0:01.47 com.google.android.apps.messaging
+ 1698 u0_a131      20   0  31G 290M 225M S 11.1  11.7   0:04.19 com.google.android.googlequicksearchbox:search
+  440 logd         30  10  10G 3.1M 3.0M S 11.1   0.1   0:04.14 logcat -f /dev/hvc1 *:V
+ 1575 u0_a144      10 -10  14G 144M  98M S  7.4   5.8   0:06.37 com.google.android.inputmethod.latin
+ 5221 shell        20   0  10G 4.9M 4.0M R  3.7   0.2   0:00.01 top -n 1 -b
+ 4753 u0_a130      20   0  13G 125M  93M S  3.7   5.0   0:00.28 com.google.android.apps.messaging:rcs
+ 4146 u0_a142      20   0  14G 116M  86M S  3.7   4.6   0:00.50 com.google.android.gm
+ 2811 u0_a128      20   0  13G 107M  78M S  3.7   4.3   0:00.79 com.google.android.dialer
+ 1680 u0_a125      20   0  14G 137M 101M S  3.7   5.5   0:02.85 com.google.android.as
+ 1580 u0_a175      20   0  13G  69M  45M S  3.7   2.7   0:00.06 com.google.android.ext.services
+ 1486 u0_a132      20   0  14G 198M 142M S  3.7   7.9   0:05.07 com.google.android.gms
+  336 statsd       20   0  10G 3.7M 3.4M S  3.7   0.1   0:00.81 statsd
+  190 root         20   0    0    0    0 D  3.7   0.0   0:01.13 [jbd2/dm-40-8]
