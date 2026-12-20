@@ -1,20 +1,20 @@
-Tasks: 326 total,   1 running, 325 sleeping,   0 stopped,   0 zombie
-  Mem:  2534548K total,  2262220K used,   272328K free,    13508K buffers
- Swap:  1900904K total,   541696K used,  1359208K free,   982264K cached
-200%cpu   7%user  10%nice  52%sys  83%idle   3%iow   0%irq  21%sirq  24%host
+Tasks: 323 total,   1 running, 322 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2345912K used,   188640K free,    10672K buffers
+ Swap:  1900908K total,   479232K used,  1421676K free,  1026204K cached
+200%cpu  19%user  46%nice  42%sys  88%idle   0%iow   4%irq   0%sirq   0%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 2078 u0_a87       20   0  13G 104M  78M S 31.0   4.1   0:01.02 android.process.media
-  152 root         20   0    0    0    0 I 27.5   0.0   0:02.33 [kworker/1:3-events]
-   23 root         20   0    0    0    0 S 24.1   0.0   0:01.40 [ksoftirqd/1]
-  324 root         20   0  10G 2.0M 2.0M S 10.3   0.0   0:01.25 dhcpclient -i wlan0 --no-gateway
- 6076 shell        20   0  10G 4.7M 3.9M R  3.4   0.1   0:00.02 top -n 1 -b
- 3223 root          0 -20    0    0    0 I  3.4   0.0   0:00.40 [kworker/1:5H-kblockd]
-  522 system       18  -2  15G 309M 206M S  3.4  12.4   0:39.42 system_server
-  457 logd         30  10  10G 3.1M 2.9M S  3.4   0.1   0:04.70 logcat -f /dev/hvc1 *:V
-  379 system       20   0  10G 4.1M 4.0M S  3.4   0.1   0:00.93 android.hardware.sensors-service.multihal
-  352 root         20   0  10G 2.6M 2.3M S  3.4   0.1   0:00.01 iptables-restore --noflush -w -v
-  338 statsd       20   0  10G 3.5M 3.1M S  3.4   0.1   0:00.84 statsd
- 5441 u0_a131      20   0  13G 111M  87M S  0.0   4.4   0:00.07 com.google.android.gms.ui
- 5219 u0_a131      20   0  14G 227M 172M S  0.0   9.1   0:03.08 com.google.android.gms
- 5214 u0_a131      20   0  13G 216M 153M S  0.0   8.7   0:18.72 com.google.android.gms.persistent
- 5015 u0_a133      20   0  13G  68M  45M S  0.0   2.7   0:00.02 com.google.android.webview
+ 5510 u0_a131      20   0  13G 223M 155M S 88.4   8.9   0:23.12 com.google.android.gms.persistent
+  522 system       18  -2  15G 301M 212M S 23.0  12.1   0:55.35 system_server
+ 6188 shell        20   0  10G 4.8M 4.0M R  7.6   0.1   0:00.02 top -n 1 -b
+  377 system       20   0  10G 4.0M 3.9M S  3.8   0.1   0:01.65 android.hardware.sensors-service.multihal
+ 5781 u0_a131      20   0  13G 111M  87M S  0.0   4.4   0:00.10 com.google.android.gms.ui
+ 5620 u0_a131      20   0  14G 209M 157M S  0.0   8.4   0:04.39 com.google.android.gms
+ 5522 u0_a118      20   0  13G  87M  60M S  0.0   3.5   0:00.12 com.google.android.settings.intelligence
+ 5270 u0_a134      20   0  13G  71M  48M S  0.0   2.8   0:00.02 com.google.android.webview
+ 5067 u0_a132      20   0  14G 156M 128M S  0.0   6.2   0:00.42 com.google.android.googlequicksearchbox
+ 4956 u0_a130      20   0  13G 126M  94M S  0.0   5.1   0:00.40 com.google.android.apps.messaging:rcs
+ 4845 root          0 -20    0    0    0 I  0.0   0.0   0:00.44 [kworker/1:7H-kblockd]
+ 4584 u0_a138      20   0  13G  86M  61M S  0.0   3.4   0:00.09 com.google.android.marvin.talkback
+ 4567 u0_a182      20   0  13G  70M  47M S  0.0   2.8   0:00.03 com.google.android.healthconnect.controller
+ 4556 u0_a130      20   0  14G 188M 142M S  0.0   7.6   0:02.02 com.google.android.apps.messaging
+ 4553 u0_a166      20   0  13G  70M  47M S  0.0   2.8   0:00.03 com.android.emergency
