@@ -1,0 +1,20 @@
+Tasks: 323 total,   2 running, 321 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2302528K used,   232024K free,     3724K buffers
+ Swap:  1900908K total,   435456K used,  1465452K free,   953156K cached
+200%cpu  39%user  36%nice 114%sys   4%idle   0%iow   0%irq   4%sirq   4%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3560 u0_a192      10 -10  14G 113M  78M S 71.4   4.5   0:01.45 com.ma3refa.game
+ 1422 u0_a131      20   0  14G 253M 176M R 35.7  10.2   0:15.63 com.google.android.gms.persistent
+  519 system       18  -2  16G 328M 213M S 21.4  13.2   0:33.67 system_server
+ 1561 u0_a141      10 -10  14G 159M 105M S 10.7   6.4   0:05.50 com.google.android.inputmethod.latin
+   41 root         20   0    0    0    0 S 10.7   0.0   0:02.23 [kswapd0]
+ 2054 u0_a155      20   0  14G 103M  74M S  7.1   4.1   0:00.30 com.google.android.contacts
+ 5153 shell        20   0  10G 5.0M 4.0M R  3.5   0.2   0:00.02 top -n 1 -b
+ 1772 u0_a132      20   0  31G 290M 222M S  3.5  11.7   0:03.65 com.google.android.googlequicksearchbox:search
+ 1475 u0_a131      20   0  14G 261M 203M S  3.5  10.5   0:05.07 com.google.android.gms
+  451 logd         30  10  10G 3.2M 3.1M S  3.5   0.1   0:03.98 logcat -f /dev/hvc1 *:V
+  334 statsd       20   0  10G 4.2M 4.0M S  3.5   0.1   0:00.66 statsd
+  132 logd         30  10  10G 5.4M 3.9M S  3.5   0.2   0:01.35 logd
+   49 root          0 -20    0    0    0 I  3.5   0.0   0:01.15 [kworker/0:1H-kverityd]
+ 5126 u0_a134      20   0  13G  73M  48M S  0.0   2.9   0:00.02 com.google.android.webview
+ 4934 u0_a132      20   0  14G 151M 120M S  0.0   6.1   0:00.22 com.google.android.googlequicksearchbox
