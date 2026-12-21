@@ -1,1 +1,1 @@
-  mCurrentFocus=Window{86aa3db u0 com.ma3refa.game/com.ma3refa.game.MainActivity}
+  mCurrentFocus=Window{4a010c u0 com.ma3refa.game/com.ma3refa.game.MainActivity}
