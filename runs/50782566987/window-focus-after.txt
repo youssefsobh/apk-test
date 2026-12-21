@@ -1,0 +1,2 @@
+  mCurrentFocus=Window{2d41e54 u0 ImmersiveModeConfirmation}
+  mCurrentFocus=Window{2960be0 u0 com.ma3refa.game/com.ma3refa.game.MainActivity}
