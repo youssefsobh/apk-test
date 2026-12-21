@@ -1,0 +1,20 @@
+Tasks: 323 total,   1 running, 322 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2244776K used,   289776K free,    17588K buffers
+ Swap:  1900908K total,   481792K used,  1419116K free,   931616K cached
+200%cpu  31%user  21%nice 110%sys  14%idle   0%iow   0%irq   0%sirq  24%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 3582 u0_a192      10 -10  13G 111M  77M S 51.7   4.4   0:01.24 com.ma3refa.game
+  520 system       18  -2  15G 238M 150M S 24.1   9.6   0:24.91 system_server
+  387 system       -3 -10  11G 7.3M 6.8M S 24.1   0.2   0:03.51 android.hardware.graphics.composer3-service.ranchu
+ 5294 u0_a131      20   0  13G 204M 142M S 17.2   8.2   0:02.07 com.google.android.gms.persistent
+ 5355 u0_a131      20   0  14G 285M 238M S  6.8  11.5   0:01.04 com.google.android.gms
+ 5628 shell        20   0  10G 4.7M 3.8M R  3.4   0.1   0:00.01 top -n 1 -b
+ 4247 u0_a129      20   0  14G 201M 142M S  3.4   8.1   0:05.57 com.google.android.apps.messaging
+ 1716 u0_a131      20   0  13G  77M  51M S  3.4   3.1   0:00.55 com.google.process.gservices
+ 1042 radio        20   0  13G 102M  74M S  3.4   4.1   0:00.88 com.android.phone
+  833 u0_a179      20   0  13G 116M  85M S  3.4   4.6   0:00.75 com.google.android.permissioncontroller
+  832 u0_a168      20   0  14G 192M 130M S  3.4   7.7   0:03.64 com.android.systemui
+  455 logd         30  10  10G 2.9M 2.8M S  3.4   0.1   0:03.55 logcat -f /dev/hvc1 *:V
+  282 root          0 -20    0    0    0 I  3.4   0.0   0:00.82 [kworker/0:2H-kverityd]
+   44 root         20   0    0    0    0 I  3.4   0.0   0:01.34 [kworker/1:1-virtio_vsock]
+   23 root         20   0    0    0    0 S  3.4   0.0   0:00.88 [ksoftirqd/1]
