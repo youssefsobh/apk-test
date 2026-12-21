@@ -1,0 +1,20 @@
+Tasks: 280 total,   1 running, 279 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2074548K used,   460004K free,    20352K buffers
+ Swap:  1900908K total,   421888K used,  1479020K free,   992068K cached
+200%cpu   8%user   0%nice  62%sys 119%idle   0%iow   0%irq   0%sirq  12%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 2948 u0_a192      10 -10  13G 135M  77M S 50.0   5.4   4:29.67 com.ma3refa.game
+  389 system       -3  -8  11G 6.0M 5.2M S  7.6   0.2   0:44.99 android.hardware.graphics.composer3-service.ranchu
+  401 system       -3  -8  11G  17M  12M S  3.8   0.6   0:24.15 surfaceflinger
+   23 root         20   0    0    0    0 S  3.8   0.0   0:02.89 [ksoftirqd/1]
+ 8325 shell        20   0  10G 4.6M 3.8M R  0.0   0.1   0:00.02 top -n 1 -b
+ 8145 root         20   0    0    0    0 I  0.0   0.0   0:00.45 [kworker/1:1-events]
+ 8121 root         20   0    0    0    0 I  0.0   0.0   0:00.03 [kworker/0:2-events]
+ 7976 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:2H-kblockd]
+ 7922 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/u5:1-blk_crypto_wq]
+ 7896 u0_a149      20   0  29G  99M  75M S  0.0   3.9   0:00.13 com.android.chrome
+ 7749 root          0 -20    0    0    0 I  0.0   0.0   0:00.02 [kworker/1:1H-kverityd]
+ 7360 root          0 -20    0    0    0 I  0.0   0.0   0:00.02 [kworker/1:0H-kverityd]
+ 6890 root         20   0    0    0    0 I  0.0   0.0   0:00.23 [kworker/0:0-virtio_vsock]
+ 6869 root         20   0    0    0    0 I  0.0   0.0   0:03.09 [kworker/1:0-events]
+ 5668 u0_a128      20   0  13G 114M  91M S  0.0   4.6   0:00.13 com.google.android.gms.ui
