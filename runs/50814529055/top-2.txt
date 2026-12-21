@@ -1,0 +1,20 @@
+Tasks: 322 total,   2 running, 320 sleeping,   0 stopped,   0 zombie
+  Mem:  2534556K total,  2393672K used,   140884K free,    24004K buffers
+ Swap:  1900912K total,   517376K used,  1383536K free,  1120036K cached
+200%cpu   7%user  15%nice  96%sys  44%idle   0%iow   4%irq  26%sirq   7%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 2109 u0_a86       20   0  13G 106M  78M S 37.0   4.3   0:01.18 android.process.media
+   54 root         20   0    0    0    0 R 29.6   0.0   0:01.32 [kworker/1:2+events]
+   23 root         20   0    0    0    0 S 29.6   0.0   0:00.91 [ksoftirqd/1]
+  321 root         20   0  10G 2.6M 2.5M S 22.2   0.1   0:00.85 dhcpclient -i wlan0 --no-gateway
+ 5786 shell        20   0  10G 4.8M 4.0M R  7.4   0.1   0:00.01 top -n 1 -b
+ 4329 u0_a130      20   0  14G 179M 136M S  3.7   7.2   0:01.38 com.google.android.apps.messaging
+  519 system       18  -2  16G 297M 212M S  3.7  11.9   0:37.82 system_server
+  372 system       20   0  10G 3.8M 3.7M S  3.7   0.1   0:00.87 android.hardware.sensors-service.multihal
+ 5629 u0_a134      20   0  13G  69M  47M S  0.0   2.7   0:00.01 com.google.android.webview
+ 5472 u0_a131      20   0  13G 110M  88M S  0.0   4.4   0:00.07 com.google.android.gms.ui
+ 5331 u0_a131      20   0  14G 217M 170M S  0.0   8.7   0:02.62 com.google.android.gms
+ 5233 u0_a131      20   0  14G 221M 152M S  0.0   8.9   0:20.60 com.google.android.gms.persistent
+ 4973 u0_a118      20   0  13G  79M  58M S  0.0   3.1   0:00.05 com.google.android.settings.intelligence
+ 4923 u0_a132      20   0  14G 143M 121M S  0.0   5.7   0:00.24 com.google.android.googlequicksearchbox
+ 4860 u0_a130      20   0  13G 128M  95M S  0.0   5.1   0:00.20 com.google.android.apps.messaging:rcs
