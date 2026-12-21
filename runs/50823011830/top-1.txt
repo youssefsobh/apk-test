@@ -1,0 +1,20 @@
+Tasks: 323 total,   1 running, 322 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2375840K used,   158712K free,    14104K buffers
+ Swap:  1900908K total,   386048K used,  1514860K free,   996996K cached
+200%cpu  65%user  50%nice  88%sys   8%idle   0%iow   0%irq   0%sirq   4%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+  521 system       18  -2  16G 329M 228M S 53.8  13.2   0:28.34 system_server
+ 2482 u0_a192      10 -10  14G 116M  74M S 50.0   4.7   0:01.28 com.ma3refa.game
+ 1412 u0_a131      20   0  14G 254M 171M S 38.4  10.2   0:12.68 com.google.android.gms.persistent
+ 1848 u0_a132      20   0  31G 239M 187M S 11.5   9.6   0:02.87 com.google.android.googlequicksearchbox:search
+ 1456 u0_a131      20   0  14G 255M 200M S  7.6  10.3   0:04.69 com.google.android.gms
+ 1044 radio        20   0  13G 105M  76M S  7.6   4.2   0:01.13 com.android.phone
+  833 u0_a186      20   0  14G 120M  86M S  7.6   4.8   0:01.05 com.google.android.permissioncontroller
+ 5000 shell        20   0  10G 4.9M 4.0M R  3.8   0.2   0:00.02 top -n 1 -b
+ 1849 u0_a139      20   0  15G 156M 119M S  3.8   6.2   0:01.18 com.google.android.youtube
+ 1610 u0_a126      20   0  14G 132M  94M S  3.8   5.3   0:02.72 com.google.android.as
+ 1539 u0_a143      10 -10  14G 156M 105M S  3.8   6.3   0:03.43 com.google.android.inputmethod.latin
+ 1086 u0_a168      20   0  14G 189M 122M S  3.8   7.6   0:03.61 com.google.android.apps.nexuslauncher
+  831 u0_a169      20   0  14G 193M 125M S  3.8   7.7   0:03.85 com.android.systemui
+  455 logd         30  10  10G 3.0M 2.9M S  3.8   0.1   0:03.31 logcat -f /dev/hvc1 *:V
+  335 statsd       20   0  10G 3.2M 3.1M S  3.8   0.1   0:00.58 statsd
