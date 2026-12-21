@@ -1,0 +1,20 @@
+Tasks: 316 total,   1 running, 315 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2382680K used,   151872K free,    26908K buffers
+ Swap:  1900908K total,   599552K used,  1301356K free,  1129596K cached
+200%cpu   0%user   0%nice   4%sys 196%idle   0%iow   0%irq   0%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 6329 shell        20   0  10G 4.8M 4.0M R  7.6   0.1   0:00.01 top -n 1 -b
+  435 shell        20   0  10G 6.5M 3.9M S  3.8   0.2   0:00.44 adbd --root_seclabel=u:r:su:s0
+  376 system       20   0  10G 4.6M 4.4M S  3.8   0.1   0:03.24 android.hardware.sensors-service.multihal
+ 6307 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:0H-kblockd]
+ 6190 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/u5:0-fscrypt_read_queue]
+ 6129 root         20   0    0    0    0 I  0.0   0.0   0:00.01 [kworker/u4:1-phy1]
+ 6128 root         20   0    0    0    0 I  0.0   0.0   0:00.15 [kworker/1:0-events]
+ 5669 u0_a133      20   0  13G  65M  47M S  0.0   2.6   0:00.01 com.google.android.webview
+ 5537 u0_a131      20   0  14G 110M  90M S  0.0   4.4   0:00.09 com.google.android.gms.ui
+ 5368 u0_a131      20   0  14G 193M 152M S  0.0   7.7   0:02.93 com.google.android.gms
+ 5302 u0_a131      20   0  14G 210M 154M S  0.0   8.4   0:15.07 com.google.android.gms.persistent
+ 5162 u0_a118      20   0  13G  77M  59M S  0.0   3.1   0:00.06 com.google.android.settings.intelligence
+ 5105 root          0 -20    0    0    0 I  0.0   0.0   0:00.03 [kworker/1:8H-kverityd]
+ 4973 u0_a132      20   0  14G 144M 125M S  0.0   5.8   0:00.27 com.google.android.googlequicksearchbox
+ 4917 u0_a129      20   0  14G 126M  96M S  0.0   5.1   0:00.24 com.google.android.apps.messaging:rcs
