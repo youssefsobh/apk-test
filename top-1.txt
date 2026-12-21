@@ -1,20 +1,20 @@
-Tasks: 322 total,   4 running, 318 sleeping,   0 stopped,   0 zombie
-  Mem:  2534548K total,  2345688K used,   188860K free,    13384K buffers
- Swap:  1900904K total,   434176K used,  1466728K free,   932640K cached
-200%cpu  25%user  25%nice  84%sys  25%idle   0%iow   6%irq  22%sirq  13%host
+Tasks: 325 total,   2 running, 323 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2304572K used,   229980K free,    21768K buffers
+ Swap:  1900908K total,   548096K used,  1352812K free,  1065352K cached
+200%cpu  10%user  17%nice 124%sys  17%idle   0%iow   3%irq   0%sirq  28%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 1531 u0_a141      10 -10  13G 155M 104M S 31.2   6.2   0:03.44 com.google.android.inputmethod.latin
-  522 system       18  -2  15G 275M 185M S 18.7  11.1   0:26.94 system_server
-  318 root         20   0  10G 2.5M 2.5M S 15.6   0.1   0:00.41 dhcpclient -i wlan0 --no-gateway
-   36 root         20   0    0    0    0 I 15.6   0.0   0:00.36 [kworker/1:1-events]
- 1404 u0_a128      20   0  13G 220M 140M R 12.5   8.8   0:13.13 com.google.android.gms.persistent
-   53 root         20   0    0    0    0 R 12.5   0.0   0:01.21 [kworker/1:2+events]
- 1451 u0_a128      20   0  13G 210M 147M S  9.3   8.4   0:04.17 com.google.android.gms
- 4914 shell        20   0  10G 4.9M 4.0M R  6.2   0.2   0:00.02 top -n 1 -b
-  334 statsd       20   0  10G 3.3M 3.2M S  6.2   0.1   0:00.38 statsd
-   23 root         20   0    0    0    0 S  6.2   0.0   0:00.41 [ksoftirqd/1]
- 3001 u0_a128      20   0  13G 165M 113M S  3.1   6.6   0:03.47 com.google.android.gms.unstable
- 1912 u0_a124      20   0  13G  75M  50M R  3.1   3.0   0:00.08 com.google.android.partnersetup
- 1773 u0_a128      20   0  13G  77M  52M S  3.1   3.1   0:00.57 com.google.process.gservices
- 1549 u0_a120      20   0  13G 163M 124M S  3.1   6.6   0:01.08 com.google.android.apps.wellbeing
-  834 u0_a167      20   0  13G 161M 104M S  3.1   6.4   0:03.39 com.android.systemui
+ 2646 u0_a192      10 -10  13G 107M  74M S 55.1   4.3   0:01.01 com.ma3refa.game
+  389 system       -3 -10  11G 5.7M 5.1M S 51.7   0.2   0:02.51 android.hardware.graphics.composer3-service.ranchu
+ 1672 u0_a132      20   0  31G 254M 204M S 27.5  10.2   0:03.47 com.google.android.googlequicksearchbox:search
+   41 root         20   0    0    0    0 R 17.2   0.0   0:02.25 [kswapd0]
+ 5753 shell        20   0  10G 5.0M 4.0M R  6.8   0.2   0:00.01 top -n 1 -b
+  457 logd         30  10  10G 3.0M 2.9M S  3.4   0.1   0:04.16 logcat -f /dev/hvc1 *:V
+  405 system       -3  -8  11G  13M  10M S  3.4   0.5   0:06.99 surfaceflinger
+ 5683 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/0:2H]
+ 5517 u0_a134      20   0  13G  70M  47M S  0.0   2.8   0:00.01 com.google.android.webview
+ 5396 u0_a131      20   0  13G 110M  87M S  0.0   4.4   0:00.07 com.google.android.gms.ui
+ 5277 u0_a131      20   0  14G 227M 182M S  0.0   9.1   0:02.37 com.google.android.gms
+ 5188 u0_a131      20   0  14G 215M 152M S  0.0   8.6   0:14.51 com.google.android.gms.persistent
+ 5027 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:7H-kblockd]
+ 4844 u0_a118      20   0  13G  87M  65M S  0.0   3.5   0:00.24 com.google.android.settings.intelligence
+ 4797 u0_a132      20   0  14G 148M 123M S  0.0   5.9   0:00.23 com.google.android.googlequicksearchbox
