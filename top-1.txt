@@ -1,20 +1,20 @@
-Tasks: 324 total,   3 running, 321 sleeping,   0 stopped,   0 zombie
-  Mem:  2534556K total,  2407732K used,   126824K free,     7732K buffers
- Swap:  1900912K total,   440832K used,  1460080K free,  1041260K cached
-200%cpu 112%user  27%nice  58%sys   4%idle   0%iow   0%irq   0%sirq   0%host
+Tasks: 323 total,   1 running, 322 sleeping,   0 stopped,   0 zombie
+  Mem:  2534548K total,  2342100K used,   192448K free,    38228K buffers
+ Swap:  1900904K total,   504320K used,  1396584K free,   978600K cached
+200%cpu   4%user   0%nice   0%sys 196%idle   0%iow   0%irq   0%sirq   0%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 1541 u0_a143      10 -10  13G 174M 109M S 69.2   7.0   0:04.43 com.google.android.inputmethod.latin
-  526 system       18  -2  15G 257M 150M R 34.6  10.3   0:25.51 system_server
- 1051 system       20   0  13G 174M 137M S 23.0   7.0   0:00.65 com.android.settings
- 1397 u0_a132      20   0  13G 223M 152M S 19.2   9.0   0:11.59 com.google.android.gms.persistent
- 4507 u0_a138      20   0  13G  83M  57M S  7.6   3.3   0:00.03 com.google.android.marvin.talkback
- 5141 shell        20   0  10G 5.1M 4.1M R  3.8   0.2   0:00.01 top -n 1 -b
- 2074 u0_a154      20   0  13G 102M  72M S  3.8   4.1   0:00.28 com.google.android.contacts
- 1685 u0_a131      20   0  30G 286M 220M S  3.8  11.5   0:03.42 com.google.android.googlequicksearchbox:search
- 1628 u0_a125      20   0  13G 150M 112M S  3.8   6.0   0:02.18 com.google.android.as
- 1448 u0_a132      20   0  14G 278M 212M S  3.8  11.2   0:04.51 com.google.android.gms
-  840 u0_a190      20   0  13G 120M  84M S  3.8   4.8   0:00.80 com.google.android.permissioncontroller
-  834 u0_a168      20   0  13G 203M 138M S  3.8   8.2   0:03.69 com.android.systemui
-  462 logd         30  10  10G 3.1M 3.0M R  3.8   0.1   0:03.10 logcat -f /dev/hvc1 *:V
-  412 shell        20   0  10G 7.7M 4.4M S  3.8   0.3   0:00.10 adbd --root_seclabel=u:r:su:s0
-  390 system       -3  -8  10G 6.4M 6.0M S  3.8   0.2   0:03.33 android.hardware.graphics.composer3-service.ranchu
+ 5872 shell        20   0  10G 5.0M 4.1M R  4.0   0.2   0:00.00 top -n 1 -b
+  523 system       18  -2  15G 324M 222M S  4.0  13.1   0:26.29 system_server
+ 5388 u0_a131      20   0  13G 111M  88M S  0.0   4.5   0:00.05 com.google.android.gms.ui
+ 5228 u0_a131      20   0  13G 212M 156M S  0.0   8.5   0:02.02 com.google.android.gms
+ 5127 u0_a131      20   0  13G 229M 154M S  0.0   9.2   0:13.87 com.google.android.gms.persistent
+ 5011 u0_a134      20   0  13G  70M  48M S  0.0   2.8   0:00.01 com.google.android.webview
+ 4988 u0_a118      20   0  13G  79M  57M S  0.0   3.2   0:00.06 com.google.android.settings.intelligence
+ 4890 u0_a130      20   0  13G 130M  97M S  0.0   5.2   0:00.20 com.google.android.apps.messaging:rcs
+ 4555 u0_a138      20   0  13G  85M  63M S  0.0   3.4   0:00.04 com.google.android.marvin.talkback
+ 4554 u0_a187      20   0  13G  68M  45M S  0.0   2.7   0:00.01 com.google.android.healthconnect.controller
+ 4552 u0_a130      20   0  13G 187M 145M S  0.0   7.5   0:06.57 com.google.android.apps.messaging
+ 4549 u0_a166      20   0  13G  68M  45M S  0.0   2.7   0:00.01 com.android.emergency
+ 4303 u0_a132      20   0  14G 132M 100M S  0.0   5.3   0:00.21 com.google.android.googlequicksearchbox
+ 4189 u0_a94       20   0  13G  64M  41M S  0.0   2.6   0:00.01 com.google.android.packageinstaller
+ 4109 u0_a141      20   0  14G 111M  82M S  0.0   4.4   0:00.37 com.google.android.gm
