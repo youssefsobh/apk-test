@@ -1,2 +1,1 @@
-  mCurrentFocus=Window{699baf5 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}
-  mCurrentFocus=Window{437c135 u0 com.ma3refa.game/com.ma3refa.game.MainActivity}
+  mCurrentFocus=Window{7b6d179 u0 com.ma3refa.game/com.ma3refa.game.MainActivity}
