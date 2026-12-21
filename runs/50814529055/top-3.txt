@@ -1,0 +1,20 @@
+Tasks: 322 total,   1 running, 321 sleeping,   0 stopped,   0 zombie
+  Mem:  2534556K total,  2343220K used,   191336K free,    15740K buffers
+ Swap:  1900912K total,   517120K used,  1383792K free,  1037604K cached
+200%cpu   8%user   0%nice 108%sys  69%idle   0%iow   4%irq   0%sirq  12%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 2826 u0_a192      10 -10  13G 108M  72M S 96.1   4.3   0:01.51 com.ma3refa.game
+ 5820 shell        20   0  10G 4.7M 3.9M R  7.6   0.1   0:00.01 top -n 1 -b
+  387 system       -3  -8  11G 4.6M 3.8M S  3.8   0.1   0:01.90 android.hardware.graphics.composer3-service.ranchu
+ 5629 u0_a134      20   0  13G  69M  47M S  0.0   2.7   0:00.01 com.google.android.webview
+ 5472 u0_a131      20   0  13G 110M  87M S  0.0   4.4   0:00.07 com.google.android.gms.ui
+ 5331 u0_a131      20   0  14G 216M 170M S  0.0   8.7   0:02.63 com.google.android.gms
+ 5233 u0_a131      20   0  14G 222M 150M S  0.0   8.9   0:20.64 com.google.android.gms.persistent
+ 4973 u0_a118      20   0  13G  79M  58M S  0.0   3.1   0:00.05 com.google.android.settings.intelligence
+ 4923 u0_a132      20   0  14G 143M 121M S  0.0   5.7   0:00.24 com.google.android.googlequicksearchbox
+ 4860 u0_a130      20   0  13G 128M  95M S  0.0   5.1   0:00.20 com.google.android.apps.messaging:rcs
+ 4715 root          0 -20    0    0    0 I  0.0   0.0   0:00.16 [kworker/1:6H-kverityd]
+ 4367 u0_a174      20   0  13G  65M  43M S  0.0   2.6   0:00.01 com.google.android.healthconnect.controller
+ 4329 u0_a130      20   0  14G 179M 136M S  0.0   7.2   0:01.39 com.google.android.apps.messaging
+ 4328 u0_a138      20   0  13G  86M  61M S  0.0   3.4   0:00.06 com.google.android.marvin.talkback
+ 4295 u0_a162      20   0  13G  65M  43M S  0.0   2.6   0:00.01 com.android.emergency
