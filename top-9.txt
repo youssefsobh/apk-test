@@ -1,20 +1,20 @@
-Tasks: 324 total,   1 running, 323 sleeping,   0 stopped,   0 zombie
-  Mem:  2534552K total,  2349108K used,   185444K free,    14228K buffers
- Swap:  1900908K total,   561664K used,  1339244K free,  1070112K cached
-200%cpu   8%user   0%nice 100%sys  77%idle   0%iow   0%irq   0%sirq  15%host
+Tasks: 322 total,   1 running, 321 sleeping,   0 stopped,   0 zombie
+  Mem:  2534556K total,  2356100K used,   178456K free,    18548K buffers
+ Swap:  1900912K total,   548096K used,  1352816K free,  1072512K cached
+200%cpu   0%user   0%nice   0%sys 200%idle   0%iow   0%irq   0%sirq   0%host
   PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
- 2824 u0_a192      10 -10  13G 111M  74M S 96.1   4.4   0:02.81 com.ma3refa.game
- 6188 shell        20   0  10G 4.8M 4.0M R  3.8   0.1   0:00.02 top -n 1 -b
-  520 system       18  -2  15G 313M 219M S  3.8  12.6   0:48.49 system_server
-  396 audioserver  20   0  11G  10M 9.2M S  3.8   0.4   0:00.32 audioserver
-   14 root         -2   0    0    0    0 I  3.8   0.0   0:00.37 [rcu_preempt]
- 5401 u0_a128      20   0  13G 110M  88M S  0.0   4.4   0:00.08 com.google.android.gms.ui
- 5246 u0_a128      20   0  13G 216M 159M S  0.0   8.7   0:05.49 com.google.android.gms
- 5176 u0_a118      20   0  13G  80M  59M S  0.0   3.2   0:00.09 com.google.android.settings.intelligence
- 5162 u0_a128      20   0  13G 215M 156M S  0.0   8.7   0:21.03 com.google.android.gms.persistent
- 5062 root          0 -20    0    0    0 I  0.0   0.0   0:00.44 [kworker/1:8H-kblockd]
- 4983 u0_a135      20   0  13G  67M  46M S  0.0   2.7   0:00.03 com.google.android.webview
- 4813 u0_a132      20   0  14G 143M 121M S  0.0   5.7   0:00.36 com.google.android.googlequicksearchbox
- 4732 u0_a131      20   0  13G 126M  95M S  0.0   5.1   0:00.30 com.google.android.apps.messaging:rcs
- 4344 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:7H-kverityd]
- 4343 root          0 -20    0    0    0 I  0.0   0.0   0:00.17 [kworker/1:6H-kblockd]
+ 6059 shell        20   0  10G 4.8M 3.9M R  3.8   0.1   0:00.01 top -n 1 -b
+   36 root         20   0    0    0    0 I  3.8   0.0   0:01.66 [kworker/1:1-virtio_vsock]
+ 5629 u0_a134      20   0  13G  69M  47M S  0.0   2.7   0:00.01 com.google.android.webview
+ 5472 u0_a131      20   0  13G 110M  88M S  0.0   4.4   0:00.09 com.google.android.gms.ui
+ 5331 u0_a131      20   0  14G 189M 145M S  0.0   7.6   0:02.75 com.google.android.gms
+ 5233 u0_a131      20   0  14G 214M 151M S  0.0   8.6   0:21.18 com.google.android.gms.persistent
+ 4973 u0_a118      20   0  13G  79M  58M S  0.0   3.1   0:00.05 com.google.android.settings.intelligence
+ 4923 u0_a132      20   0  14G 143M 121M S  0.0   5.7   0:00.24 com.google.android.googlequicksearchbox
+ 4860 u0_a130      20   0  13G 128M  96M S  0.0   5.1   0:00.20 com.google.android.apps.messaging:rcs
+ 4715 root          0 -20    0    0    0 I  0.0   0.0   0:00.18 [kworker/1:6H-kverityd]
+ 4367 u0_a174      20   0  13G  65M  43M S  0.0   2.6   0:00.01 com.google.android.healthconnect.controller
+ 4329 u0_a130      20   0  14G 158M 136M S  0.0   6.3   0:01.41 com.google.android.apps.messaging
+ 4328 u0_a138      20   0  13G  86M  61M S  0.0   3.4   0:00.06 com.google.android.marvin.talkback
+ 4295 u0_a162      20   0  13G  65M  43M S  0.0   2.6   0:00.01 com.android.emergency
+ 3982 u0_a123      20   0  13G  76M  54M S  0.0   3.0   0:00.08 com.google.android.projection.gearhead:shared
