@@ -1,0 +1,20 @@
+Tasks: 312 total,   1 running, 311 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2147184K used,   387368K free,    19468K buffers
+ Swap:  1900908K total,   560384K used,  1340524K free,   958228K cached
+200%cpu   7%user   0%nice 122%sys  33%idle   0%iow   0%irq   0%sirq  37%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 2948 u0_a192      10 -10  13G 131M  77M S 66.6   5.2   2:56.74 com.ma3refa.game
+  389 system       -3  -8  11G 6.0M 5.2M S 40.7   0.2   0:31.23 android.hardware.graphics.composer3-service.ranchu
+  521 system       18  -2  15G 269M 180M S  7.4  10.8   1:08.23 system_server
+ 7676 shell        20   0  10G 4.6M 3.8M R  3.7   0.1   0:00.02 top -n 1 -b
+ 6869 root         20   0    0    0    0 I  3.7   0.0   0:01.86 [kworker/1:0-virtio_vsock]
+  401 system       -3  -8  11G  16M  12M S  3.7   0.6   0:20.74 surfaceflinger
+  397 audioserver  20   0  11G  13M  11M S  3.7   0.5   0:00.74 audioserver
+  342 audioserver  20   0  10G 4.0M 3.8M S  3.7   0.1   0:00.44 android.hardware.audio.service
+ 7360 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:0H-kblockd]
+ 6890 root         20   0    0    0    0 I  0.0   0.0   0:00.13 [kworker/0:0-events]
+ 5668 u0_a128      20   0  13G 119M  91M S  0.0   4.8   0:00.13 com.google.android.gms.ui
+ 5543 u0_a128      20   0  13G 195M 154M S  0.0   7.8   0:07.22 com.google.android.gms
+ 5439 u0_a128      20   0  13G 209M 155M S  0.0   8.4   0:45.67 com.google.android.gms.persistent
+ 5153 u0_a118      20   0  13G  84M  59M S  0.0   3.3   0:00.12 com.google.android.settings.intelligence
+ 5101 u0_a132      20   0  14G 151M 124M S  0.0   6.1   0:00.39 com.google.android.googlequicksearchbox
