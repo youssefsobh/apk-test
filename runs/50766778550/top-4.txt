@@ -1,0 +1,20 @@
+Tasks: 325 total,   1 running, 324 sleeping,   0 stopped,   0 zombie
+  Mem:  2534552K total,  2363004K used,   171548K free,    13064K buffers
+ Swap:  1900908K total,   495616K used,  1405292K free,  1035072K cached
+200%cpu  70%user  59%nice  52%sys   7%idle   4%iow   4%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+ 5371 u0_a131      20   0  14G 223M 153M S 88.8   9.0   0:14.76 com.google.android.gms.persistent
+  518 system       18  -2  15G 294M 185M S 37.0  11.8   0:55.66 system_server
+ 5439 u0_a131      20   0  14G 205M 153M S 14.8   8.2   0:03.88 com.google.android.gms
+ 3993 u0_a143      20   0  14G 108M  81M S  7.4   4.3   0:00.75 com.google.android.gm
+ 2553 u0_a128      20   0  13G 117M  84M S  7.4   4.7   0:01.11 com.google.android.dialer
+ 5951 shell        20   0  10G 5.0M 4.2M R  3.7   0.2   0:00.02 top -n 1 -b
+ 4947 u0_a129      20   0  13G 128M  95M S  3.7   5.1   0:00.27 com.google.android.apps.messaging:rcs
+ 2056 u0_a153      20   0  13G 106M  75M S  3.7   4.2   0:00.60 com.google.android.contacts
+ 1722 u0_a139      20   0  14G 151M 125M S  3.7   6.1   0:01.99 com.google.android.youtube
+ 1659 u0_a132      20   0  30G 297M 229M S  3.7  11.9   0:07.69 com.google.android.googlequicksearchbox:search
+ 1543 u0_a142      10 -10  13G 152M 102M S  3.7   6.1   0:07.74 com.google.android.inputmethod.latin
+  445 logd         30  10  10G 3.0M 2.9M S  3.7   0.1   0:05.03 logcat -f /dev/hvc1 *:V
+  332 statsd       20   0  10G 4.0M 3.5M S  3.7   0.1   0:01.39 statsd
+  186 root         20   0    0    0    0 S  3.7   0.0   0:01.30 [jbd2/dm-40-8]
+  132 logd         30  10  10G 6.3M 3.9M S  3.7   0.2   0:02.28 logd
